@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Арча Дент — стоматология в Бишкеке</title>
+<meta name="description" content="Семейная стоматология в центре Бишкека. Лечение, имплантация, брекеты, детский приём. Запись в WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Арча Дент — стоматология в Бишкеке">
+<meta property="og:description" content="Лечение, имплантация, брекеты, детский приём. Цены на сайте, запись в WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta name="theme-color" content="#fcfcfc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230485f7'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='17' font-weight='700' fill='white' text-anchor='middle'%3EА%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(0.9911 0 0);
+  --fg:oklch(0.2103 0.0059 285.89);
+  --muted:oklch(0.5517 0.0138 285.94);
+  --surface:#fff;
+  --soft:oklch(0.967 0.003 286);
+  --border:oklch(0.92 0.004 286);
+  --accent:oklch(0.6204 0.195 253.83);
+  --accent-dark:oklch(0.53 0.19 255);
+  --accent-soft:oklch(0.955 0.03 253.83);
+  --success:oklch(0.62 0.17 150.81);
+  --radius:0.5rem;
+  --r-lg:calc(var(--radius)*2);
+  --r-xl:calc(var(--radius)*3);
+  --shadow:0 2px 4px rgba(0,0,0,.04),0 1px 2px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-0.025em;line-height:1.12;font-weight:600}
+h1{font-size:clamp(2.2rem,5.4vw,3.9rem)}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}
+h3{font-size:1.125rem;letter-spacing:-0.01em}
+.eyebrow{font-size:.8125rem;font-weight:500;color:var(--accent-dark);margin-bottom:12px}
+.lead{color:var(--muted);font-size:1.0625rem;max-width:34rem}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:calc(var(--radius)*1.5);font:inherit;font-weight:500;font-size:.9375rem;border:0;cursor:pointer;transition:transform .15s,background .15s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{background:var(--soft);color:var(--fg)}
+.btn-ghost:hover{background:var(--border)}
+.btn-sm{height:40px;padding:0 16px;font-size:.875rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in oklab,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:1.0625rem;letter-spacing:-0.02em}
+.logo svg{width:28px;height:28px}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:.9375rem;color:var(--muted)}
+.nav nav a:hover{color:var(--fg)}
+.tel{font-weight:600;font-size:.9375rem;white-space:nowrap}
+.burger{display:none;background:none;border:0;width:40px;height:40px;margin-left:auto;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--fg);margin:5px auto;border-radius:2px}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;font-weight:500;background:var(--soft);padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.open i{width:7px;height:7px;border-radius:50%;background:var(--success)}
+.hero p.lead{margin:20px 0 30px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:var(--r-xl)}
+.badge{position:absolute;left:-22px;bottom:34px;background:var(--surface);border-radius:var(--r-lg);box-shadow:0 12px 32px rgba(0,0,0,.12);padding:14px 18px;display:flex;gap:12px;align-items:center}
+.badge b{font-size:1.5rem;letter-spacing:-0.03em}
+.badge small{display:block;color:var(--muted);font-size:.8125rem;line-height:1.3}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:36px;justify-content:start;margin-top:44px;padding-top:28px;border-top:1px solid var(--border)}
+.facts b{display:block;font-size:1.625rem;font-weight:600;letter-spacing:-0.03em}
+.facts span{font-size:.875rem;color:var(--muted)}
+
+/* services */
+.alt{background:var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.price{background:var(--surface);border-radius:var(--r-xl);box-shadow:var(--shadow);overflow:hidden}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;padding:20px 26px;border-bottom:1px solid var(--border)}
+.row:last-child{border:0}
+.row p{color:var(--muted);font-size:.875rem;margin-top:2px}
+.row .sum{font-weight:600;white-space:nowrap}
+.row a{color:var(--accent-dark);font-size:.875rem;font-weight:500}
+.note{color:var(--muted);font-size:.8125rem;margin-top:14px}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.about img{border-radius:var(--r-xl);aspect-ratio:5/4;object-fit:cover;width:100%}
+.list{list-style:none;padding:0;margin-top:28px;display:grid;gap:18px}
+.list li{display:grid;grid-template-columns:28px 1fr;gap:14px}
+.list svg{width:22px;height:22px;color:var(--accent);margin-top:2px}
+.list span{color:var(--muted);font-size:.9375rem;display:block}
+
+/* doctors */
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.doc img{width:100%;aspect-ratio:4/4.5;object-fit:cover;border-radius:var(--r-lg);background:var(--border)}
+.doc h3{margin-top:16px}
+.doc p{color:var(--muted);font-size:.9375rem}
+.doc small{display:inline-block;margin-top:8px;font-size:.8125rem;background:var(--accent-soft);color:var(--accent-dark);padding:3px 10px;border-radius:99px;font-weight:500}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:220px 220px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-lg)}
+.gal img:first-child{grid-row:span 2}
+.gal img:last-child{grid-column:span 2}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--surface);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.stars{color:#f5a524;letter-spacing:2px;font-size:.875rem}
+.rev p{font-size:.9375rem}
+.rev footer{margin-top:auto;font-size:.875rem;color:var(--muted)}
+.rev footer b{color:var(--fg);font-weight:500}
+
+/* faq */
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--border)}
+summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:500;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--muted);line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 20px;max-width:40rem}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--surface);border-radius:var(--r-xl);padding:32px;box-shadow:var(--shadow)}
+form{display:grid;gap:14px;margin-top:22px}
+label{font-size:.875rem;font-weight:500;display:grid;gap:6px}
+input,select{font:inherit;height:48px;border-radius:calc(var(--radius)*1.5);border:1px solid transparent;background:var(--soft);padding:0 14px;color:var(--fg);width:100%}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:0;background:#fff}
+.hint{font-size:.8125rem;color:var(--muted)}
+.contacts dl{display:grid;gap:18px;margin:22px 0}
+.contacts dt{font-size:.8125rem;color:var(--muted)}
+.contacts dd{margin:2px 0 0;font-weight:500}
+.map{border:0;width:100%;height:210px;border-radius:var(--r-lg);filter:saturate(.7)}
+
+footer.site{border-top:1px solid var(--border);padding:28px 0;font-size:.8125rem;color:var(--muted)}
+footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  section{padding:60px 0}
+  .nav nav,.nav .tel,.nav .btn{display:none}
+  .burger{display:block}
+  .nav.open-menu nav{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:16px 20px 22px;border-bottom:1px solid var(--border);gap:16px;font-size:1rem;color:var(--fg)}
+  .hero{padding:32px 0 48px}
+  .hero-grid,.about,.book{grid-template-columns:1fr;gap:32px}
+  .hero-photo img{aspect-ratio:4/3.2}
+  .badge{left:12px;bottom:12px}
+  .facts{gap:22px;grid-template-columns:repeat(3,1fr)}
+  .facts b{font-size:1.25rem}
+  .row{grid-template-columns:1fr auto;padding:16px 18px}
+  .row a{display:none}
+  .docs{grid-template-columns:1fr 1fr;gap:14px}
+  .revs{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gal img{aspect-ratio:1/1}
+  .gal img:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:16/10}
+  .gal img:last-child{aspect-ratio:16/9}
+  .card{padding:22px}
+  body{padding-bottom:72px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;bottom:0;left:0;right:0;padding:10px 12px;background:var(--bg);border-top:1px solid var(--border);z-index:30}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav" id="nav">
+    <a href="#top" class="logo" aria-label="Арча Дент">
+      <svg viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="8" fill="oklch(0.6204 0.195 253.83)"/><path d="M9.2 7.5c1.7 0 2.9 1 4.8 1s3.1-1 4.8-1c2.3 0 3.7 1.9 3.7 4.3 0 3.4-1.6 4.600-2.300 8.100-.3 1.300-.7 2.100-1.600 2.100-1.800 0-1.200-5.300-4.600-5.300s-2.800 5.300-4.600 5.300c-.9 0-1.300-.8-1.600-2.100-.7-3.500-2.300-4.700-2.300-8.100 0-2.400 1.400-4.300 3.700-4.300Z" fill="#fff"/></svg>
+      Арча Дент
+    </a>
+    <nav>
+      <a href="#services">Услуги и цены</a>
+      <a href="#doctors">Врачи</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="tel" href="tel:+996312000000">+996 (312) 00-00-00</a>
+    <a class="btn btn-primary btn-sm" href="#book">Записаться</a>
+    <button class="burger" aria-label="Меню" id="burger"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="open"><i></i><span id="openText">Сегодня работаем до 20:00</span></div>
+      <h1>Стоматология, куда не страшно прийти</h1>
+      <p class="lead">Лечим взрослых и детей в центре Бишкека с 2014 года. Сначала показываем снимок и объясняем план, потом называем цену — и она не меняется в процессе.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#book">Записаться на приём</a>
+        <a class="btn btn-ghost" href="#services">Посмотреть цены</a>
+      </div>
+      <div class="facts">
+        <div><b>11 лет</b><span>работаем в Бишкеке</span></div>
+        <div><b>6 врачей</b><span>стаж от 8 лет</span></div>
+        <div><b>0 сом</b><span>первая консультация</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1100&q=75" alt="Кабинет клиники" width="1100" height="1265">
+      <div class="badge"><b>4,9</b><small>средняя оценка<br>по отзывам в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="eyebrow">Услуги и цены</p><h2>Цены, которые не меняются<br>в кресле</h2></div>
+      <p class="lead">Точную сумму называем после осмотра и снимка. Можно платить частями без переплаты.</p>
+    </div>
+    <div class="price rv">
+      <div class="row"><div><h3>Консультация и осмотр</h3><p>План лечения с ценами на руки</p></div><span class="sum">бесплатно</span><a href="#book" data-s="Консультация">Записаться</a></div>
+      <div class="row"><div><h3>Лечение кариеса</h3><p>Световая пломба, анестезия включена</p></div><span class="sum">от 2 500 сом</span><a href="#book" data-s="Лечение кариеса">Записаться</a></div>
+      <div class="row"><div><h3>Профессиональная чистка</h3><p>Ультразвук и Air Flow, 40 минут</p></div><span class="sum">3 000 сом</span><a href="#book" data-s="Чистка">Записаться</a></div>
+      <div class="row"><div><h3>Удаление зуба</h3><p>Включая зубы мудрости</p></div><span class="sum">от 1 500 сом</span><a href="#book" data-s="Удаление зуба">Записаться</a></div>
+      <div class="row"><div><h3>Имплантация</h3><p>Имплант с установкой, гарантия 10 лет</p></div><span class="sum">от 35 000 сом</span><a href="#book" data-s="Имплантация">Записаться</a></div>
+      <div class="row"><div><h3>Брекеты и элайнеры</h3><p>Для подростков и взрослых</p></div><span class="sum">от 45 000 сом</span><a href="#book" data-s="Брекеты">Записаться</a></div>
+      <div class="row"><div><h3>Детский приём</h3><p>С трёх лет, без спешки и уговоров</p></div><span class="sum">от 1 800 сом</span><a href="#book" data-s="Детский приём">Записаться</a></div>
+    </div>
+    <p class="note">Цены указаны на ноябрь 2026 года. Снимок зуба — 300 сом, при лечении в клинике бесплатно.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <img class="rv" loading="lazy" src="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?auto=format&fit=crop&w=1000&q=75" alt="Врач объясняет пациенту план лечения">
+    <div class="rv">
+      <p class="eyebrow">Как мы работаем</p>
+      <h2>Сначала объясняем, потом лечим</h2>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Показываем снимок</b><span>Вы видите проблему на экране, а не верите на слово.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Даём план с ценами</b><span>На бумаге, с вариантами дешевле и дороже. Решаете вы.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Лечим без боли</b><span>Анестезия входит в цену. Если неприятно — останавливаемся.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Даём гарантию</b><span>Год на пломбы, десять лет на импланты. Записываем в договор.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="doctors">
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Врачи</p><h2>К кому вы попадёте</h2></div></div>
+    <div class="docs">
+      <article class="doc rv"><img loading="lazy" src="https://images.unsplash.com/photo-1758691463582-11aea602cd4a?auto=format&fit=crop&w=700&q=75" alt="Врач клиники"><h3>Азамат Токтосунов</h3><p>Хирург-имплантолог, главный врач</p><small>стаж 16 лет</small></article>
+      <article class="doc rv"><img loading="lazy" src="https://images.unsplash.com/photo-1758599543111-36ce5c34fceb?auto=format&fit=crop&w=700&q=75" alt="Врач клиники"><h3>Айгерим Садыкова</h3><p>Ортодонт, брекеты и элайнеры</p><small>стаж 11 лет</small></article>
+      <article class="doc rv"><img loading="lazy" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=75" alt="Врач клиники"><h3>Тимур Исаев</h3><p>Терапевт, детский стоматолог</p><small>стаж 8 лет</small></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Клиника</p><h2>Как у нас внутри</h2></div><p class="lead">Четыре кабинета, свой рентген и стерилизационная. Парковка во дворе, вход с улицы без ступенек.</p></div>
+    <div class="gal rv">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=900&q=75" alt="Кабинет">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1762625570087-6d98fca29531?auto=format&fit=crop&w=700&q=75" alt="Зона ожидания">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=700&q=75" alt="Врачи за работой">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1000&q=75" alt="Врач смотрит снимок">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Отзывы</p><h2>Что говорят пациенты</h2></div><a class="btn btn-ghost btn-sm" href="#">Все отзывы в 2ГИС</a></div>
+    <div class="revs">
+      <article class="rev rv"><div class="stars">★★★★★</div><p>Боялась стоматологов с детства. Врач сначала всё показал на снимке и объяснил, что будет делать. Два зуба вылечили за один приём, ничего не почувствовала.</p><footer><b>Жылдыз</b> · лечение кариеса</footer></article>
+      <article class="rev rv"><div class="stars">★★★★★</div><p>Сыну шесть лет, до этого в двух клиниках не дал открыть рот. Здесь с ним полчаса просто разговаривали и катали на кресле. На второй приём сам попросился.</p><footer><b>Руслан</b> · детский приём</footer></article>
+      <article class="rev rv"><div class="stars">★★★★★</div><p>Ставил имплант. Цену назвали сразу и она не выросла, хотя в других местах «всплывали» доплаты. Через полгода всё отлично.</p><footer><b>Марат</b> · имплантация</footer></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Вопросы</p><h2>Частые вопросы</h2></div></div>
+    <div class="faq rv">
+      <details open><summary>Можно ли прийти без записи с острой болью?</summary><p>Да. С острой болью принимаем в день обращения, но лучше написать в WhatsApp — подскажем ближайшее свободное время, чтобы не ждать.</p></details>
+      <details><summary>Есть ли рассрочка?</summary><p>На имплантацию и брекеты — рассрочка от клиники до 6 месяцев без процентов и без банка. Нужен только паспорт.</p></details>
+      <details><summary>С какого возраста принимаете детей?</summary><p>С трёх лет. Первый визит — знакомство: ребёнок привыкает к кабинету, а врач смотрит зубы без инструментов.</p></details>
+      <details><summary>Чем можно оплатить?</summary><p>Наличными, картой, через MBank, O!Деньги и Элсом.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="book">
+  <div class="wrap book">
+    <div class="card rv">
+      <p class="eyebrow">Запись</p>
+      <h2>Запишитесь за минуту</h2>
+      <form id="form">
+        <label>Как вас зовут<input name="name" required autocomplete="given-name" placeholder="Имя"></label>
+        <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+996 ___ __ __ __"></label>
+        <label>Что беспокоит
+          <select name="service" id="service">
+            <option>Консультация</option><option>Лечение кариеса</option><option>Чистка</option><option>Удаление зуба</option><option>Имплантация</option><option>Брекеты</option><option>Детский приём</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Отправить в WhatsApp</button>
+        <p class="hint">Откроется WhatsApp с готовым сообщением. Администратор ответит в течение 15 минут в рабочее время.</p>
+      </form>
+    </div>
+    <div class="card contacts rv" id="contacts">
+      <p class="eyebrow">Контакты</p>
+      <h2>Как нас найти</h2>
+      <dl>
+        <div><dt>Адрес</dt><dd>Бишкек, ул. Киевская, 100 · вход со двора</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+996312000000">+996 (312) 00-00-00</a></dd></div>
+        <div><dt>Время работы</dt><dd>Пн–Сб 9:00–20:00 · Вс 10:00–16:00</dd></div>
+      </dl>
+      <iframe class="map" loading="lazy" title="Карта" src="https://www.openstreetmap.org/export/embed.html?bbox=74.585%2C42.868%2C74.615%2C42.882&amp;layer=mapnik"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Арча Дент. Лицензия Минздрава КР.</span>
+    <span>Демонстрационный макет: название, адрес, цены, врачи и отзывы условные.</span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" href="tel:+996312000000">Позвонить</a>
+  <a class="btn btn-primary" href="#book">Записаться</a>
+</div>
+
+<script>
+// Чтобы адаптировать под клиента: поменяйте номер WhatsApp здесь, а название, адрес и цены — в тексте выше.
+const WHATSAPP = '996000000000';
+
+document.getElementById('burger').onclick = () => document.getElementById('nav').classList.toggle('open-menu');
+document.querySelectorAll('#nav nav a').forEach(a => a.onclick = () => document.getElementById('nav').classList.remove('open-menu'));
+
+document.querySelectorAll('[data-s]').forEach(a => a.addEventListener('click', () => {
+  document.getElementById('service').value = a.dataset.s;
+}));
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const text = `Здравствуйте! Хочу записаться на приём.\nИмя: ${f.get('name')}\nТелефон: ${f.get('phone')}\nУслуга: ${f.get('service')}`;
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+});
+
+// статус «открыто/закрыто» по времени Бишкека
+(() => {
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Bishkek' }));
+  const d = now.getDay(), h = now.getHours();
+  const [from, to] = d === 0 ? [10, 16] : [9, 20];
+  const el = document.getElementById('openText');
+  if (h >= from && h < to) el.textContent = `Сегодня работаем до ${to}:00`;
+  else { el.textContent = 'Сейчас закрыто · запись в WhatsApp круглосуточно'; el.previousElementSibling.style.background = 'var(--muted)'; }
+})();
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
