@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aruu Hostel — хостел в центре Бишкека</title>
+<meta name="description" content="Aruu Hostel: капсулы и номера, от 900 сом за ночь, бесплатная стирка, гараж, заселение 24/7. Тыныстанова, 27.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffaf3;--ink:#23201c;--mute:#776d62;--or:#e2662b;--sage:#5f7a63;--sand:#f3e7d6;--line:#eadcc8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:Lora,serif;font-weight:700;letter-spacing:-.01em}
+.demo{background:var(--sand);color:var(--mute);font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 36px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 24px Lora}
+.logo i{width:36px;height:36px;border-radius:50%;background:var(--or);display:grid;place-items:center;color:#fff;font:700 18px Lora;font-style:normal}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+.btn{display:inline-block;padding:15px 26px;background:var(--or);color:#fff;text-decoration:none;font:800 15px Nunito;border-radius:14px;border:0;cursor:pointer}
+.btn:hover{background:#c9541d}
+.btn.s{background:var(--ink)}
+.hero{max-width:1280px;margin:0 auto;padding:20px 36px 70px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:14px;font-weight:600}
+.pill b{color:var(--or)}
+.hero h1{font-size:clamp(44px,5.8vw,84px);line-height:1;margin:20px 0}
+.hero h1 span{color:var(--or);font-style:italic}
+.hero p{color:var(--mute);font-size:19px;max-width:470px}
+.stack{position:relative;height:560px}
+.stack img{position:absolute;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px #23201c22}
+.stack .p1{width:72%;height:78%;right:0;top:0}
+.stack .p2{width:48%;height:46%;left:0;bottom:0;border:8px solid var(--bg)}
+.stack .stk{position:absolute;right:20px;bottom:30px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px #0002;font-size:14px}
+.stk b{font:700 30px Lora;display:block;line-height:1}
+.bookbar{max-width:1280px;margin:0 auto 20px;padding:0 36px}
+.bk{background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px;display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr auto;gap:10px;align-items:end;box-shadow:0 20px 50px #23201c10}
+.bk>*{min-width:0}
+.bk label{display:block;padding:8px 12px;border-radius:14px;background:var(--bg)}
+.bk small{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.bk input,.bk select{border:0;background:transparent;font:600 16px Nunito;color:var(--ink);width:100%;padding:4px 0}
+.bk .tot{padding:8px 12px}
+.bk .tot b{font:700 24px Lora;color:var(--or)}
+.bk .btn{height:100%;padding:0 26px;min-height:58px}
+.hint{font-size:13px;color:var(--mute);margin-top:10px;padding-left:6px}
+section{max-width:1280px;margin:0 auto;padding:100px 36px}
+.k{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-bottom:12px}
+h2{font-size:clamp(34px,4.2vw,58px);line-height:1.05}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.room{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.room img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.room div{padding:26px 28px 30px}
+.room h3{font-size:28px}
+.room p{color:var(--mute);margin-top:6px}
+.room .pr{margin-top:18px;font-weight:800}
+.room .pr b{font:700 30px Lora;color:var(--or)}
+.free{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.free div{background:var(--sand);border-radius:22px;padding:26px}
+.free .ic{font:700 15px Lora;color:var(--or)}
+.free b{display:block;font:700 22px Lora;margin:12px 0 4px}
+.free span{color:var(--mute);font-size:15px}
+.tour{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.tour img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.tour img:nth-child(2n){margin-top:40px}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.where img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.where dl{margin-top:26px;display:grid;gap:16px}
+.where dt{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+.where dd{font-size:19px;font-weight:600}
+footer{background:var(--ink);color:#bfb4a6;text-align:center;padding:40px 20px 110px;font-size:14px}
+footer b{color:#fff;font:700 24px Lora;display:block;margin-bottom:6px}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.where{grid-template-columns:1fr}
+.stack{height:440px}
+.bk{grid-template-columns:1fr 1fr}
+.bk .btn{grid-column:span 2}
+.free{grid-template-columns:1fr 1fr}
+.tour{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+header{padding:14px 18px}header .btn{display:none}
+.hero{padding:10px 18px 50px}.hero h1{font-size:12.5vw}
+.stack{height:360px}
+.bookbar,section{padding-left:18px;padding-right:18px}
+section{padding-top:70px;padding-bottom:70px}
+.rooms{grid-template-columns:1fr}
+.free{grid-template-columns:1fr}
+.tour img:nth-child(2n){margin-top:24px}
+.bk{grid-template-columns:1fr}.bk .btn{grid-column:auto}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;gap:8px;background:#fffaf3ee;border-top:1px solid var(--line)}
+.mcta a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Aruu Hostel. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo"><i>a</i>Aruu Hostel</a>
+<nav><a href="#rooms">Места</a><a href="#free">Включено</a><a href="#tour">Фото</a><a href="#where">Как найти</a></nav>
+<a href="#book" class="btn">Забронировать</a>
+</header>
+
+<div class="hero">
+<div>
+<span class="pill"><b>5,0</b> · 111 отзывов в 2ГИС</span>
+<h1>Дом в Бишкеке <span>на пару ночей</span></h1>
+<p>Чистые капсулы и уютные номера, двор с зеленью, стирка без доплаты и заселение в любое время суток. Тыныстанова, 27.</p>
+</div>
+<div class="stack">
+<img class="p1" src="photos/a01.jpg" alt="Гостиная хостела">
+<img class="p2" src="photos/a05.jpg" alt="Двор">
+<div class="stk"><b>24/7</b>заселение</div>
+</div>
+</div>
+
+<div class="bookbar" id="book">
+<form class="bk" id="f">
+<label><small>Заезд</small><input type="date" id="in" required></label>
+<label><small>Выезд</small><input type="date" id="out" required></label>
+<label><small>Гостей</small><select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+<div class="tot"><small style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)">Ориентировочно</small><br><b id="sum">—</b></div>
+<button class="btn">Спросить в WhatsApp</button>
+</form>
+<p class="hint">Расчёт по 900–1100 сом за место в ночь. Точную цену и свободные места подтвердит администратор.</p>
+</div>
+
+<section id="rooms">
+<div class="k">Где спать</div>
+<h2>Капсула или номер —<br>как вам удобнее</h2>
+<div class="rooms">
+<div class="room"><img src="photos/a24.jpg" alt="Капсулы" loading="lazy"><div><h3>Капсулы</h3><p>Своё спальное место — когда нужен сон, а не целый номер. До 32 мест в хостеле.</p><div class="pr">от <b>900</b> сом / ночь</div></div></div>
+<div class="room"><img src="photos/a31.jpg" alt="Номер" loading="lazy"><div><h3>Номера</h3><p>Кровать, окно и тишина — для пары или тех, кто приехал надолго.</p><div class="pr">цена — <b style="font-size:22px">уточняйте</b></div></div></div>
+</div>
+</section>
+
+<section id="free" style="padding-top:0">
+<div class="k">Уже в цене</div>
+<h2>То, за что в других местах<br>просят доплату</h2>
+<div class="free">
+<div><div class="ic">01</div><b>Стирка</b><span>Бесплатно — удобно, если вы в дороге.</span></div>
+<div><div class="ic">02</div><b>Гараж</b><span>Машину есть где оставить.</span></div>
+<div><div class="ic">03</div><b>Wi-Fi</b><span>Во всём хостеле.</span></div>
+<div><div class="ic">04</div><b>Заселение 24/7</b><span>Хоть с ночного рейса.</span></div>
+</div>
+</section>
+
+<section id="tour" style="padding-top:0">
+<div class="k">Внутри</div>
+<h2>Посмотрите, прежде чем ехать</h2>
+<div class="tour">
+<img src="photos/a04.jpg" alt="" loading="lazy">
+<img src="photos/a12.jpg" alt="" loading="lazy">
+<img src="photos/a09.jpg" alt="" loading="lazy">
+<img src="photos/a20.jpg" alt="" loading="lazy">
+<img src="photos/a30.jpg" alt="" loading="lazy">
+<img src="photos/a16.jpg" alt="" loading="lazy">
+<img src="photos/a32.jpg" alt="" loading="lazy">
+<img src="photos/a21.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<section id="where" style="padding-top:0">
+<div class="where">
+<img src="photos/a21.jpg" alt="Двор хостела" loading="lazy">
+<div>
+<div class="k">Как найти</div>
+<h2>Тыныстанова, 27</h2>
+<dl>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996501155222">+996 501 155 222</a></dd>
+<dt>Телефон</dt><dd><a href="tel:+996224002467">+996 224 002 467</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/aruuhostel">@aruuhostel</a></dd>
+<dt>Ресепшен</dt><dd>круглосуточно</dd>
+</dl>
+<p style="margin-top:26px"><a class="btn s" href="https://2gis.kg/bishkek/search/Aruu%20Hostel">Открыть в 2ГИС</a></p>
+</div>
+</div>
+</section>
+
+<footer><b>Aruu Hostel</b>Бишкек, Тыныстанова, 27 · заселение 24/7</footer>
+<div class="mcta"><a href="#book" class="btn">Даты</a><a href="https://wa.me/996501155222" class="btn s">WhatsApp</a></div>
+<script>
+var a=document.getElementById('in'),b=document.getElementById('out'),g=document.getElementById('g');
+var t=new Date();a.valueAsDate=t;var t2=new Date(t);t2.setDate(t.getDate()+2);b.valueAsDate=t2;
+function calc(){var n=Math.round((b.valueAsDate-a.valueAsDate)/864e5),p=parseInt(g.value);
+document.getElementById('sum').textContent=n>0?(900*n*p).toLocaleString('ru')+'–'+(1100*n*p).toLocaleString('ru')+' с':'—';return n}
+[a,b,g].forEach(function(e){e.onchange=calc});calc();
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var n=calc();
+var m='Здравствуйте! Хочу забронировать место в Aruu Hostel.\nЗаезд: '+a.value+'\nВыезд: '+b.value+' ('+n+' ноч.)\nГостей: '+g.value+'\nЕсть свободные места?';
+window.open('https://wa.me/996501155222?text='+encodeURIComponent(m),'_blank')};
+</script>
+</body>
+</html>

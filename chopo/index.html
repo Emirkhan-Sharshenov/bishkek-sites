@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Чопо Art Studio — гончарная студия на Токтогула</title>
+<meta name="description" content="Гончарная студия Чопо: мастер-классы на гончарном круге для одного, пары или компании. Токтогула, 56. Ежедневно 11:00–20:30 по записи.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--clay:#b8582f;--clay2:#d9845a;--paper:#f6efe4;--sand:#ead9c3;--green:#1f4a38;--ink:#2a1d16;--mute:#7d6a5c;--line:#dccbb6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 Jost,sans-serif;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.demo{background:var(--green);color:#f1e8da;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;max-width:1200px;margin:0 auto}
+.logo{font:400 26px Prata;display:flex;align-items:center;gap:12px}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:30px;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--clay);color:#fff;border:0;border-radius:14px;padding:15px 26px;font:500 15px Jost;cursor:pointer;transition:.2s}
+.btn:hover{background:#9f4824}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--paper)}
+.hero{max-width:1200px;margin:0 auto;padding:30px 32px 90px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero small{color:var(--clay);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1{font:400 clamp(46px,6vw,86px)/1.02 Prata;margin:18px 0 24px;letter-spacing:-.01em}
+h1 i{color:var(--clay);font-style:italic}
+.hero p{font-size:19px;color:#5a4739;max-width:470px}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.meta{display:flex;gap:28px;margin-top:40px;font-size:14px;color:var(--mute)}
+.meta b{display:block;font:400 30px Prata;color:var(--ink)}
+.vessel{position:relative;height:600px}
+.vessel .main{position:absolute;inset:0 40px 0 0;border-radius:48% 48% 22px 22px/36% 36% 22px 22px;overflow:hidden}
+.vessel .spin{position:absolute;right:0;top:40px;width:150px;height:150px;animation:sp 22s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.vessel .chip{position:absolute;left:-18px;bottom:46px;background:var(--paper);border-radius:18px;padding:16px 20px;box-shadow:0 16px 40px rgba(60,30,10,.18);max-width:230px;font-size:14px;line-height:1.4}
+.vessel .chip b{font:400 22px Prata;display:block}
+.word{background:var(--green);color:var(--paper);padding:80px 0}
+.word .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.word .big{font:400 clamp(64px,9vw,130px)/1 Prata;color:var(--clay2)}
+.word p{font-size:21px;line-height:1.55;color:#e2d8c8}
+.word p em{font-style:normal;color:var(--clay2)}
+section{padding:110px 0}
+h2{font:400 clamp(34px,4.2vw,56px)/1.08 Prata;margin-bottom:16px}
+.sub{color:var(--mute);max-width:560px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px;counter-reset:s}
+.st{min-width:0}
+.st .ph{height:260px;border-radius:140px 140px 18px 18px;overflow:hidden;margin-bottom:20px}
+.st h3{font:400 22px Prata;margin-bottom:6px}
+.st h3:before{counter-increment:s;content:"0" counter(s) " ";color:var(--clay);font-size:16px;font-family:Jost;font-weight:600;margin-right:6px}
+.st p{font-size:15px;color:var(--mute)}
+.calc{background:var(--sand);border-radius:32px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:52px}
+.opt{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
+.opt label{border:1.5px solid var(--line);background:var(--paper);border-radius:20px;padding:20px;cursor:pointer;transition:.2s;display:block}
+.opt input{display:none}
+.opt label:has(input:checked){border-color:var(--clay);box-shadow:0 0 0 3px rgba(184,88,47,.15)}
+.opt b{font:400 20px Prata;display:block;margin-bottom:4px}
+.opt span{font-size:14px;color:var(--mute)}
+.l{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:10px;display:block}
+.ppl{display:flex;gap:10px;flex-wrap:wrap}
+.ppl button{border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 18px;font:500 15px Jost;cursor:pointer;color:var(--ink)}
+.ppl button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+input,select{width:100%;border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:13px 14px;font:400 16px Jost;color:var(--ink)}
+.ticket{background:var(--paper);border-radius:24px;padding:34px;position:relative;align-self:start}
+.ticket:before,.ticket:after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--sand);top:148px}
+.ticket:before{left:-13px}.ticket:after{right:-13px}
+.ticket h3{font:400 24px Prata;margin-bottom:4px}
+.ticket .pr{font:400 54px Prata;color:var(--clay);margin:16px 0 8px;line-height:1}
+.ticket .note{font-size:14px;color:var(--mute);border-bottom:2px dashed var(--line);padding-bottom:24px;margin-bottom:22px}
+.ticket ul{list-style:none;display:grid;gap:8px;font-size:15px;margin-bottom:26px}
+.ticket li:before{content:"— ";color:var(--clay)}
+.shelf{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:50px}
+.shelf div{border-radius:18px;overflow:hidden;aspect-ratio:3/4}
+.shelf div:nth-child(2n){transform:translateY(34px)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:80px}
+.rev{background:#fff8ee;border:1px solid var(--line);border-radius:24px;padding:30px}
+.rev p{font:400 19px/1.5 Prata;margin-bottom:16px}
+.rev small{color:var(--mute)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:32px;overflow:hidden;background:var(--green);color:var(--paper)}
+.visit .in{padding:56px}
+.visit h2{color:var(--paper)}
+.visit dl{display:grid;grid-template-columns:120px 1fr;gap:12px 20px;margin:28px 0 34px;font-size:16px}
+.visit dt{color:#a9c0b2}
+.visit .ph{min-height:420px}
+footer{text-align:center;padding:40px 16px;color:var(--mute);font-size:14px}
+.mcta{display:none}
+@media(max-width:1000px){
+.hero,.calc,.visit,.word .wrap{grid-template-columns:minmax(0,1fr)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
+.revs{grid-template-columns:minmax(0,1fr)}
+nav{display:none}
+.vessel{height:500px}
+}
+@media(max-width:600px){
+.wrap,.hero{padding-left:16px;padding-right:16px}
+header{padding:16px}header .btn{display:none}
+h1{font-size:44px}
+.hero p{font-size:17px}
+.vessel{height:400px;overflow:hidden}.vessel .main{inset:0 20px 0 0}.vessel .spin{width:100px;height:100px;top:10px}.vessel .chip{left:0;bottom:20px;max-width:190px}
+section{padding:70px 0}
+.word{padding:56px 0}.word p{font-size:18px}
+.steps{gap:14px}.st .ph{height:180px}.st h3{font-size:18px}.st p{font-size:14px}
+.calc{padding:24px 16px;border-radius:24px}
+.opt{grid-template-columns:minmax(0,1fr)}
+.f2{grid-template-columns:minmax(0,1fr)}
+.ticket{padding:26px 20px}.ticket:before,.ticket:after{display:none}
+.shelf{gap:8px}.shelf div:nth-child(2n){transform:translateY(16px)}
+.visit .in{padding:30px 20px}.visit dl{grid-template-columns:90px minmax(0,1fr)}
+.visit .ph{min-height:260px}
+.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+.mcta a{flex:1}
+footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Чопо Art Studio. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+  <a href="#" class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#b8582f" stroke-width="2"><path d="M12 6h16M14 6c0 6-6 9-6 18a12 10 0 0 0 24 0c0-9-6-12-6-18"/><path d="M9 24c6 3 16 3 22 0" stroke="#1f4a38"/></svg>Чопо</a>
+  <nav><a href="#how">Как проходит</a><a href="#price">Пакеты</a><a href="#works">Работы</a><a href="#visit">Адрес</a></nav>
+  <a href="#price" class="btn">Записаться</a>
+</header>
+
+<div class="hero">
+  <div>
+    <small>Гончарная студия · Токтогула, 56</small>
+    <h1>Слепите свою <i>первую кружку</i> за один вечер</h1>
+    <p>Садитесь за гончарный круг вместе с мастером. Опыт не нужен — нужно только желание испачкать руки в глине. Одному, вдвоём или компанией.</p>
+    <div class="cta"><a href="#price" class="btn">Выбрать пакет</a><a href="#how" class="btn alt">Как это проходит</a></div>
+    <div class="meta"><div><b>5,0</b>181 отзыв в 2ГИС</div><div><b>11–20:30</b>каждый день по записи</div></div>
+  </div>
+  <div class="vessel">
+    <div class="main"><img src="photos/c04.jpg" alt="Глина на гончарном круге"></div>
+    <svg class="spin" viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="62" fill="#1f4a38"/><text font-family="Jost" font-size="17" letter-spacing="5" fill="#b8582f"><textPath href="#cp">ЧОПО · ГЛИНА · КРУГ · ОГОНЬ · ЧОПО · ГЛИНА · </textPath></text><text x="100" y="108" text-anchor="middle" font-family="Prata" font-size="22" fill="#f6efe4">2,5 ч</text></svg>
+    <div class="chip"><b>«Ушло 2,5 часа»</b>и это было здорово — пишут гости, которые лепили кружки вдвоём</div>
+  </div>
+</div>
+
+<div class="word"><div class="wrap">
+  <div class="big">чопо</div>
+  <p>По-кыргызски — <em>глина</em>. В студии всё вокруг неё: гончарные круги, полки с кружками гостей, стены в национальных узорах и мастер, который <em>терпеливо объясняет каждое движение</em>.</p>
+</div></div>
+
+<section id="how"><div class="wrap">
+  <h2>Как проходит занятие</h2>
+  <p class="sub">От комка глины до кружки с вашим рисунком.</p>
+  <div class="steps">
+    <div class="st"><div class="ph"><img src="photos/c37.jpg" alt="" loading="lazy"></div><h3>Центровка</h3><p>Мастер показывает, как поймать глину на круге и не дать ей уйти в сторону.</p></div>
+    <div class="st"><div class="ph"><img src="photos/c20.jpg" alt="" loading="lazy"></div><h3>Форма</h3><p>Вытягиваете стенки и решаете: кружка, пиала или вазочка.</p></div>
+    <div class="st"><div class="ph"><img src="photos/c19.jpg" alt="" loading="lazy"></div><h3>Декор</h3><p>Ручка, рисунок, надпись — всё, что делает вещь вашей.</p></div>
+    <div class="st"><div class="ph"><img src="photos/c40.jpg" alt="" loading="lazy"></div><h3>Обжиг</h3><p>Изделие сушат и обжигают в печи. Когда можно забрать — подскажет мастер.</p></div>
+  </div>
+</div></section>
+
+<section id="price" style="padding-top:0"><div class="wrap">
+  <div class="calc">
+    <div>
+      <h2>Выберите формат</h2>
+      <p class="sub">Цены — из карточки студии в 2ГИС. Состав пакета и время мастер уточнит в WhatsApp.</p>
+      <div class="opt">
+        <label><input type="radio" name="room" value="hall" checked><b>Общий зал</b><span>Пакет «Стандарт плюс» — уютно, рядом другие гости</span></label>
+        <label><input type="radio" name="room" value="vip"><b>Отдельная комната</b><span>Пакет VIP — только вы и мастер</span></label>
+      </div>
+      <span class="l">Сколько вас</span>
+      <div class="ppl" id="ppl"><button data-n="1">Один</button><button data-n="2" class="on">Вдвоём</button><button data-n="3">Компания 3+</button></div>
+      <div class="f2">
+        <div><span class="l">Дата</span><input type="date" id="d"></div>
+        <div><span class="l">Время</span><select id="t"></select></div>
+      </div>
+      <div class="f2">
+        <div><span class="l">Повод</span><select id="why"><option>Просто попробовать</option><option>Свидание</option><option>Подарок / сертификат</option><option>День рождения</option><option>Встреча с подругами</option></select></div>
+        <div><span class="l">Имя</span><input id="nm" placeholder="Ваше имя"></div>
+      </div>
+    </div>
+    <div class="ticket">
+      <h3 id="tt">Стандарт плюс · вдвоём</h3>
+      <span style="color:var(--mute);font-size:14px" id="tw">Общий зал</span>
+      <div class="pr" id="pr">3 450 с</div>
+      <div class="note" id="note">за двоих, по данным 2ГИС</div>
+      <ul><li>Работа на гончарном круге с мастером</li><li>Глина и инструменты студии</li><li>Изделие остаётся вам на память</li></ul>
+      <button class="btn" id="send" style="width:100%">Записаться в WhatsApp</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="works" style="padding-top:0"><div class="wrap">
+  <h2>С полок студии</h2>
+  <p class="sub">Кружки, пиалы и вазы, которые гости сделали своими руками.</p>
+  <div class="shelf">
+    <div><img src="photos/c06.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/c33.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/c14.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/c35.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/c32.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/c36.jpg" alt="" loading="lazy"></div>
+  </div>
+  <div class="revs">
+    <div class="rev"><p>«Мы с подругой на гончарном кругу вместе с мастером сделали кружки. Мастер очень терпеливо всё объяснял. Атмосферно».</p><small>Отзыв в 2ГИС</small></div>
+    <div class="rev"><p>«Персонал приятный, отзывчивый, дружелюбный! Атмосфера тёплая. Ещё нигде такого не видела».</p><small>Aliya, отзыв в 2ГИС</small></div>
+    <div class="rev"><p>«Хорошее место для совместного времяпровождения. Было очень увлекательно сделать что-то своими руками».</p><small>Айдана, отзыв в 2ГИС</small></div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+  <div class="visit">
+    <div class="in">
+      <h2>Ждём в студии</h2>
+      <dl>
+        <dt>Адрес</dt><dd>ул. Токтогула, 56, 1 этаж, Свердловский район</dd>
+        <dt>Часы</dt><dd>Ежедневно 11:00–20:30, по предварительной записи</dd>
+        <dt>Телефон</dt><dd><a href="tel:+996702883388">+996 702 883 388</a></dd>
+        <dt>Оплата</dt><dd>Карта, наличные, перевод, QR</dd>
+      </dl>
+      <div class="cta"><a class="btn" href="https://wa.me/996702883388" target="_blank">Написать в WhatsApp</a><a class="btn alt" style="color:var(--paper);border-color:var(--paper)" href="https://2gis.kg/bishkek/firm/70000001066727421" target="_blank">Маршрут в 2ГИС</a></div>
+    </div>
+    <div class="ph"><img src="photos/c22.jpg" alt="Студия Чопо" loading="lazy"></div>
+  </div>
+</div></section>
+
+<footer>Чопо Art Studio · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#price">Записаться</a><a class="btn alt" style="background:var(--paper)" href="tel:+996702883388">Позвонить</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const P={hall:{1:1850,2:3450,name:'Стандарт плюс',where:'Общий зал'},vip:{1:2600,2:4550,name:'VIP',where:'Отдельная комната'}};
+let n=2;
+const t=$('#t');for(let h=11;h<=19;h++)for(const m of['00','30'])t.add(new Option(`${h}:${m}`));t.value='18:00';
+const d=$('#d');d.valueAsDate=new Date();d.min=d.value;
+$$('#ppl button').forEach(b=>b.onclick=()=>{$$('#ppl button').forEach(x=>x.classList.remove('on'));b.classList.add('on');n=+b.dataset.n;upd()});
+$$('input[name=room]').forEach(r=>r.onchange=upd);
+const fmt=x=>x.toLocaleString('ru-RU')+' с';
+function cur(){const r=$('input[name=room]:checked').value;return P[r]}
+function upd(){const p=cur();const who=n===1?'один':n===2?'вдвоём':'компания';$('#tt').textContent=`${p.name} · ${who}`;$('#tw').textContent=p.where;if(n<3){$('#pr').textContent=fmt(p[n]);$('#note').textContent=(n===1?'за одного':'за двоих')+', по данным 2ГИС'}else{$('#pr').textContent='от '+fmt(p[1])+'/чел';$('#note').textContent='для компании цену подскажет студия'}}
+upd();
+$('#send').onclick=()=>{const p=cur();const date=new Date(d.value).toLocaleDateString('ru-RU',{day:'numeric',month:'long'});let s=`Здравствуйте! Хочу записаться на гончарный мастер-класс: ${p.where}, пакет «${p.name}», ${n===3?'компания 3+ человек':n===1?'1 человек':'2 человека'}. Дата: ${date}, ${t.value}. Повод: ${$('#why').value}.`;const nm=$('#nm').value.trim();if(nm)s+=` Меня зовут ${nm}.`;window.open('https://wa.me/996702883388?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

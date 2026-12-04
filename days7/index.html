@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Автомойка 7 Days — 24/7 в Бишкеке</title>
+<meta name="description" content="Автомойка 7 Days работает круглосуточно. Комплексная мойка от 700 сом, химчистка, полировка. Тон, 28к.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090c;--card:#10141a;--ink:#f2f5f8;--mute:#8994a3;--cy:#7ff3ff;--line:#1e2530}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.hex{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 1l26 15v30L28 61 2 46V16zM28 61v36M2 46L-24 61M54 46l26 15' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.5'/%3E%3C/svg%3E")}
+.demo{background:#000;color:#6b7684;font-size:12px;text-align:center;padding:8px 14px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 32px;background:#07090cdd;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font:800 20px Unbounded;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:34px;background:var(--cy);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;font:800 13px Unbounded;color:#000;font-style:normal}
+.live{display:flex;align-items:center;gap:10px;font:600 13px Manrope;color:var(--cy)}
+.live i{width:8px;height:8px;border-radius:50%;background:#3dff8a;box-shadow:0 0 12px #3dff8a;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.3}}
+.hero{position:relative;min-height:92vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:60px 32px;max-width:1360px;margin:0 auto}
+.hero h1{font:800 clamp(44px,6.4vw,104px)/.95 Unbounded;letter-spacing:-.03em}
+.hero h1 b{color:var(--cy);text-shadow:0 0 40px #7ff3ff66}
+.hero p{margin:24px 0 32px;color:var(--mute);font-size:18px;max-width:460px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;background:var(--cy);color:#001014;text-decoration:none;font:700 15px Manrope;border-radius:14px;border:0;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink);border:1px solid #2c3542}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.clock{margin-top:44px;display:flex;gap:30px;flex-wrap:wrap}
+.clock div{font-size:13px;color:var(--mute)}
+.clock b{display:block;font:600 28px Unbounded;color:var(--ink)}
+.shot{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px var(--line),0 40px 120px #7ff3ff1a}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot .tag{position:absolute;left:16px;bottom:16px;right:16px;background:#07090ccc;backdrop-filter:blur(8px);border:1px solid #ffffff1a;border-radius:16px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.shot .tag b{font:600 20px Unbounded}
+section{max-width:1360px;margin:0 auto;padding:100px 32px}
+.k{font:600 12px Unbounded;letter-spacing:.2em;text-transform:uppercase;color:var(--cy);margin-bottom:16px}
+h2{font:800 clamp(32px,4.4vw,60px)/1 Unbounded;letter-spacing:-.02em}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.svc label{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;cursor:pointer;transition:.25s}
+.svc label:hover{border-color:#2f3a48}
+.svc input{position:absolute;opacity:0}
+.svc label:has(input:checked){border-color:var(--cy);box-shadow:0 0 0 1px var(--cy),0 0 40px #7ff3ff22}
+.svc .ck{position:absolute;top:22px;right:22px;width:24px;height:24px;border-radius:8px;border:1px solid #3a4554;display:grid;place-items:center;font-size:14px;color:transparent}
+.svc label:has(input:checked) .ck{background:var(--cy);border-color:var(--cy);color:#000}
+.svc b{display:block;font:600 18px Unbounded;margin-bottom:8px;padding-right:30px}
+.svc span{color:var(--mute);font-size:15px}
+.svc em{display:block;margin-top:14px;font:600 14px Manrope;font-style:normal;color:var(--cy)}
+.sum{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.sum p{color:var(--mute);font-size:15px}
+.sum p b{color:var(--ink)}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px;margin-top:44px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+.gal img:first-child{grid-row:span 2}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:44px}
+.perks div{background:var(--bg);padding:30px 24px}
+.perks b{display:block;font:600 17px Unbounded;margin:14px 0 6px}
+.perks span{color:var(--mute);font-size:14px}
+.perks svg{width:28px;height:28px;stroke:var(--cy);fill:none;stroke-width:1.6}
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:44px}
+.contact .map{border-radius:20px;overflow:hidden;min-height:340px;position:relative}
+.contact .map img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.contact .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:20px}
+.box small{display:block;color:var(--mute);font-size:13px}
+.box b{font:600 20px Unbounded}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 20px 110px;border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:960px){
+.hero{grid-template-columns:1fr;min-height:auto}
+.svc{grid-template-columns:1fr 1fr}
+.perks{grid-template-columns:1fr 1fr}
+.contact{grid-template-columns:1fr}
+.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
+}
+@media(max-width:600px){
+header{padding:14px 18px}.live span{display:none}
+.hero{padding:40px 18px}.hero h1{font-size:11.6vw}
+section{padding:70px 18px}
+.svc{grid-template-columns:1fr}
+.perks{grid-template-columns:1fr}
+.clock{gap:22px}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:8px;padding:10px;background:#07090cee;border-top:1px solid var(--line)}
+.mcta a{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body class="hex">
+<div class="demo">Демо-концепт сайта для автомойки 7 Days. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo"><i>7</i>7 Days</a>
+<div class="live"><i></i><span id="now">Открыто сейчас · 24/7</span></div>
+</header>
+
+<div class="hero">
+<div>
+<div class="k">Автомойка · Тон, 28к</div>
+<h1>Чистая машина <b>в любой час</b></h1>
+<p>Работаем круглосуточно, без выходных. Приезжайте в 3 ночи после смены или в 7 утра перед встречей — бокс открыт, кофе горячий.</p>
+<div class="ctas"><a href="tel:+996770003583" class="btn">Позвонить</a><a href="#svc" class="btn o">Выбрать услуги</a></div>
+<div class="clock">
+<div><b>24/7</b>без выходных</div>
+<div><b>4,8</b>260 отзывов в 2ГИС</div>
+<div><b>от 700 с</b>комплекс</div>
+</div>
+</div>
+<div class="shot"><img src="photos/d01.jpg" alt="Автомойка 7 Days"><div class="tag"><span>Шестигранный свет — видно каждую каплю</span><b>24/7</b></div></div>
+</div>
+
+<section id="svc">
+<div class="k">Услуги</div>
+<h2>Отметьте, что нужно</h2>
+<div class="svc">
+<label><input type="checkbox" value="Комплексная мойка" checked><i class="ck">✓</i><b>Комплексная мойка</b><span>Кузов и салон за один заезд.</span><em>от 700 сом</em></label>
+<label><input type="checkbox" value="Бесконтактная мойка"><i class="ck">✓</i><b>Бесконтактная</b><span>Пена и вода под давлением, без щёток по лаку.</span><em>цена — по телефону</em></label>
+<label><input type="checkbox" value="Химчистка салона"><i class="ck">✓</i><b>Химчистка салона</b><span>Сиденья, потолок, ковры — по-настоящему чисто.</span><em>цена — по телефону</em></label>
+<label><input type="checkbox" value="Мойка двигателя"><i class="ck">✓</i><b>Мойка двигателя</b><span>Подкапотное пространство — по запросу.</span><em>цена — по телефону</em></label>
+<label><input type="checkbox" value="Полировка"><i class="ck">✓</i><b>Полировка</b><span>Убираем мелкие царапины и возвращаем блеск.</span><em>цена — по телефону</em></label>
+<label><input type="checkbox" value="Мойка грузовика"><i class="ck">✓</i><b>Грузовые авто</b><span>Моем не только легковые.</span><em>цена — по телефону</em></label>
+</div>
+<div class="sum"><p>Вы выбрали: <b id="pick">Комплексная мойка</b></p><a href="tel:+996770003583" class="btn" id="call">Позвонить и записаться</a></div>
+</section>
+
+<section style="padding-top:0">
+<div class="k">Бокс</div>
+<h2>Сюда приезжают<br>на G-классе</h2>
+<div class="gal">
+<img src="photos/d07.jpg" alt="" loading="lazy">
+<img src="photos/d16.jpg" alt="" loading="lazy">
+<img src="photos/d06.jpg" alt="" loading="lazy">
+<img src="photos/d14.jpg" alt="" loading="lazy">
+<img src="photos/d23.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="k">Пока моем</div>
+<h2>Ожидание без скуки</h2>
+<div class="perks">
+<div><svg viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/></svg><b>Кофе</b><span>Горячий, пока ждёте машину.</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M12 20h.01"/></svg><b>Wi-Fi</b><span>Можно поработать или досмотреть серию.</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/></svg><b>Тёплый зал</b><span>Зимой не нужно стоять на улице.</span></div>
+<div><svg viewBox="0 0 24 24"><path d="M3 13h18l-2-6H5zM5 13v5h3v-2h8v2h3v-5"/></svg><b>До 3 машин</b><span>Сразу — меньше очередь.</span></div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="k">Контакты</div>
+<h2>Тон, 28к</h2>
+<div class="contact">
+<div class="map"><img src="photos/d17.jpg" alt="Вход автомойки" loading="lazy"></div>
+<div class="box">
+<div><small>Телефон</small><b><a href="tel:+996770003583">+996 770 003 583</a></b></div>
+<div><small>Telegram</small><b><a href="https://t.me/+996506950707">+996 506 950 707</a></b></div>
+<div><small>Instagram</small><b><a href="https://instagram.com/automoika24.7">@automoika24.7</a></b></div>
+<div><small>Режим</small><b>Круглосуточно</b></div>
+<a href="https://2gis.kg/bishkek/search/7%20Days%20автомойка" class="btn o" style="justify-content:center">Маршрут в 2ГИС</a>
+</div>
+</div>
+</section>
+
+<footer>Автомойка 7 Days · Бишкек, Тон, 28к · круглосуточно</footer>
+<div class="mcta"><a href="tel:+996770003583" class="btn">Позвонить</a><a href="https://t.me/+996506950707" class="btn o">Telegram</a></div>
+<script>
+var h=new Date().getHours();document.getElementById('now').textContent='Открыто сейчас, '+String(h).padStart(2,'0')+':'+String(new Date().getMinutes()).padStart(2,'0')+' · 24/7';
+function upd(){var v=[].map.call(document.querySelectorAll('.svc input:checked'),function(i){return i.value});document.getElementById('pick').textContent=v.length?v.join(', '):'ничего не выбрано'}
+document.querySelectorAll('.svc input').forEach(function(i){i.onchange=upd});
+</script>
+</body>
+</html>

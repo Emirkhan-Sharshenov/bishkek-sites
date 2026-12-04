@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M clinic — косметология на Жумабека</title>
+<meta name="description" content="M clinic — косметологическая клиника в Бишкеке: дерматокосметолог, лазерная и аппаратная косметология, чистки, пилинги, удаление перманента и тату. Жумабека, 199.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f6;--paper:#fff;--ink:#1d2321;--mute:#6c7571;--mint:#9cc3b5;--deep:#2f4a42;--line:#dfe4e1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.7 'IBM Plex Sans',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:Forum,serif;font-weight:400;line-height:1.02}
+.demo{background:var(--deep);color:#b9cec6;font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 44px;max-width:1320px;margin:0 auto;border-bottom:1px solid var(--line)}
+.logo{font:400 28px Forum;text-decoration:none;letter-spacing:.04em}
+.logo b{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--ink);border-radius:50%;margin-right:10px;font-weight:400}
+nav{display:flex;gap:30px;font-size:14px;font-weight:400}
+nav a{text-decoration:none}nav a:hover{color:var(--deep)}
+.btn{display:inline-block;padding:15px 28px;background:var(--deep);color:#fff;text-decoration:none;font:400 15px 'IBM Plex Sans';border:0;cursor:pointer;border-radius:2px;letter-spacing:.02em}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.hero .t{padding:80px 60px 70px 44px;border-right:1px solid var(--line)}
+.hero h1{font-size:clamp(52px,6.6vw,104px)}
+.hero p{margin:26px 0 34px;color:var(--mute);font-size:19px;max-width:460px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .i{position:relative;background:#dfe7e3}
+.hero .i img{width:100%;height:100%;object-fit:cover;display:block;min-height:520px}
+.hero .i .r{position:absolute;right:24px;top:24px;background:#fffffff2;padding:16px 20px;text-align:center}
+.r b{display:block;font:400 40px Forum;line-height:1}
+.r span{font-size:12px;color:var(--mute)}
+section{max-width:1320px;margin:0 auto;padding:110px 44px}
+.k{font-size:12px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--deep);margin-bottom:16px}
+h2{font-size:clamp(40px,4.8vw,68px)}
+.concern{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;margin-top:44px;align-items:start}
+.cl{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
+.cl button{display:flex;justify-content:space-between;align-items:center;padding:20px 4px;border:0;border-bottom:1px solid var(--line);background:transparent;cursor:pointer;font:400 26px Forum;color:var(--ink);text-align:left}
+.cl button:after{content:"";width:12px;height:12px;border-radius:50%;border:1px solid var(--ink)}
+.cl button.on{color:var(--deep)}
+.cl button.on:after{background:var(--mint);border-color:var(--deep)}
+.card{background:var(--paper);border:1px solid var(--line);padding:34px}
+.card h3{font-size:36px}
+.card p{color:var(--mute);margin:10px 0 22px}
+.proc{display:grid;gap:10px}
+.proc div{display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--bg);font-weight:400}
+.proc div:before{content:"";width:6px;height:6px;background:var(--deep);border-radius:50%;flex:none}
+.card small{display:block;margin-top:20px;color:var(--mute);font-size:13px}
+.card .btn{margin-top:22px}
+.all{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:44px}
+.all div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 20px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+.all i{font-style:normal;font-size:12px;color:var(--mute)}
+.all b{font:400 22px Forum;line-height:1.15}
+.room{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.room img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:44px}
+.rev p{font:400 24px/1.35 Forum}
+.rev span{display:block;margin-top:12px;font-size:13px;color:var(--mute)}
+.visit{background:var(--deep);color:#e6eeea}
+.visit .in{max-width:1320px;margin:0 auto;padding:100px 44px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.visit .k{color:var(--mint)}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:16px 30px}
+.visit dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9fb9af;padding-top:4px}
+.visit dd{font:400 24px Forum}
+footer{text-align:center;padding:34px 20px 110px;font-size:13px;color:var(--mute)}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.concern,.visit .in{grid-template-columns:1fr}
+.hero .t{border-right:0;padding:60px 44px}
+.hero .i img{min-height:360px}
+.all{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.room{grid-template-columns:1fr 1fr}
+.rev{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:600px){
+header{padding:14px 18px}header .btn{display:none}
+.hero .t{padding:44px 18px}.hero h1{font-size:13.4vw}
+section{padding:80px 18px}.visit .in{padding:80px 18px}
+.cl button{font-size:22px}
+.card{padding:24px 18px}
+.all div{min-height:110px;padding:18px 12px;min-width:0}.all b{font-size:17px;overflow-wrap:anywhere;hyphens:auto}
+.visit dl{grid-template-columns:1fr;gap:2px}.visit dd{margin-bottom:12px}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;gap:8px;background:#f6f7f6ee;border-top:1px solid var(--line)}
+.mcta a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для M clinic. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo"><b>M</b>clinic</a>
+<nav><a href="#concern">Подбор</a><a href="#all">Услуги</a><a href="#room">Клиника</a><a href="#visit">Запись</a></nav>
+<a href="https://wa.me/996504556000" class="btn">Записаться</a>
+</header>
+
+<div class="hero">
+<div class="t">
+<div class="k">Косметологическая клиника · Жумабека, 199</div>
+<h1>Кожа, о которой не нужно думать</h1>
+<p>Дерматокосметолог, лазерная и аппаратная косметология, чистки и пилинги. Начинаем с консультации — и только потом выбираем процедуру.</p>
+<div class="ctas"><a href="#concern" class="btn">Что меня беспокоит</a><a href="https://wa.me/996504556000" class="btn o">WhatsApp</a></div>
+</div>
+<div class="i"><img src="photos/m19.jpg" alt="Кабинет M clinic"><div class="r"><b>5,0</b><span>63 отзыва в 2ГИС</span></div></div>
+</div>
+
+<section id="concern">
+<div class="k">Подбор</div>
+<h2>С чем вы пришли?</h2>
+<div class="concern">
+<div class="cl">
+<button class="on" data-c="0">Тусклая кожа, поры</button>
+<button data-c="1">Пигментация, рубцы</button>
+<button data-c="2">Новообразования</button>
+<button data-c="3">Неудачный перманент или тату</button>
+<button data-c="4">Возрастные изменения</button>
+</div>
+<div class="card">
+<div class="k" style="margin-bottom:6px">Обычно помогает</div>
+<h3 id="ch"></h3>
+<p id="cp"></p>
+<div class="proc" id="cx"></div>
+<small>Окончательно процедуру подбирает врач на консультации.</small>
+<a class="btn" id="cb" href="#">Записаться на консультацию</a>
+</div>
+</div>
+</section>
+
+<section id="all" style="padding-top:0">
+<div class="k">Услуги</div>
+<h2>Все направления</h2>
+<div class="all">
+<div><i>01</i><b>Дерматокосметолог</b></div>
+<div><i>02</i><b>Лазерная косметология</b></div>
+<div><i>03</i><b>Аппаратная косметология</b></div>
+<div><i>04</i><b>Инъекционные процедуры</b></div>
+<div><i>05</i><b>Чистка лица</b></div>
+<div><i>06</i><b>Пилинги</b></div>
+<div><i>07</i><b>Массаж лица</b></div>
+<div><i>08</i><b>Удаление новообразований</b></div>
+<div><i>09</i><b>Удаление перманента</b></div>
+<div><i>10</i><b>Удаление татуировок</b></div>
+</div>
+</section>
+
+<section id="room" style="padding-top:0">
+<div class="k">Клиника</div>
+<h2>Оборудование и кабинеты</h2>
+<div class="room">
+<img src="photos/m08.jpg" alt="" loading="lazy">
+<img src="photos/m15.jpg" alt="" loading="lazy">
+<img src="photos/m09.jpg" alt="" loading="lazy">
+<img src="photos/m11.jpg" alt="" loading="lazy">
+</div>
+<div class="rev">
+<div><p>«Чувствуется профессионализм во всём, приятный коллектив, вежливый, и чистота»</p><span>отзыв в 2ГИС</span></div>
+<div><p>«У неё такие лёгкие руки, после первого же посещения заметила результат»</p><span>отзыв в 2ГИС</span></div>
+<div><p>«Очень-очень всем советую»</p><span>отзыв в 2ГИС · рейтинг 5,0 по 63 отзывам</span></div>
+</div>
+</section>
+
+<div class="visit" id="visit"><div class="in">
+<div>
+<div class="k">Запись</div>
+<h2>Жумабека, 199</h2>
+<p style="margin-top:18px;color:#b9cec6">1 этаж. Пн–сб 10:00–19:00, воскресенье — выходной.</p>
+<p style="margin-top:28px"><a class="btn" style="background:var(--mint);color:var(--deep)" href="https://wa.me/996504556000">Записаться в WhatsApp</a></p>
+</div>
+<dl>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996504556000">+996 504 556 000</a></dd>
+<dt>Телефон</dt><dd><a href="tel:+996227568325">+996 227 568 325</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/m_clinic_kg">@m_clinic_kg</a></dd>
+<dt>Карта</dt><dd><a href="https://2gis.kg/bishkek/firm/70000001066949109">открыть в 2ГИС</a></dd>
+</dl>
+</div></div>
+
+<footer>M clinic · косметологическая клиника · Бишкек, Жумабека, 199 · имеются противопоказания, необходима консультация специалиста</footer>
+<div class="mcta"><a href="#concern" class="btn">Подбор</a><a href="https://wa.me/996504556000" class="btn o">WhatsApp</a></div>
+<script>
+var C=[
+{h:'Чистка и уход',p:'Когда кожа выглядит уставшей, а поры заметны — начинают с чистки и подбирают пилинг.',x:['Чистка лица','Пилинги','Массаж лица']},
+{h:'Лазер и пилинги',p:'С пигментацией и следами постакне работают лазером и пилингами — курсом, по плану врача.',x:['Лазерная косметология','Пилинги','Консультация дерматокосметолога']},
+{h:'Осмотр и удаление',p:'Сначала дерматокосметолог осматривает образование, затем решает, можно ли и как его удалить.',x:['Консультация дерматокосметолога','Удаление новообразований']},
+{h:'Удаление лазером',p:'Старый перманент бровей, губ или тату можно осветлить и удалить — за несколько сеансов.',x:['Удаление перманента','Удаление татуировок']},
+{h:'Аппарат и инъекции',p:'Для тонуса и упругости используют аппаратные и инъекционные методики.',x:['Аппаратная косметология','Инъекционные процедуры','Массаж лица']}];
+var bt=document.querySelectorAll('.cl button');
+function show(i){bt.forEach(function(b,j){b.classList.toggle('on',i==j)});
+document.getElementById('ch').textContent=C[i].h;document.getElementById('cp').textContent=C[i].p;
+document.getElementById('cx').innerHTML=C[i].x.map(function(x){return '<div>'+x+'</div>'}).join('');
+document.getElementById('cb').href='https://wa.me/996504556000?text='+encodeURIComponent('Здравствуйте! Хочу записаться на консультацию в M clinic.\nБеспокоит: '+bt[i].textContent.toLowerCase()+'\nКогда есть свободное время?')}
+bt.forEach(function(b){b.onclick=function(){show(+b.dataset.c)}});show(0);
+</script>
+</body>
+</html>

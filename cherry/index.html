@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cherry Lady — женская студия фитнеса и танцев</title>
+<meta name="description" content="Cherry Lady: женская студия фитнеса и танцев на Орозбекова, 2. Стретчинг, high heels, зумба, боди-балет, Hot Iron. Абонемент от 3000 сом, есть разовые посещения.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cherry:#b0122e;--cherry2:#d8344f;--blush:#fbecec;--pink:#f6d3d5;--ink:#1d0f12;--mute:#86666b;--line:#efcfd2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--blush);color:var(--ink);font:400 17px/1.6 Manrope,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.demo{background:var(--ink);color:#f4d9dc;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;max-width:1200px;margin:0 auto}
+.logo{font:400 24px 'Tenor Sans';letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px}
+nav{display:flex;gap:28px;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--cherry)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--cherry);color:#fff;border:0;border-radius:999px;padding:15px 28px;font:700 15px Manrope;cursor:pointer;transition:.2s}
+.btn:hover{background:#8f0d24}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.o:hover{background:var(--ink);color:var(--blush)}
+.hero{max-width:1200px;margin:0 auto;padding:40px 32px 100px;position:relative}
+.hero small{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cherry)}
+h1{font:400 clamp(58px,10.5vw,160px)/.92 'Tenor Sans';letter-spacing:-.03em;margin:22px 0 30px;position:relative;z-index:2}
+h1 em{font-style:normal;color:var(--cherry)}
+.hero .row{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;position:relative;z-index:2}
+.hero p{font-size:19px;max-width:470px;color:#4c3337}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
+.facts div{padding:18px 16px 0 0}
+.facts b{font:400 34px 'Tenor Sans';display:block}
+.facts span{font-size:13px;color:var(--mute)}
+.cherries{position:absolute;right:20px;top:10px;width:330px;z-index:1;animation:sway 5s ease-in-out infinite;transform-origin:60% 0}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.marq{background:var(--cherry);color:#fff;overflow:hidden;white-space:nowrap;padding:20px 0}
+.marq div{display:inline-block;animation:mq 34s linear infinite;font:400 30px 'Tenor Sans'}
+.marq span{margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:110px 0}
+h2{font:400 clamp(36px,5vw,66px)/1.02 'Tenor Sans';letter-spacing:-.02em;margin-bottom:16px}
+h2 em{font-style:normal;color:var(--cherry)}
+.sub{color:var(--mute);max-width:560px}
+.mood{display:flex;gap:10px;flex-wrap:wrap;margin:36px 0 30px}
+.mood button{border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:12px 22px;font:500 16px Manrope;cursor:pointer;color:var(--ink);transition:.2s}
+.mood button.on{background:var(--ink);color:var(--blush)}
+.dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dir{background:#fff;border-radius:22px;padding:26px 24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s;border:1.5px solid transparent;min-width:0}
+.dir b{font:400 26px/1.1 'Tenor Sans';overflow-wrap:anywhere}
+.dir p{font-size:14px;color:var(--mute);margin-top:10px}
+.dir i{font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cherry)}
+.dir.dim{opacity:.28;transform:scale(.97)}
+.dir.hit{border-color:var(--cherry);box-shadow:0 14px 30px rgba(176,18,46,.12)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.week{display:grid;gap:8px;margin-top:30px}
+.day{display:grid;grid-template-columns:120px 1fr;align-items:center;background:#fff;border-radius:16px;padding:16px 20px;gap:12px}
+.day b{font:400 18px 'Tenor Sans'}
+.day span{font-size:15px;color:#4c3337}
+.day.today{background:var(--cherry);color:#fff}
+.day.today span{color:#ffe3e6}
+.day.off span{color:var(--mute)}
+.price{background:var(--ink);color:var(--blush);border-radius:30px;padding:46px;display:flex;flex-direction:column}
+.price h3{font:400 30px 'Tenor Sans';margin-bottom:24px}
+.pl{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(251,236,236,.18);padding:16px 0;gap:14px}
+.pl b{font:400 30px 'Tenor Sans';color:#ff8a9c;white-space:nowrap}
+.price .f{display:grid;gap:12px;margin-top:30px}
+.price select,.price input{width:100%;background:transparent;border:1px solid rgba(251,236,236,.3);color:var(--blush);border-radius:14px;padding:14px 16px;font:500 16px Manrope;color-scheme:dark}
+.price option{color:#111}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.q{border-top:2px solid var(--cherry);padding-top:22px}
+.q p{font:400 22px/1.4 'Tenor Sans';margin-bottom:14px}
+.q small{color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tags span{background:var(--pink);border-radius:999px;padding:8px 16px;font-size:14px}
+.visit{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;background:#fff;border-radius:30px;padding:56px}
+.visit dl{display:grid;grid-template-columns:110px 1fr;gap:12px 18px;margin-top:24px}
+.visit dt{color:var(--mute)}
+.visit .side{display:flex;flex-direction:column;gap:12px;justify-content:end}
+footer{text-align:center;padding:40px 16px;color:var(--mute);font-size:14px}
+.mcta{display:none}
+@media(max-width:1000px){
+.hero .row,.split,.visit{grid-template-columns:minmax(0,1fr)}
+.dirs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.quotes{grid-template-columns:minmax(0,1fr)}
+.cherries{width:220px;top:0;opacity:.9}
+nav{display:none}
+}
+@media(max-width:600px){
+.wrap,.hero{padding-left:16px;padding-right:16px}
+header{padding:16px}header .btn{display:none}
+h1{font-size:56px}
+.cherries{width:130px;right:6px;top:-6px}
+.hero p{font-size:17px}
+.facts b{font-size:24px}
+.marq div{font-size:22px}
+section{padding:70px 0}
+.mood button{padding:10px 16px;font-size:14px}
+.dirs{gap:8px}.dir{padding:18px 14px;min-height:150px}.dir b{font-size:19px}.dir p{font-size:12px}
+.day{grid-template-columns:90px minmax(0,1fr);padding:14px}
+.price{padding:28px 20px}
+.visit{padding:28px 20px}.visit dl{grid-template-columns:90px minmax(0,1fr)}
+.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+.mcta a{flex:1}
+footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Cherry Lady. Данные из открытой карточки 2ГИС.</div>
+<header>
+  <a href="#" class="logo"><svg viewBox="0 0 30 30"><path d="M15 3c-1 6-5 9-7 14M15 3c2 5 5 8 6 13" stroke="#1d0f12" stroke-width="1.6" fill="none"/><path d="M15 3c3-1 6 0 8 2-3 1-6 0-8-2z" fill="#3c6b3a"/><circle cx="8" cy="21" r="6" fill="#b0122e"/><circle cx="21" cy="21" r="6" fill="#d8344f"/></svg>Cherry Lady</a>
+  <nav><a href="#dirs">Направления</a><a href="#time">Расписание</a><a href="#price">Цены</a><a href="#visit">Адрес</a></nav>
+  <a href="#price" class="btn">Пробное занятие</a>
+</header>
+
+<div class="hero">
+  <svg class="cherries" viewBox="0 0 300 330" aria-hidden="true"><path d="M150 10c-10 70-60 120-85 190M150 10c25 60 60 110 75 180" stroke="#1d0f12" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M150 12c30-14 70-8 95 18-35 12-72 6-95-18z" fill="#3c6b3a"/><circle cx="72" cy="245" r="66" fill="#b0122e"/><circle cx="228" cy="232" r="62" fill="#d8344f"/><ellipse cx="50" cy="222" rx="14" ry="20" fill="#fff" opacity=".35"/><ellipse cx="208" cy="210" rx="12" ry="18" fill="#fff" opacity=".35"/></svg>
+  <small>Женская студия фитнеса и танцев · Орозбекова, 2</small>
+  <h1>Только <em>для неё</em></h1>
+  <div class="row">
+    <div>
+      <p>Отдельный женский зал, внимательные тренеры, и направления на любой характер: от балета и стретчинга до high heels и Hot Iron.</p>
+      <div class="cta"><a href="#price" class="btn">Записаться на пробное</a><a href="#dirs" class="btn o">Подобрать направление</a></div>
+    </div>
+    <div class="facts"><div><b>5,0</b><span>217 отзывов в 2ГИС</span></div><div><b>от 3000</b><span>сом в месяц</span></div><div><b>Разово</b><span>можно без абонемента</span></div></div>
+  </div>
+</div>
+
+<div class="marq"><div><span>High heels</span>·<span>Стретчинг</span>·<span>Боди-балет</span>·<span>Зумба</span>·<span>Hot Iron</span>·<span>Гоу-гоу</span>·<span>Свадебный танец</span>·<span>Аэробика</span>·<span>High heels</span>·<span>Стретчинг</span>·<span>Боди-балет</span>·<span>Зумба</span>·<span>Hot Iron</span>·<span>Гоу-гоу</span>·<span>Свадебный танец</span>·<span>Аэробика</span>·</div></div>
+
+<section id="dirs"><div class="wrap">
+  <h2>Чего хочется <em>сейчас?</em></h2>
+  <p class="sub">Выберите настроение — подсветим подходящие направления. Расписание групп подскажет администратор.</p>
+  <div class="mood" id="mood"><button class="on" data-m="all">Всё покажите</button><button data-m="flex">Гибкость и осанка</button><button data-m="fit">Подтянуть фигуру</button><button data-m="dance">Красиво двигаться</button><button data-m="event">Готовлюсь к событию</button></div>
+  <div class="dirs">
+    <div class="dir" data-t="flex"><i>растяжка</i><div><b>Стретчинг</b><p>Гибкость и лёгкость в теле</p></div></div>
+    <div class="dir" data-t="flex dance"><i>балет</i><div><b>Боди-балет</b><p>Осанка, стопы, линии</p></div></div>
+    <div class="dir" data-t="flex dance"><i>классика</i><div><b>Балет</b><p>Для тех, кто всегда мечтал</p></div></div>
+    <div class="dir" data-t="dance"><i>каблуки</i><div><b>High heels</b><p>Уверенность и пластика на каблуках</p></div></div>
+    <div class="dir" data-t="dance fit"><i>энергия</i><div><b>Зумба</b><p>Танцуешь — и не замечаешь, что тренируешься</p></div></div>
+    <div class="dir" data-t="dance"><i>пластика</i><div><b>Гоу-гоу и стрип-пластика</b><p>Пластика и уверенность</p></div></div>
+    <div class="dir" data-t="fit"><i>сила</i><div><b>Hot Iron и кроссфит</b><p>Штанга под музыку, функциональные тренировки</p></div></div>
+    <div class="dir" data-t="fit"><i>кардио</i><div><b>Аэробика</b><p>Классика для лёгкости и тонуса</p></div></div>
+    <div class="dir" data-t="event dance"><i>свадьба</i><div><b>Свадебный танец</b><p>Первый танец для пары</p></div></div>
+    <div class="dir" data-t="event fit flex"><i>1 на 1</i><div><b>Персональный тренер</b><p>Программа под вашу цель и график</p></div></div>
+  </div>
+</div></section>
+
+<section id="time" style="padding-top:0"><div class="wrap split">
+  <div>
+    <h2>Когда <em>открыто</em></h2>
+    <p class="sub">Часы работы студии из 2ГИС. Сегодняшний день подсвечен.</p>
+    <div class="week" id="week"></div>
+  </div>
+  <div class="price" id="price">
+    <h3>Абонементы</h3>
+    <div class="pl"><span>Месячный абонемент</span><b>от 3 000 с</b></div>
+    <div class="pl"><span>Разовое посещение</span><b>есть</b></div>
+    <div class="pl"><span>Персональный тренер</span><b>по запросу</b></div>
+    <div class="f">
+      <select id="dir"><option>Пробное занятие — помогите выбрать</option><option>Стретчинг</option><option>Боди-балет</option><option>Балет</option><option>High heels</option><option>Зумба</option><option>Гоу-гоу / стрип-пластика</option><option>Hot Iron / кроссфит</option><option>Аэробика</option><option>Свадебный танец</option><option>Персональный тренер</option></select>
+      <select id="when"><option>Утро (8:00–13:00)</option><option selected>Вечер (после 16:00)</option><option>Любое время</option></select>
+      <input id="nm" placeholder="Ваше имя">
+      <button class="btn" id="send" style="margin-top:6px">Записаться в WhatsApp</button>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Говорят <em>ученицы</em></h2>
+  <div class="quotes">
+    <div class="q"><p>«Благодаря Даше моя растяжка и гибкость стали намного лучше, хотя был большой перерыв»</p><small>Отзыв в 2ГИС</small></div>
+    <div class="q"><p>«Чисто, аккуратно, искренне заботятся о своих клиентах»</p><small>Айзирек · 2ГИС</small></div>
+    <div class="q"><p>«Классное место, чтобы привести себя в форму. Алина — самая крутая и любимая тренер»</p><small>Alizat · 2ГИС</small></div>
+  </div>
+  <div class="tags"><span>Отличный тренер</span><span>Индивидуальный подход</span><span>Чисто и уютно</span><span>Приемлемые цены</span><span>Занятия интересные</span><span>Внимательный тренер</span></div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+  <div class="visit">
+    <div>
+      <h2>Ждём <em>в студии</em></h2>
+      <dl>
+        <dt>Адрес</dt><dd>ул. Орозбекова, 2, цокольный этаж, Первомайский район</dd>
+        <dt>Телефон</dt><dd><a href="tel:+996500900169">+996 500 900 169</a></dd>
+        <dt>Instagram</dt><dd><a href="https://instagram.com/cherrylady.kg" target="_blank">@cherrylady.kg</a></dd>
+        <dt>Оплата</dt><dd>Наличные, перевод, QR</dd>
+      </dl>
+    </div>
+    <div class="side"><a class="btn" href="https://wa.me/996500900169" target="_blank">Написать в WhatsApp</a><a class="btn o" href="https://2gis.kg/bishkek/firm/70000001031432203" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+</div></section>
+
+<footer>Cherry Lady · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#price">Записаться</a><a class="btn o" style="background:var(--blush)" href="tel:+996500900169">Позвонить</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('#mood button').forEach(b=>b.onclick=()=>{$$('#mood button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const m=b.dataset.m;$$('.dir').forEach(d=>{const hit=m==='all'||d.dataset.t.split(' ').includes(m);d.classList.toggle('dim',!hit);d.classList.toggle('hit',hit&&m!=='all')})});
+const W=[['Понедельник','08:00–13:00 и 15:30–21:00'],['Вторник','16:00–21:00'],['Среда','08:00–13:00 и 15:30–21:00'],['Четверг','16:00–21:00'],['Пятница','08:00–13:00 и 15:30–21:00'],['Суббота','18:00–21:00'],['Воскресенье','выходной']];
+const today=(new Date().getDay()+6)%7;
+$('#week').innerHTML=W.map((d,i)=>`<div class="day${i===today?' today':''}${d[1]==='выходной'?' off':''}"><b>${d[0]}</b><span>${d[1]}${i===today?' · сегодня':''}</span></div>`).join('');
+$$('.dir').forEach(d=>d.onclick=()=>{const name=d.querySelector('b').textContent;const o=[...$('#dir').options].find(x=>name.startsWith(x.text.split(' ')[0]));if(o)$('#dir').value=o.text;$('#price').scrollIntoView({behavior:'smooth'})});
+$('#send').onclick=()=>{let s=`Здравствуйте! Хочу записаться: ${$('#dir').value}. Удобно: ${$('#when').value.toLowerCase()}.`;const nm=$('#nm').value.trim();if(nm)s+=` Меня зовут ${nm}.`;window.open('https://wa.me/996500900169?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

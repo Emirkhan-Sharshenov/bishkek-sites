@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick clean — клининг в Бишкеке</title>
+<meta name="description" content="Quick clean — уборка квартир, домов и офисов в Бишкеке. Генеральная, поддерживающая, после ремонта. Ежедневно 9:00–23:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#f2f6fb;--ink:#0f2142;--mute:#5d6b82;--lemon:#ffd93b;--blue:#2d6cf6;--line:#dfe6f0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Rubik,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.demo{background:var(--ink);color:#9fb0cc;font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 36px;max-width:1300px;margin:0 auto}
+.logo{font:800 24px Rubik;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--lemon);display:grid;place-items:center;font-style:normal;font-size:18px}
+nav{display:flex;gap:28px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+.btn{display:inline-block;padding:16px 26px;border-radius:14px;background:var(--blue);color:#fff;text-decoration:none;font:500 16px Rubik;border:0;cursor:pointer}
+.btn.y{background:var(--lemon);color:var(--ink)}
+.hero{max-width:1300px;margin:0 auto;padding:30px 36px 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero h1{font:800 clamp(46px,6.4vw,92px)/.98 Rubik;letter-spacing:-.03em}
+.hero h1 mark{background:linear-gradient(transparent 55%,var(--lemon) 55%);color:inherit}
+.hero p{font-size:19px;color:var(--mute);margin:24px 0 30px;max-width:480px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;margin-top:36px;flex-wrap:wrap}
+.trust b{display:block;font:800 30px Rubik}
+.trust span{font-size:14px;color:var(--mute)}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:30px;display:block}
+.pic .sp{position:absolute;width:70px;height:70px;background:var(--lemon);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(.6) rotate(45deg)}}
+.pic .note{position:absolute;left:-24px;bottom:30px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 20px 50px #0f214222;max-width:250px;font-size:14px}
+.pic .note b{display:block;font-size:16px}
+section{max-width:1300px;margin:0 auto;padding:100px 36px}
+.k{font:500 13px Rubik;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+h2{font:800 clamp(34px,4.4vw,60px)/1.02 Rubik;letter-spacing:-.02em}
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;margin-top:40px}
+.panel{background:var(--soft);border-radius:28px;padding:32px}
+.q{margin-bottom:26px}
+.q>span{display:block;font-weight:500;margin-bottom:12px}
+.opt{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opt label{background:#fff;border:2px solid transparent;border-radius:16px;padding:16px;cursor:pointer;font-weight:500}
+.opt label small{display:block;font-weight:400;font-size:13px;color:var(--mute);margin-top:2px}
+.opt input{display:none}
+.opt label:has(input:checked){border-color:var(--blue)}
+.rooms{display:flex;gap:8px;flex-wrap:wrap}
+.rooms label{width:58px;height:58px;display:grid;place-items:center;background:#fff;border-radius:14px;cursor:pointer;font:700 18px Rubik;border:2px solid transparent}
+.rooms input{display:none}
+.rooms label:has(input:checked){border-color:var(--blue);color:var(--blue)}
+.adds{display:flex;flex-wrap:wrap;gap:8px}
+.adds label{padding:11px 16px;background:#fff;border-radius:999px;cursor:pointer;border:2px solid transparent;font-size:15px}
+.adds input{display:none}
+.adds label:has(input:checked){background:var(--lemon);border-color:var(--lemon)}
+.sum{background:var(--ink);color:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column}
+.sum h3{font:700 24px Rubik;margin-bottom:16px}
+.sum ul{list-style:none;flex:1}
+.sum li{padding:10px 0;border-bottom:1px solid #ffffff1f;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.sum li span:first-child{color:#9fb0cc}
+.sum .gift{margin-top:18px;background:#ffd93b1f;border:1px dashed var(--lemon);border-radius:14px;padding:12px 14px;font-size:14px;color:#ffe680}
+.sum .btn{margin-top:20px;text-align:center}
+.ba{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.ba img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.steps div{background:var(--soft);border-radius:22px;padding:26px;counter-increment:s}
+.steps div:before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--lemon);font:800 18px Rubik;margin-bottom:16px}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.rev div{border:2px solid var(--line);border-radius:22px;padding:26px}
+.rev p{font-size:17px}
+.rev span{display:block;margin-top:12px;font-size:13px;color:var(--mute)}
+.contact{background:var(--lemon)}
+.contact .in{max-width:1300px;margin:0 auto;padding:80px 36px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.contact h2{max-width:620px}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:18px}
+.contact dt{color:#5a4a00;font-size:14px;padding-top:3px}
+.contact dd{font-weight:500}
+footer{text-align:center;padding:30px 20px 110px;color:var(--mute);font-size:13px}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.calc{grid-template-columns:1fr}
+.pic .note{left:14px}
+.ba,.steps{grid-template-columns:1fr 1fr}
+.rev{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+header{padding:14px 18px}header .btn{display:none}
+.hero{padding:10px 18px 60px}.hero h1{font-size:12.6vw}
+section{padding:70px 18px}
+.panel,.sum{padding:22px 18px}
+.opt{grid-template-columns:1fr}
+.rooms label{width:52px;height:52px}
+.steps{grid-template-columns:1fr}
+.contact .in{padding:60px 18px}
+.contact dl{grid-template-columns:1fr;gap:2px}.contact dd{margin-bottom:10px}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;gap:8px;background:#ffffffee;border-top:1px solid var(--line)}
+.mcta a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Quick clean. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo"><i>✦</i>Quick clean</a>
+<nav><a href="#calc">Заявка</a><a href="#work">Работы</a><a href="#how">Как работаем</a><a href="#contact">Контакты</a></nav>
+<a href="https://wa.me/996503111888" class="btn y">WhatsApp</a>
+</header>
+
+<div class="hero">
+<div>
+<h1>Вы отдыхаете — <mark>мы убираем</mark></h1>
+<p>Генеральная и поддерживающая уборка квартир, домов и офисов в Бишкеке. Принимаем заявки каждый день с 9 до 23.</p>
+<div class="ctas"><a href="#calc" class="btn">Оформить заявку</a><a href="https://wa.me/996503111888" class="btn y">Написать в WhatsApp</a></div>
+<div class="trust">
+<div><b>5,0</b><span>рейтинг в 2ГИС</span></div>
+<div><b>63</b><span>отзыва</span></div>
+<div><b>9–23</b><span>без выходных</span></div>
+</div>
+</div>
+<div class="pic">
+<img src="photos/q11.jpg" alt="Квартира после уборки">
+<i class="sp" style="top:30px;right:40px"></i><i class="sp" style="top:110px;right:120px;width:36px;height:36px;animation-delay:-1.5s"></i>
+<div class="note"><b>«После уборки квартира просто сияет!»</b>из отзыва в 2ГИС</div>
+</div>
+</div>
+
+<section id="calc">
+<div class="k">Заявка за минуту</div>
+<h2>Что нужно убрать?</h2>
+<div class="calc">
+<div class="panel">
+<div class="q"><span>Тип уборки</span>
+<div class="opt">
+<label><input type="radio" name="t" value="Поддерживающая" checked>Поддерживающая<small>регулярно, по дому</small></label>
+<label><input type="radio" name="t" value="Генеральная">Генеральная<small>все углы и шкафы</small></label>
+<label><input type="radio" name="t" value="После ремонта">После ремонта<small>пыль, строймусор</small></label>
+</div></div>
+<div class="q"><span>Объект</span>
+<div class="opt">
+<label><input type="radio" name="o" value="Квартира" checked>Квартира</label>
+<label><input type="radio" name="o" value="Дом">Дом</label>
+<label><input type="radio" name="o" value="Офис">Офис</label>
+</div></div>
+<div class="q"><span>Комнат</span>
+<div class="rooms">
+<label><input type="radio" name="r" value="1">1</label><label><input type="radio" name="r" value="2" checked>2</label><label><input type="radio" name="r" value="3">3</label><label><input type="radio" name="r" value="4">4</label><label><input type="radio" name="r" value="5+">5+</label>
+</div></div>
+<div class="q" style="margin-bottom:0"><span>Добавить</span>
+<div class="adds">
+<label><input type="checkbox" value="мытьё окон">Окна</label>
+<label><input type="checkbox" value="духовка">Духовка</label>
+<label><input type="checkbox" value="балкон">Балкон</label>
+<label><input type="checkbox" value="шкафы внутри">Шкафы внутри</label>
+<label><input type="checkbox" value="холодильник">Холодильник</label>
+</div></div>
+</div>
+<div class="sum">
+<h3>Ваша заявка</h3>
+<ul id="sl"></ul>
+<div class="gift">По данным компании: при заказе клининга чистка холодильника в подарок. Условия уточняйте.</div>
+<a class="btn y" id="sb" href="#">Отправить в WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="work" style="padding-top:0">
+<div class="k">Наши объекты</div>
+<h2>Так выглядит после нас</h2>
+<div class="ba">
+<img src="photos/q01.jpg" alt="" loading="lazy">
+<img src="photos/q04.jpg" alt="" loading="lazy">
+<img src="photos/q12.jpg" alt="" loading="lazy">
+<img src="photos/q30.jpg" alt="" loading="lazy">
+<img src="photos/q16.jpg" alt="" loading="lazy">
+<img src="photos/q19.jpg" alt="" loading="lazy">
+<img src="photos/q26.jpg" alt="" loading="lazy">
+<img src="photos/q08.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<section id="how" style="padding-top:0">
+<div class="k">Как работаем</div>
+<h2>Четыре шага</h2>
+<div class="steps">
+<div><b>Заявка</b><span>Пишете в WhatsApp или звоните — уточняем объём работ.</span></div>
+<div><b>Время</b><span>Договариваемся о дне и времени, когда удобно вам.</span></div>
+<div><b>Уборка</b><span>Приезжаем вовремя и убираем — «до каждого угла».</span></div>
+<div><b>Приёмка</b><span>Вы проверяете результат и оплачиваете удобным способом.</span></div>
+</div>
+<div class="rev">
+<div><p>«Приехали вовремя, всё сделали аккуратно и качественно. После уборки квартира просто сияет!»</p><span>отзыв в 2ГИС</span></div>
+<div><p>«Очень довольна результатом генеральной уборки. Сотрудницы вежливые, знающие свою работу.»</p><span>отзыв в 2ГИС</span></div>
+<div><p>«Бүгүн клининг заказ кылгам, аябай жакты. Таза жана бат жыйнап беришти.»</p><span>отзыв в 2ГИС</span></div>
+</div>
+</section>
+
+<div class="contact" id="contact"><div class="in">
+<h2>Наведём порядок, пока вы заняты своим</h2>
+<dl>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996503111888">+996 503 111 888</a></dd>
+<dt>Телефон</dt><dd><a href="tel:+996224002409">+996 224 002 409</a></dd>
+<dt>Офис</dt><dd>Кирова, 53а</dd>
+<dt>Время</dt><dd>ежедневно 9:00–23:00</dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/quick_clean312">@quick_clean312</a></dd>
+</dl>
+</div></div>
+
+<footer>Quick clean · клининговая компания · Бишкек · оплата картой, переводом, по QR и наличными</footer>
+<div class="mcta"><a href="#calc" class="btn">Заявка</a><a href="tel:+996224002409" class="btn y">Позвонить</a></div>
+<script>
+function v(n){return document.querySelector('[name='+n+']:checked').value}
+function upd(){var a=[].map.call(document.querySelectorAll('.adds input:checked'),function(i){return i.value});
+var rows=[['Уборка',v('t')],['Объект',v('o')],['Комнат',v('r')],['Дополнительно',a.length?a.join(', '):'—']];
+document.getElementById('sl').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><span>'+r[1]+'</span></li>'}).join('');
+var m='Здравствуйте! Хочу заказать уборку в Quick clean.\nТип: '+v('t')+'\nОбъект: '+v('o')+', комнат: '+v('r')+(a.length?'\nДополнительно: '+a.join(', '):'')+'\nСколько будет стоить и когда можете приехать?';
+document.getElementById('sb').href='https://wa.me/996503111888?text='+encodeURIComponent(m)}
+document.querySelectorAll('#calc input').forEach(function(i){i.addEventListener('change',upd)});upd();
+</script>
+</body>
+</html>

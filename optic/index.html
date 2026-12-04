@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DS Optic — оптика и солнцезащитные очки в Бишкеке</title>
+<meta name="description" content="DS Optic: оправы, солнцезащитные очки, проверка зрения и изготовление очков. 5,0 по 2370 отзывам в 2ГИС. Бишкек, Медерова, 44/1. С 2014 года.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4f1;
+  --card:#ffffff;
+  --ink:#0f0f10;
+  --ink-2:#47474a;
+  --muted:#8b8a8e;
+  --line:#e2dfda;
+  --tort:#8a5a2b;
+  --tort-soft:#f1e6da;
+  --radius:.5rem;
+  --font:Jost,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.02}
+.k{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--tort);font-weight:600}
+
+.note{font-size:12px;color:var(--muted);text-align:center;padding:8px 16px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(246,244,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:700;font-size:24px;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.logo svg{flex:none}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15.5px;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#2a2a2c}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.hero{padding:44px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.big5{display:flex;align-items:flex-end;gap:16px;margin-bottom:10px}
+.big5 b{font-size:clamp(90px,11vw,160px);line-height:.85;font-weight:700;letter-spacing:-.05em}
+.big5 span{font-size:16px;color:var(--ink-2);padding-bottom:12px;max-width:180px;line-height:1.3}
+.hero h1{font-size:clamp(34px,4.2vw,58px);margin:18px 0 18px}
+.hero p{font-size:18px;color:var(--ink-2);max-width:480px}
+.hero-actions{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.frame{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--tort-soft)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame-wrap{position:relative}
+.tag{position:absolute;background:var(--card);border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px;box-shadow:0 14px 30px -14px rgba(0,0,0,.35)}
+.t1{left:-10px;top:14%}.t2{right:-10px;bottom:16%}
+
+.pick{padding:80px 0;background:var(--card);border-block:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.4vw,60px);margin-top:12px}
+.sec-head p{color:var(--ink-2);max-width:420px}
+.needs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.need{text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:24px;padding:26px;cursor:pointer;transition:all .2s;color:var(--ink)}
+.need:hover,.need[aria-pressed="true"]{border-color:var(--ink);background:var(--card)}
+.need .ic{font-size:30px;margin-bottom:22px;display:block}
+.need b{display:block;font-size:20px;font-weight:600;margin-bottom:4px}
+.need span{color:var(--muted);font-size:15px}
+.pick-cta{display:flex;align-items:center;gap:16px;margin-top:20px;flex-wrap:wrap}
+.pick-cta p{color:var(--muted);font-size:14.5px}
+
+.cat{padding:80px 0}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:10px}
+.cgrid img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.cgrid .w{grid-column:span 2}
+.cgrid .t{grid-row:span 2}
+
+.lab{padding:0 0 80px}
+.lbox{background:var(--ink);color:#fff;border-radius:32px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.lbox .t{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+.lbox .k{color:#d9b48a}
+.lbox h2{font-size:clamp(32px,3.8vw,52px);margin:14px 0 16px}
+.lbox p{color:#bdbcc1}
+.steps{margin-top:26px;display:grid;gap:0;border-top:1px solid #2c2c30}
+.steps div{display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-bottom:1px solid #2c2c30}
+.steps b{color:#d9b48a}
+.lbox img{width:100%;height:100%;object-fit:cover}
+
+.reviews{padding:0 0 80px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.rv .st{color:var(--tort);letter-spacing:2px}
+.rv p{font-size:17px;margin:12px 0 14px}
+.rv small{color:var(--muted);font-size:13.5px}
+
+.shops{padding:0 0 80px}
+.sgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.shop{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}
+.shop h3{font-size:26px;margin:10px 0 14px}
+.shop p{color:var(--ink-2);font-size:15.5px;margin-bottom:6px}
+.shop a{color:var(--tort);font-weight:600}
+.shop.img{padding:0;overflow:hidden}
+.shop.img img{width:100%;height:100%;object-fit:cover}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .frame-wrap{max-width:460px;margin:0 auto;width:100%}
+  .needs{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .lbox{grid-template-columns:1fr}
+  .lbox img{height:280px}
+  .rgrid,.sgrid{grid-template-columns:1fr}
+  .shop.img{height:260px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:24px 0 56px}
+  .hero-actions .btn{flex:1 1 100%}
+  .t1{left:0}.t2{right:0}
+  .pick,.cat{padding:56px 0}
+  .lab,.reviews,.shops{padding-bottom:56px}
+  .needs{grid-template-columns:1fr}
+  .need{padding:20px;display:grid;grid-template-columns:44px 1fr;align-items:center}
+  .need .ic{margin:0;grid-row:span 2}
+  .cgrid{grid-auto-rows:150px}
+  .cgrid .t{grid-row:span 1}
+  .lbox{border-radius:24px}
+  .lbox .t{padding:32px 22px}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для салона оптики DS Optic. Фото и данные из открытой карточки 2ГИС.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <svg width="40" height="20" viewBox="0 0 40 20" fill="none" stroke="#0f0f10" stroke-width="2.4"><circle cx="9" cy="10" r="7"/><circle cx="31" cy="10" r="7"/><path d="M16 9c2-2 6-2 8 0"/></svg>
+      DS OPTIC
+    </a>
+    <ul>
+      <li><a href="#pick">Подбор</a></li>
+      <li><a href="#cat">Оправы</a></li>
+      <li><a href="#lab">Проверка зрения</a></li>
+      <li><a href="#shops">Магазины</a></li>
+    </ul>
+    <a href="#pick" class="btn btn-ink">Подобрать очки</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="k">Салон оптики · Бишкек · с 2014</span>
+      <div class="big5" style="margin-top:20px"><b>5,0</b><span>средняя оценка по 2370 отзывам в 2ГИС</span></div>
+      <h1>Очки, в которых видно лучше и выглядишь лучше</h1>
+      <p>Оправы и солнцезащитные очки на любой вкус и бюджет. Проверим зрение, подберём оправу и изготовим очки.</p>
+      <div class="hero-actions">
+        <a href="#pick" class="btn btn-ink">Подобрать очки</a>
+        <a href="https://wa.me/996558136098" target="_blank" rel="noopener" class="btn btn-line">WhatsApp</a>
+      </div>
+    </div>
+    <div class="frame-wrap">
+      <div class="frame"><img src="photos/o24.jpg" alt="Солнцезащитные очки в DS Optic"></div>
+      <span class="tag t1">👓 Проверка зрения</span>
+      <span class="tag t2">🕶 Солнцезащитные</span>
+    </div>
+  </div>
+</section>
+
+<section id="pick" class="pick">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Подбор</span><h2>Что вам нужно?</h2></div><p>Выберите задачу, и консультант подготовит варианты к вашему приходу или пришлёт фото в WhatsApp.</p></div>
+    <div class="needs">
+      <button class="need" data-n="Очки для зрения"><span class="ic">👓</span><b>Для зрения</b><span>Оправа и линзы по рецепту</span></button>
+      <button class="need" data-n="Солнцезащитные очки"><span class="ic">🕶</span><b>От солнца</b><span>Модные и с защитой</span></button>
+      <button class="need" data-n="Очки для компьютера"><span class="ic">💻</span><b>Для компьютера</b><span>Защита от экрана</span></button>
+      <button class="need" data-n="Проверка зрения"><span class="ic">🔎</span><b>Проверить зрение</b><span>Перед покупкой очков</span></button>
+    </div>
+    <div class="pick-cta"><a href="#" class="btn btn-ink" id="pickGo">Написать консультанту</a><p id="pickHint">Сначала выберите вариант выше</p></div>
+  </div>
+</section>
+
+<section id="cat" class="cat">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Оправы</span><h2>Большой выбор</h2></div><p>Фото оправ и витрин из галереи салона в 2ГИС. «Очень большой выбор очков на любой вкус и бюджет», — пишут в отзывах.</p></div>
+    <div class="cgrid">
+      <img class="t" src="photos/o20.jpg" alt="Витрина с очками" loading="lazy">
+      <img src="photos/o25.jpg" alt="Солнцезащитные очки" loading="lazy">
+      <img src="photos/o26.jpg" alt="Очки в чёрной оправе" loading="lazy">
+      <img src="photos/o28.jpg" alt="Очки с жёлтыми линзами" loading="lazy">
+      <img class="t" src="photos/o16.jpg" alt="Коллекция очков" loading="lazy">
+      <img src="photos/o32.jpg" alt="Красные очки" loading="lazy">
+      <img class="w" src="photos/o21.jpg" alt="Витрина салона" loading="lazy">
+      <img src="photos/o31.jpg" alt="Очки в прозрачной оправе" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="lab" class="lab">
+  <div class="wrap">
+    <div class="lbox">
+      <div class="t">
+        <span class="k">Проверка зрения</span>
+        <h2>Очки по рецепту без лишних поездок</h2>
+        <p>По данным салона, очки изготавливают за 30–60 минут: можно подождать и уйти уже в новых.</p>
+        <div class="steps">
+          <div><b>01</b><span>Проверяем зрение</span></div>
+          <div><b>02</b><span>Подбираем оправу и линзы</span></div>
+          <div><b>03</b><span>Изготавливаем очки</span></div>
+        </div>
+      </div>
+      <img src="photos/o23.jpg" alt="Очки" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Отзывы</span><h2>2370 отзывов. В среднем — 5</h2></div></div>
+    <div class="rgrid">
+      <div class="rv"><span class="st">★★★★★</span><p>«Самый приятный салон оптики в Бишкеке: сотрудники грамотные и вежливые!»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><span class="st">★★★★★</span><p>«Очки подобрали грамотно, качество оправы высокое! Всем советую!»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><span class="st">★★★★★</span><p>«Отличное обслуживание, и качество товара соответствует оригиналу.»</p><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="shops" class="shops">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Магазины</span><h2>Где нас найти</h2></div><p>Ежедневно с 10:00 до 20:00.</p></div>
+    <div class="sgrid">
+      <div class="shop"><span class="k">Главный</span><h3>Медерова, 44/1</h3><p>1 этаж, бутик В-16</p><p><a href="https://2gis.kg/bishkek/firm/70000001019351704" target="_blank" rel="noopener">Маршрут в 2ГИС →</a></p><p style="margin-top:14px"><a href="tel:+996558398824">+996 558 398 824</a></p><p><a href="https://wa.me/996558136098" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://t.me/dsoptic" target="_blank" rel="noopener">Telegram</a></p></div>
+      <div class="shop"><span class="k">Второй магазин</span><h3>Beta Stores 2</h3><p>Бутик А49</p><p style="margin-top:14px;color:var(--muted);font-size:14px">Наличие моделей в этом магазине уточняйте у консультанта.</p></div>
+      <div class="shop img"><img src="photos/o22.jpg" alt="Вывеска DS Optic" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>DS Optic · салон оптики · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="tel:+996558398824" class="btn btn-line" style="background:var(--bg)">Позвонить</a>
+  <a href="#pick" class="btn btn-ink">Подобрать</a>
+</div>
+
+<script>
+var need = null;
+document.querySelectorAll('.need').forEach(function (b) {
+  b.addEventListener('click', function () {
+    need = b.dataset.n;
+    document.querySelectorAll('.need').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.getElementById('pickHint').textContent = 'Выбрано: ' + need;
+  });
+});
+document.getElementById('pickGo').addEventListener('click', function (e) {
+  e.preventDefault();
+  var msg = 'Здравствуйте! ' + (need ? 'Интересует: ' + need + '.' : 'Хочу подобрать очки.') + ' Подскажите, пожалуйста, варианты.';
+  window.open('https://wa.me/996558136098?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>

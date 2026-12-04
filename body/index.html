@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Body Mind — йога, пилатес и массаж</title>
+<meta name="description" content="Body Mind — центр йоги и массажа в Бишкеке. Пилатес на реформере, хатха, аштанга, йога для беременных, массажи. Панфилова, 124. 08:00–24:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Commissioner:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3efe7;--paper:#faf8f3;--ink:#2e2b25;--mute:#7b7468;--sage:#7d8a6a;--clay:#b98a68;--line:#e2dacb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.7 Commissioner,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.02;letter-spacing:-.01em}
+.demo{background:#e6e0d3;color:var(--mute);font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 44px;max-width:1320px;margin:0 auto}
+.logo{font:600 26px 'Cormorant Garamond';text-decoration:none;letter-spacing:.04em}
+.logo small{font:400 11px Commissioner;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin-left:10px}
+nav{display:flex;gap:32px;font-size:14px;font-weight:400}
+nav a{text-decoration:none}nav a:hover{color:var(--sage)}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font:500 14px Commissioner;letter-spacing:.06em;border:0;cursor:pointer}
+.btn:hover{background:var(--sage)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{max-width:1320px;margin:0 auto;padding:30px 44px 100px;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.hero h1{font-size:clamp(54px,7.4vw,118px)}
+.hero h1 em{color:var(--sage)}
+.hero p{margin:28px 0 36px;font-size:19px;color:var(--mute);max-width:480px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 24px 24px;display:block}
+.arch .seal{position:absolute;left:-36px;top:60px;width:130px;height:130px;border-radius:50%;background:var(--paper);display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px #2e2b2514}
+.seal b{display:block;font:600 40px 'Cormorant Garamond';line-height:1}
+.seal span{font-size:12px;color:var(--mute);line-height:1.3}
+section{max-width:1320px;margin:0 auto;padding:110px 44px}
+.k{font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);margin-bottom:16px}
+h2{font-size:clamp(40px,5vw,72px)}
+.tabs{display:inline-flex;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px;margin-top:36px}
+.tabs button{border:0;background:transparent;padding:12px 26px;border-radius:999px;font:500 15px Commissioner;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--paper)}
+.list{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0 60px}
+.list label{display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.list input{display:none}
+.list .dot{width:22px;height:22px;border-radius:50%;border:1px solid var(--ink);margin-top:8px;position:relative}
+.list label:has(input:checked) .dot:after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--sage)}
+.list b{display:block;font:500 28px 'Cormorant Garamond'}
+.list span{font-size:15px;color:var(--mute)}
+.hide{display:none!important}
+.pick{margin-top:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:22px 26px}
+.pick .when{display:flex;gap:8px;flex-wrap:wrap}
+.pick .when label{padding:10px 18px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:14px}
+.pick .when input{display:none}
+.pick .when label:has(input:checked){background:var(--sage);color:#fff;border-color:var(--sage)}
+.space{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:44px}
+.space img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.space .a{grid-column:span 5;aspect-ratio:4/5}
+.space .b{grid-column:span 7;aspect-ratio:7/5}
+.space .c{grid-column:span 4;aspect-ratio:1}
+.space .d{grid-column:span 4;aspect-ratio:1}
+.space .e{grid-column:span 4;aspect-ratio:1}
+.quote{background:var(--sage);color:#f4f1e8}
+.quote .in{max-width:1100px;margin:0 auto;padding:110px 44px;text-align:center}
+.quote p{font:italic 500 clamp(28px,3.6vw,48px)/1.25 'Cormorant Garamond'}
+.quote span{display:block;margin-top:24px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#dfe5d3}
+.quote .more{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:60px;text-align:left}
+.quote .more p{font-size:22px}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.find img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.find dl{margin-top:26px;display:grid;gap:16px}
+.find dt{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.find dd{font:500 26px 'Cormorant Garamond'}
+footer{text-align:center;padding:40px 20px 110px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.find{grid-template-columns:1fr}
+.arch{max-width:520px}
+.arch .seal{left:10px}
+.list{grid-template-columns:1fr}
+.space .a,.space .b{grid-column:span 12}
+.quote .more{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+header{padding:16px 18px}header .btn{display:none}
+.hero{padding:10px 18px 70px}.hero h1{font-size:15vw}
+.arch .seal{width:104px;height:104px;top:24px}.seal b{font-size:32px}
+section{padding:80px 18px}.quote .in{padding:80px 18px}
+.tabs{display:flex}.tabs button{flex:1;padding:12px 10px}
+.list b{font-size:24px}
+.pick{padding:18px}
+.pick .btn{width:100%;text-align:center}
+.space{gap:10px}.space .c,.space .d,.space .e{grid-column:span 6}.space .e{grid-column:span 12;aspect-ratio:16/10}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;gap:8px;background:#f3efe7ee;border-top:1px solid var(--line)}
+.mcta a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Body Mind. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo">Body Mind<small>йога · массаж</small></a>
+<nav><a href="#choose">Практики и массаж</a><a href="#space">Пространство</a><a href="#find">Как найти</a></nav>
+<a href="#choose" class="btn">Записаться</a>
+</header>
+
+<div class="hero">
+<div>
+<div class="k">Панфилова, 124 · 08:00 — 24:00</div>
+<h1>Выдохнуть.<br><em>Вытянуться.</em><br>Отпустить.</h1>
+<p>Пилатес на реформере, йога и массаж в одном тихом месте в центре Бишкека. Приходите утром до работы или поздно вечером — открыто до полуночи.</p>
+<div class="ctas"><a href="#choose" class="btn">Выбрать занятие</a><a href="https://wa.me/996558000834" class="btn o">WhatsApp</a></div>
+</div>
+<div class="arch">
+<img src="photos/b04.jpg" alt="Пространство Body Mind">
+<div class="seal"><div><b>5,0</b><span>127 отзывов<br>в 2ГИС</span></div></div>
+</div>
+</div>
+
+<section id="choose">
+<div class="k">Запись</div>
+<h2>Что вам сейчас нужно?</h2>
+<div class="tabs"><button class="on" data-t="move">Движение</button><button data-t="touch">Массаж</button></div>
+<div class="list" id="move">
+<label><input type="radio" name="s" value="Пилатес на реформере" checked><i class="dot"></i><div><b>Пилатес на реформере</b><span>Глубокие мышцы, осанка, контроль движения</span></div></label>
+<label><input type="radio" name="s" value="Хатха-йога"><i class="dot"></i><div><b>Хатха-йога</b><span>Спокойная практика, подходит для начала</span></div></label>
+<label><input type="radio" name="s" value="Аштанга-йога"><i class="dot"></i><div><b>Аштанга</b><span>Динамичная практика для тех, кто уже знаком с йогой</span></div></label>
+<label><input type="radio" name="s" value="Кундалини-йога"><i class="dot"></i><div><b>Кундалини</b><span>Дыхание, движение, концентрация</span></div></label>
+<label><input type="radio" name="s" value="Йога для беременных"><i class="dot"></i><div><b>Йога для беременных</b><span>Мягкая практика для будущих мам</span></div></label>
+</div>
+<div class="list hide" id="touch">
+<label><input type="radio" name="s" value="Тайский массаж"><i class="dot"></i><div><b>Тайский</b><span>Работа с телом через растяжение</span></div></label>
+<label><input type="radio" name="s" value="Релаксирующий массаж"><i class="dot"></i><div><b>Релаксирующий</b><span>Когда нужно просто отдохнуть</span></div></label>
+<label><input type="radio" name="s" value="Оздоровительный массаж"><i class="dot"></i><div><b>Оздоровительный</b><span>Спина, шея, плечи</span></div></label>
+<label><input type="radio" name="s" value="Спортивный массаж"><i class="dot"></i><div><b>Спортивный</b><span>После нагрузок и тренировок</span></div></label>
+<label><input type="radio" name="s" value="Лимфодренажный массаж"><i class="dot"></i><div><b>Лимфодренаж</b><span>Лёгкость и меньше отёков</span></div></label>
+<label><input type="radio" name="s" value="Антицеллюлитный массаж"><i class="dot"></i><div><b>Антицеллюлитный</b><span>Курсом — для заметного результата</span></div></label>
+<label><input type="radio" name="s" value="Массаж в 4 руки"><i class="dot"></i><div><b>В 4 руки</b><span>Два мастера одновременно</span></div></label>
+</div>
+<div class="pick">
+<div class="when">
+<label><input type="radio" name="w" value="утром" checked>Утром</label>
+<label><input type="radio" name="w" value="днём">Днём</label>
+<label><input type="radio" name="w" value="вечером">Вечером</label>
+<label><input type="radio" name="w" value="после 21:00">После 21:00</label>
+</div>
+<a class="btn" id="go" href="#">Записаться в WhatsApp</a>
+</div>
+</section>
+
+<section id="space" style="padding-top:0">
+<div class="k">Пространство</div>
+<h2>Светло, тихо, много воздуха</h2>
+<div class="space">
+<img class="a" src="photos/b16.jpg" alt="" loading="lazy">
+<img class="b" src="photos/b30.jpg" alt="" loading="lazy">
+<img class="c" src="photos/b02.jpg" alt="" loading="lazy">
+<img class="d" src="photos/b12.jpg" alt="" loading="lazy">
+<img class="e" src="photos/b20.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<div class="quote"><div class="in">
+<p>«Мастера своего дела, всем рекомендую. Очень чисто и уютно, приятная атмосфера»</p>
+<span>отзыв в 2ГИС</span>
+<div class="more">
+<p>«Начала ходить на пилатес, первое занятие прошло очень комфортно, персонал очень отзывчивый»</p>
+<p>«Мастера очень внимательно отнеслись во время массажа. Спасибо за хороший вечер»</p>
+</div>
+</div></div>
+
+<section id="find">
+<div class="find">
+<img src="photos/b06.jpg" alt="" loading="lazy">
+<div>
+<div class="k">Как найти</div>
+<h2>Панфилова, 124</h2>
+<dl>
+<dt>Вход</dt><dd>1 этаж</dd>
+<dt>Время</dt><dd>каждый день 08:00 — 24:00</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996558000834">+996 558 000 834</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/bodymind_kg">@bodymind_kg</a></dd>
+</dl>
+<p style="margin-top:26px"><a class="btn o" href="https://2gis.kg/bishkek/firm/70000001109809041">Открыть в 2ГИС</a></p>
+</div>
+</div>
+</section>
+
+<footer>Body Mind · центр йоги и массажа · Бишкек, Панфилова, 124</footer>
+<div class="mcta"><a href="#choose" class="btn">Записаться</a><a href="https://wa.me/996558000834" class="btn o">WhatsApp</a></div>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x==b)});
+document.getElementById('move').classList.toggle('hide',b.dataset.t!='move');document.getElementById('touch').classList.toggle('hide',b.dataset.t!='touch');
+var f=document.querySelector('#'+b.dataset.t+' input');f.checked=true;upd()}});
+function upd(){var s=document.querySelector('[name=s]:checked').value,w=document.querySelector('[name=w]:checked').value;
+document.getElementById('go').href='https://wa.me/996558000834?text='+encodeURIComponent('Здравствуйте! Хочу записаться в Body Mind.\nЧто: '+s+'\nКогда удобно: '+w+'\nПодскажите свободное время и стоимость?')}
+document.querySelectorAll('input').forEach(function(i){i.addEventListener('change',upd)});upd();
+</script>
+</body>
+</html>

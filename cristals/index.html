@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cristals — химчистка в Бишкеке</title>
+<meta name="description" content="Химчистка Cristals в Бишкеке: чистка одежды, курток, обуви и текстиля, биочистка, выезд и доставка. 5,0 в 2ГИС. Тыналиева, 34/4.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5fbfc;
+  --card:#ffffff;
+  --aqua:#0aa6b8;
+  --aqua-2:#078c9b;
+  --aqua-soft:#dff4f6;
+  --navy:#0f2a3a;
+  --ink-2:#3e5562;
+  --muted:#7b8e98;
+  --line:#d9ecef;
+  --radius:.5rem;
+  --display:Raleway,system-ui,sans-serif;
+  --sans:Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--navy);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.d{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.k{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--aqua-2);background:var(--aqua-soft);padding:6px 14px;border-radius:999px}
+
+.note{font-size:12px;color:var(--muted);text-align:center;padding:8px 16px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(245,251,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.04em}
+.logo svg{flex:none}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14.5px;color:var(--ink-2);font-weight:500}
+.nav ul a:hover{color:var(--aqua-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:calc(var(--radius)*3);font-weight:600;font-size:15.5px;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-aqua{background:var(--aqua);color:#fff}
+.btn-aqua:hover{background:var(--aqua-2)}
+.btn-line{background:var(--card);border:1.5px solid var(--line);color:var(--navy)}
+.btn-line:hover{border-color:var(--aqua)}
+
+.hero{padding:48px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--aqua-soft),transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(44px,6vw,84px);margin:18px 0 20px}
+.hero h1 span{color:var(--aqua)}
+.hero p{font-size:18px;color:var(--ink-2);max-width:460px}
+.hero-actions{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.perks{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+.perks span{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:500}
+.perks b{color:var(--aqua-2)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo figure{position:relative;border-radius:26px;overflow:hidden;background:var(--card)}
+.duo img{width:100%;height:440px;object-fit:cover}
+.duo figure:last-child{margin-top:48px}
+.duo figcaption{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.95);border-radius:999px;padding:6px 12px;font-weight:600;font-size:13px}
+
+.what{padding:80px 0;background:var(--card);border-block:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.2vw,58px);margin-top:14px}
+.sec-head p{color:var(--ink-2);max-width:420px}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.w{border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.w img{width:100%;height:200px;object-fit:cover}
+.w div{padding:20px 22px 24px}
+.w h3{font-family:var(--display);font-weight:700;font-size:20px;margin-bottom:4px}
+.w p{color:var(--muted);font-size:14.5px}
+
+.steps{padding:80px 0}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.st{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;position:relative}
+.st::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-weight:800;font-size:52px;color:var(--aqua-soft);position:absolute;right:20px;top:10px}
+.st h3{font-family:var(--display);font-weight:700;font-size:22px;margin:30px 0 8px}
+.st p{color:var(--ink-2);font-size:15.5px}
+
+.reviews{padding:0 0 80px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv{background:var(--aqua-soft);border-radius:24px;padding:28px}
+.rv p{font-size:16.5px;margin-bottom:14px}
+.rv small{color:var(--muted);font-size:13px}
+
+.order{padding:0 0 80px}
+.obox{background:var(--navy);color:#fff;border-radius:36px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.obox h2{font-size:clamp(32px,3.8vw,52px);margin:14px 0 14px}
+.obox .k{background:rgba(255,255,255,.1);color:#9ee6ee}
+.obox > div > p{color:#b8cbd5}
+.vl{margin-top:24px}
+.vl div{display:grid;grid-template-columns:110px 1fr;padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15.5px}
+.vl dt{color:#8aa3b1;font-size:13px;padding-top:2px}
+.vl a{color:#9ee6ee;font-weight:600}
+form{background:#fff;color:var(--navy);border-radius:28px;padding:30px}
+form h3{font-family:var(--display);font-weight:800;font-size:26px;margin-bottom:6px}
+form > p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);font-weight:500;font-size:14px;transition:all .15s}
+.chips input:checked + span{background:var(--aqua);border-color:var(--aqua);color:#fff}
+.chips input:focus-visible + span{outline:2px solid var(--aqua);outline-offset:2px}
+.lbl{font-size:13px;font-weight:600;color:var(--ink-2);display:block;margin-bottom:8px}
+.field{margin-bottom:12px}
+.field input{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:0 16px;font:inherit;font-size:15px;color:var(--navy);outline:none}
+.field input:focus{border-color:var(--aqua)}
+form .btn{width:100%;height:54px;margin-top:4px}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .duo img{height:340px}
+  .wgrid{grid-template-columns:1fr 1fr}
+  .sgrid,.rgrid{grid-template-columns:1fr}
+  .obox{grid-template-columns:1fr;padding:36px 24px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:28px 0 56px}
+  .hero-actions .btn{flex:1 1 100%}
+  .duo img{height:260px}
+  .duo figure:last-child{margin-top:28px}
+  .what,.steps{padding:56px 0}
+  .reviews,.order{padding-bottom:56px}
+  .wgrid{grid-template-columns:1fr 1fr;gap:8px}
+  .w img{height:140px}
+  .w div{padding:14px}
+  .w h3{font-size:17px}
+  .obox{border-radius:26px;padding:28px 18px}
+  form{padding:22px 16px}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.3)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для химчистки Cristals. Фото и данные из открытой карточки 2ГИС.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M16 3l11 7v12l-11 7L5 22V10z" stroke="#0aa6b8" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 3v26M5 10l22 12M27 10L5 22" stroke="#0aa6b8" stroke-width="1.2" opacity=".5"/></svg>
+      CRISTALS
+    </a>
+    <ul>
+      <li><a href="#what">Что чистим</a></li>
+      <li><a href="#steps">Как работаем</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#order">Контакты</a></li>
+    </ul>
+    <a href="#order" class="btn btn-aqua">Вызвать курьера</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="k">Химчистка · Бишкек</span>
+      <h1 class="d">Вернём вещам <span>второй сезон</span></h1>
+      <p>Куртки, обувь, одежда и текстиль. Отмываем то, что не берёт обычная стирка, и привозим обратно к вам домой.</p>
+      <div class="hero-actions">
+        <a href="#order" class="btn btn-aqua">Сдать вещи</a>
+        <a href="https://wa.me/996508802008" target="_blank" rel="noopener" class="btn btn-line">Спросить цену</a>
+      </div>
+      <div class="perks"><span><b>5,0</b> в 2ГИС · 89 отзывов</span><span>Выезд на дом</span><span>Биочистка</span></div>
+    </div>
+    <div class="duo">
+      <figure><img src="photos/c03.jpg" alt="Кроссовки в химчистке Cristals"><figcaption>Обувь</figcaption></figure>
+      <figure><img src="photos/c06.jpg" alt="Замшевая обувь в химчистке Cristals"><figcaption>Замша</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="what">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Что чистим</span><h2 class="d">От кроссовок до пуховика</h2></div><p>Фото работ химчистки из её галереи в 2ГИС.</p></div>
+    <div class="wgrid">
+      <div class="w"><img src="photos/c01.jpg" alt="Кроссовки" loading="lazy"><div><h3>Обувь</h3><p>Кроссовки, замша, кожа</p></div></div>
+      <div class="w"><img src="photos/c09.jpg" alt="Куртка" loading="lazy"><div><h3>Куртки и пуховики</h3><p>В том числе горнолыжные</p></div></div>
+      <div class="w"><img src="photos/c10.jpg" alt="Светлая одежда" loading="lazy"><div><h3>Одежда</h3><p>Пятна, жир, застарелая грязь</p></div></div>
+      <div class="w"><img src="photos/c07.jpg" alt="Текстиль" loading="lazy"><div><h3>Текстиль</h3><p>Химчистка и стирка</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps" class="steps">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Как работаем</span><h2 class="d">Не выходя из дома</h2></div></div>
+    <div class="sgrid">
+      <div class="st"><h3>Оставьте заявку</h3><p>Напишите в WhatsApp, что нужно почистить, и адрес. Или принесите вещи сами на Тыналиева, 34/4.</p></div>
+      <div class="st"><h3>Заберём вещи</h3><p>Курьер приедет домой. По данным химчистки, выезд и доставка бесплатны при заказе от 3000 сом.</p></div>
+      <div class="st"><h3>Вернём чистыми</h3><p>Привезём обратно или сообщим, когда можно забрать.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Отзывы</span><h2 class="d">5,0 из 5</h2></div><p>89 отзывов в 2ГИС.</p></div>
+    <div class="rgrid">
+      <div class="rv"><p>«Сдала две куртки, одна горнолыжная, которую лет 10 носила, и проблемные места вообще не отстирывались. Стала как новая. И цены очень доступные.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><p>«Отдавала куртку Moncler, результат отличный! Всё почистили аккуратно. Молодой человек на ресепшене очень вежливый и внимательный.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><p>«Отдавала куртку, почистили на отлично, помыли места жира, где просила. Получила как новенькую.»</p><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="wrap">
+    <div class="obox">
+      <div>
+        <span class="k">Контакты</span>
+        <h2 class="d">Сдать вещи в химчистку</h2>
+        <p>Заполните форму: администратор ответит в WhatsApp, назовёт цену и время курьера.</p>
+        <dl class="vl">
+          <div><dt>Адрес</dt><dd>ул. Тыналиева, 34/4, цокольный этаж<br><a href="https://2gis.kg/bishkek/firm/70000001048413987" target="_blank" rel="noopener">Маршрут в 2ГИС</a></dd></div>
+          <div><dt>Часы</dt><dd>Ежедневно 09:00–20:00<br>в пятницу перерыв 13:00–15:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+996558399974">+996 558 399 974</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/996508802008" target="_blank" rel="noopener">+996 508 802 008</a></dd></div>
+          <div><dt>Telegram</dt><dd><a href="https://t.me/cristalskg" target="_blank" rel="noopener">@cristalskg</a></dd></div>
+        </dl>
+      </div>
+      <form id="orderForm">
+        <h3>Что почистить?</h3>
+        <p>Отметьте всё, что нужно.</p>
+        <span class="lbl">Вещи</span>
+        <div class="chips">
+          <label><input type="checkbox" value="Куртка / пуховик" checked><span>Куртка / пуховик</span></label>
+          <label><input type="checkbox" value="Обувь"><span>Обувь</span></label>
+          <label><input type="checkbox" value="Пальто"><span>Пальто</span></label>
+          <label><input type="checkbox" value="Костюм / платье"><span>Костюм / платье</span></label>
+          <label><input type="checkbox" value="Текстиль"><span>Текстиль</span></label>
+        </div>
+        <span class="lbl">Как передадите</span>
+        <div class="chips">
+          <label><input type="radio" name="how" value="Нужен курьер" checked><span>Нужен курьер</span></label>
+          <label><input type="radio" name="how" value="Принесу сам(а)"><span>Принесу сам(а)</span></label>
+        </div>
+        <div class="field"><span class="lbl">Район или адрес</span><input id="addr" placeholder="Например, Джал, ул. ..."></div>
+        <button class="btn btn-aqua" type="submit">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>Cristals · химчистка · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="tel:+996558399974" class="btn btn-line">Позвонить</a>
+  <a href="#order" class="btn btn-aqua">Вызвать курьера</a>
+</div>
+
+<script>
+document.getElementById('orderForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var items = []; document.querySelectorAll('.chips input[type=checkbox]:checked').forEach(function (c) { items.push(c.value); });
+  var msg = 'Здравствуйте! Хочу сдать вещи в химчистку.\nЧто: ' + (items.join(', ') || 'уточню') + '\nПередача: ' + document.querySelector('input[name=how]:checked').value;
+  var a = document.getElementById('addr').value.trim(); if (a) msg += '\nАдрес: ' + a;
+  window.open('https://wa.me/996508802008?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>

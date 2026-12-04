@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sonoon — ресторан кыргызской кухни в Бишкеке</title>
+<meta name="description" content="Ресторан Sonoon: кыргызская и европейская кухня, банкеты до 200 гостей, детская комната. Орозбекова, 62. Бронь в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6efe3;--paper:#fbf7f0;--ink:#2b211b;--mute:#7a6c60;--green:#1f3b2d;--red:#a3271f;--gold:#b88a3e;--line:#e3d7c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:16px/1.65 Raleway,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:Prata,serif;font-weight:400}
+.orn{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22' viewBox='0 0 44 22'%3E%3Cpath d='M0 11h6c2-6 8-8 10-2 1 3-2 5-4 3M44 11h-6c-2-6-8-8-10-2-1 3 2 5 4 3M16 11c3-9 9-9 12 0-3 9-9 9-12 0z' fill='none' stroke='%23a3271f' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x center/44px 22px;opacity:.85}
+.demo{background:var(--green);color:#cfdccf;font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;max-width:1300px;margin:0 auto}
+.logo{font:28px Prata,serif;text-decoration:none;letter-spacing:.04em}
+.logo small{display:block;font:500 10px Raleway;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin-top:-4px}
+nav{display:flex;gap:30px;font-size:14px;font-weight:500}
+nav a{text-decoration:none}nav a:hover{color:var(--red)}
+.btn{display:inline-block;padding:15px 28px;background:var(--red);color:#fff;text-decoration:none;font:600 14px Raleway;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;border-radius:999px}
+.btn:hover{background:#8a1f18}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{max-width:1300px;margin:0 auto;padding:30px 40px 80px;display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(46px,6.2vw,92px);line-height:1}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{margin:26px 0 34px;font-size:18px;color:var(--mute);max-width:470px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:300px 300px 0 0;display:block}
+.arch .badge{position:absolute;left:-30px;bottom:40px;background:var(--paper);padding:20px 24px;box-shadow:0 20px 40px #2b211b22;border-radius:4px}
+.badge b{font:38px Prata;display:block;line-height:1}
+.badge span{font-size:13px;color:var(--mute)}
+.facts{background:var(--green);color:#eee6d8}
+.facts .in{max-width:1300px;margin:0 auto;padding:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.facts b{display:block;font:34px Prata;color:#fff}
+.facts span{font-size:14px;color:#b9c7b9}
+section{max-width:1300px;margin:0 auto;padding:110px 40px}
+.kick{font:600 12px Raleway;letter-spacing:.3em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h2{font-size:clamp(36px,4.4vw,60px);line-height:1.05}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{padding:10px 20px;border:1px solid var(--line);background:var(--paper);border-radius:999px;font:500 14px Raleway;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.dish{display:none}
+.dish.show{display:block;animation:up .5s}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.dish img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.dish h3{font-size:23px;margin-top:16px}
+.dish p{font-size:14px;color:var(--mute)}
+.menu-note{margin-top:30px;font-size:14px;color:var(--mute)}
+.hall{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px;margin-top:44px}
+.hall img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.hall .a{grid-column:span 7;grid-row:span 4}.hall .b{grid-column:span 5;grid-row:span 2}.hall .c{grid-column:span 5;grid-row:span 2}
+.hall .d{grid-column:span 4;grid-row:span 2}.hall .e{grid-column:span 4;grid-row:span 2}.hall .f{grid-column:span 4;grid-row:span 2}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.list{margin-top:30px;border-top:1px solid var(--line)}
+.list>div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list i{font:normal 22px Prata;color:var(--red)}
+.list b{display:block;font-weight:600}
+.list span{font-size:15px;color:var(--mute)}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.book{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.book .in{max-width:1300px;margin:0 auto;padding:100px 40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label.l{display:block;font:600 12px Raleway;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+input,select{width:100%;padding:14px 16px;border:1px solid var(--line);background:#fff;font:16px Raleway;color:var(--ink);border-radius:4px}
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.types label{border:1px solid var(--line);padding:14px 8px;text-align:center;font-size:14px;cursor:pointer;border-radius:4px;background:#fff}
+.types input{display:none}
+.types label:has(input:checked){border-color:var(--red);background:#fbeeea;color:var(--red);font-weight:600}
+.info dl{margin-top:28px;display:grid;gap:16px}
+.info dt{font:600 12px Raleway;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.info dd{font-size:18px}
+.info p{color:var(--mute);margin-top:18px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.rev div{border-top:2px solid var(--gold);padding-top:22px}
+.rev p{font:20px/1.45 Prata}
+.rev span{display:block;margin-top:12px;font-size:13px;color:var(--mute)}
+footer{background:var(--green);color:#b9c7b9;text-align:center;padding:40px 20px 110px;font-size:14px}
+footer b{font:26px Prata;color:#fff;display:block;margin-bottom:8px;font-weight:400}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.split,.book .in{grid-template-columns:1fr;gap:44px}
+.arch .badge{left:16px}
+.facts .in{grid-template-columns:1fr 1fr}
+.dishes{grid-template-columns:1fr 1fr}
+.rev{grid-template-columns:1fr}
+.hall{grid-auto-rows:90px}
+}
+@media(max-width:600px){
+header{padding:16px 18px}header .btn{display:none}
+.hero{padding:10px 18px 60px}.hero h1{font-size:12.4vw}
+section{padding:80px 18px}.facts .in{padding:34px 18px}.book .in{padding:80px 18px}
+.dishes{gap:16px}.dish h3{font-size:19px}
+.hall{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+.hall img{aspect-ratio:1}.hall .a{grid-column:span 2}.hall .a img{aspect-ratio:4/3}
+.hall>*{grid-column:span 1!important;grid-row:auto!important}.hall .a{grid-column:span 2!important}
+form{grid-template-columns:1fr}
+.types{grid-template-columns:1fr 1fr}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;box-shadow:0 -6px 20px #0002}
+.mcta a{flex:1;text-align:center;padding:16px;background:var(--red);color:#fff;text-decoration:none;font:600 14px Raleway;letter-spacing:.08em;text-transform:uppercase}
+.mcta a+a{background:var(--green)}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для ресторана Sonoon. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo">Sonoon<small>ресторан · Бишкек</small></a>
+<nav><a href="#menu">Меню</a><a href="#hall">Зал</a><a href="#events">Банкеты</a><a href="#book">Бронь</a></nav>
+<a href="#book" class="btn">Забронировать</a>
+</header>
+
+<div class="hero">
+<div>
+<div class="kick">Кыргызская кухня · Орозбекова, 62</div>
+<h1>Дасторкон, за которым <em>всем хватит места</em></h1>
+<p>Лагман, манты и шашлык — для своих, стейки, том-ям и суши — для тех, кто пришёл с вами. Светлый зал с живыми деревьями, кабинки и детская комната.</p>
+<div class="ctas"><a href="#book" class="btn">Забронировать стол</a><a href="#menu" class="btn line">Смотреть меню</a></div>
+</div>
+<div class="arch">
+<img src="photos/s27.jpg" alt="Зал ресторана Sonoon">
+<div class="badge"><b>4,9</b><span>975 отзывов в 2ГИС</span></div>
+</div>
+</div>
+
+<div class="orn"></div>
+<div class="facts"><div class="in">
+<div><b>до 200</b><span>гостей на банкет</span></div>
+<div><b>11–24</b><span>ежедневно</span></div>
+<div><b>~1200 с</b><span>средний чек</span></div>
+<div><b>2</b><span>филиала в Бишкеке</span></div>
+</div></div>
+<div class="orn"></div>
+
+<section id="menu">
+<div class="menu-head">
+<div><div class="kick">Меню</div><h2>Что заказать<br>в первый раз</h2></div>
+<div class="tabs">
+<button class="on" data-c="all">Всё</button>
+<button data-c="kg">Кыргызская</button>
+<button data-c="grill">Гриль</button>
+<button data-c="world">Азия и Европа</button>
+<button data-c="sweet">Десерты</button>
+</div>
+</div>
+<div class="dishes">
+<div class="dish show" data-c="kg"><img src="photos/s14.jpg" alt="" loading="lazy"><h3>Манты и закуски</h3><p>Домашнее тесто, сочная начинка, к ним — каймак и соусы.</p></div>
+<div class="dish show" data-c="kg"><img src="photos/s31.jpg" alt="" loading="lazy"><h3>Стол на компанию</h3><p>Лагман, салаты, горячее — собирайте дасторкон на всех.</p></div>
+<div class="dish show" data-c="grill"><img src="photos/s21.jpg" alt="" loading="lazy"><h3>Шашлык и мясо</h3><p>Ассорти с гриля, лепёшка, свежие овощи.</p></div>
+<div class="dish show" data-c="world"><img src="photos/s15.jpg" alt="" loading="lazy"><h3>Том-ям</h3><p>Для тех, кто хочет остренького, с рисом.</p></div>
+<div class="dish show" data-c="world"><img src="photos/s16.jpg" alt="" loading="lazy"><h3>Салаты и холодное</h3><p>Свежие, лёгкие — к любому горячему.</p></div>
+<div class="dish show" data-c="sweet"><img src="photos/s25.jpg" alt="" loading="lazy"><h3>Десерты</h3><p>Сладкое к чаю — чтобы вечер закончился правильно.</p></div>
+<div class="dish" data-c="kg"><img src="photos/s23.jpg" alt="" loading="lazy"><h3>Чай и сладости</h3><p>Чайник на всех и угощения к нему.</p></div>
+<div class="dish" data-c="grill"><img src="photos/s03.jpg" alt="" loading="lazy"><h3>Горячее с гарниром</h3><p>Сытно — как и положено.</p></div>
+<div class="dish" data-c="sweet"><img src="photos/s05.jpg" alt="" loading="lazy"><h3>Торт</h3><p>Кусочек к кофе или целый — к празднику.</p></div>
+</div>
+<p class="menu-note">В меню также хинкали, чебуреки, стейки, суши и пицца. Полное меню и цены — у официанта или в WhatsApp.</p>
+</section>
+
+<section id="hall" style="padding-top:0">
+<div class="kick">Зал</div>
+<h2>Деревья под потолком,<br>орнамент на стенах</h2>
+<div class="hall">
+<img class="a" src="photos/s19.jpg" alt="" loading="lazy">
+<img class="b" src="photos/s04.jpg" alt="" loading="lazy">
+<img class="c" src="photos/s08.jpg" alt="" loading="lazy">
+<img class="d" src="photos/s28.jpg" alt="" loading="lazy">
+<img class="e" src="photos/s07.jpg" alt="" loading="lazy">
+<img class="f" src="photos/s26.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<section id="events" style="padding-top:0">
+<div class="split">
+<img src="photos/s30.jpg" alt="Банкетный зал" loading="lazy">
+<div>
+<div class="kick">Банкеты и события</div>
+<h2>Той, юбилей,<br>поминальный обед</h2>
+<div class="list">
+<div><i>01</i><div><b>До 200 гостей</b><span>Большой зал под той или юбилей — меню обсудим с вами заранее.</span></div></div>
+<div><i>02</i><div><b>Кабинки</b><span>Для деловой встречи или семейного ужина, когда хочется тише.</span></div></div>
+<div><i>03</i><div><b>Детская комната</b><span>Взрослые общаются спокойно, дети заняты.</span></div></div>
+<div><i>04</i><div><b>Поминальные обеды</b><span>Организуем с уважением к традициям.</span></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="kick">Отзывы гостей</div>
+<h2>975 отзывов, 4,9 из 5</h2>
+<div class="rev">
+<div><p>Светлый зал, деревья прямо внутри — приятно прийти и с семьёй, и с гостями из другого города.</p><span>по мотивам отзывов в 2ГИС</span></div>
+<div><p>Большое меню: и кыргызская кухня, и азиатская, и европейская — каждый найдёт своё.</p><span>по мотивам отзывов в 2ГИС</span></div>
+<div><p>Удобно для банкета: просторно, есть детская комната и отдельные кабинки.</p><span>по мотивам отзывов в 2ГИС</span></div>
+</div>
+</section>
+
+<div class="book" id="book"><div class="in">
+<div class="info">
+<div class="kick">Бронь</div>
+<h2>Забронировать стол</h2>
+<p>Заполните форму — откроется WhatsApp с готовым сообщением для администратора.</p>
+<dl>
+<dt>Адрес</dt><dd>Орозбекова, 62</dd>
+<dt>Время</dt><dd>ежедневно 11:00–24:00</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996558007009">+996 558 007 009</a><br><a href="https://wa.me/996502007009">+996 502 007 009</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/sonoon.restaurant">@sonoon.restaurant</a></dd>
+</dl>
+</div>
+<form id="f">
+<div class="full"><label class="l">Повод</label>
+<div class="types">
+<label><input type="radio" name="tp" value="столик" checked>Столик</label>
+<label><input type="radio" name="tp" value="кабинка">Кабинка</label>
+<label><input type="radio" name="tp" value="банкет">Банкет</label>
+<label><input type="radio" name="tp" value="поминальный обед">Поминальный обед</label>
+</div></div>
+<div><label class="l">Дата</label><input type="date" id="d" required></div>
+<div><label class="l">Время</label><input type="time" id="t" value="19:00"></div>
+<div><label class="l">Гостей</label><input type="number" id="g" min="1" max="200" value="4"></div>
+<div><label class="l">Имя</label><input type="text" id="nm" placeholder="Как к вам обращаться"></div>
+<div class="full"><button class="btn" style="width:100%">Отправить в WhatsApp</button></div>
+</form>
+</div></div>
+
+<footer><b>Sonoon</b>Ресторан кыргызской кухни · Орозбекова, 62 · 11:00–24:00 · <a href="https://2gis.kg/bishkek/search/Sonoon">2ГИС</a></footer>
+<div class="mcta"><a href="#book">Бронь стола</a><a href="https://wa.me/996558007009">WhatsApp</a></div>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var c=b.dataset.c,i=0;document.querySelectorAll('.dish').forEach(function(d){var s=c=='all'?(i++<6):d.dataset.c==c;d.classList.toggle('show',s)})}});
+document.getElementById('d').valueAsDate=new Date();
+document.getElementById('f').onsubmit=function(e){e.preventDefault();
+var tp=document.querySelector('[name=tp]:checked').value,nm=document.getElementById('nm').value;
+var t='Здравствуйте! Хочу забронировать в Sonoon: '+tp+'.\nДата: '+document.getElementById('d').value+', '+document.getElementById('t').value+'\nГостей: '+document.getElementById('g').value+(nm?'\nИмя: '+nm:'');
+window.open('https://wa.me/996558007009?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>

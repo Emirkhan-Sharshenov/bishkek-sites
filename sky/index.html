@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skyberry — кофейня на Токтогула</title>
+<meta name="description" content="Skyberry — лучшая кофейня Бишкека по версии 2GIS Awards 2025 и 2026. Токтогула, 125/1. Ежедневно 08:00–02:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--berry:#6d1a45;--berry2:#9b2a63;--cream:#fbf4ee;--paper:#fffaf6;--ink:#2a1420;--mute:#806874;--sky:#cfe3f2;--line:#ecdcd6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:16px/1.6 'Golos Text',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.02}
+em{font-style:italic;color:var(--berry2)}
+.demo{background:var(--berry);color:#f0cfe0;font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;max-width:1320px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 26px 'Playfair Display'}
+.logo i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d4558f,var(--berry) 70%);box-shadow:14px -6px 0 -8px #5a8a3a}
+nav{display:flex;gap:28px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}nav a:hover{color:var(--berry2)}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;background:var(--berry);color:#fff;text-decoration:none;font:600 15px 'Golos Text';border:0;cursor:pointer}
+.btn:hover{background:var(--berry2)}
+.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{max-width:1320px;margin:0 auto;padding:30px 40px 90px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.award{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px 7px 8px;font-size:14px;font-weight:500}
+.award b{background:var(--berry);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px}
+.hero h1{font-size:clamp(46px,6.4vw,96px);margin:22px 0}
+.hero p{font-size:19px;color:var(--mute);max-width:470px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.collage{position:relative;height:620px}
+.collage img{position:absolute;object-fit:cover;border-radius:24px}
+.collage .a{width:66%;height:80%;right:0;top:0}
+.collage .b{width:44%;height:42%;left:0;bottom:0;border:8px solid var(--cream);border-radius:30px}
+.collage .c{width:28%;aspect-ratio:1;left:6%;top:6%;border-radius:50%;border:8px solid var(--cream)}
+.collage .tag{position:absolute;right:20px;bottom:40px;background:var(--paper);padding:14px 18px;border-radius:18px;box-shadow:0 20px 40px #2a142022;font-size:14px}
+.collage .tag b{display:block;font:700 30px 'Playfair Display';color:var(--berry)}
+.strip{background:var(--berry);color:#fbe8f1;overflow:hidden;white-space:nowrap;padding:16px 0;font:500 italic 22px 'Playfair Display'}
+.strip div{display:inline-block;animation:mq 40s linear infinite}
+.strip span{margin:0 26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1320px;margin:0 auto;padding:110px 40px}
+.k{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--berry2);margin-bottom:14px}
+h2{font-size:clamp(36px,4.6vw,64px)}
+.day{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;margin-top:44px;align-items:center}
+.clock{display:flex;flex-direction:column;gap:10px}
+.clock button{display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:22px 26px;border-radius:20px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font:500 16px 'Golos Text';color:var(--ink);transition:.25s}
+.clock button b{font:700 26px 'Playfair Display'}
+.clock button small{color:var(--mute);font-size:14px}
+.clock button.on{background:var(--berry);border-color:var(--berry);color:#fff}
+.clock button.on small{color:#f0cfe0}
+.scene{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:5/4;background:#000}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.scene img.on{opacity:1}
+.scene .cap{position:absolute;left:20px;right:20px;bottom:20px;background:#fffaf6f0;border-radius:20px;padding:20px 22px}
+.scene .cap h3{font-size:26px}
+.scene .cap p{color:var(--mute);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips span{font-size:13px;padding:5px 12px;border-radius:999px;background:#f6e6ee;color:var(--berry)}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.menu figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.menu figcaption{margin-top:12px;font:700 20px 'Playfair Display'}
+.menu figcaption span{display:block;font:400 14px 'Golos Text';color:var(--mute)}
+.inside{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(3,190px);gap:14px;margin-top:44px}
+.inside img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.inside img:first-child{grid-row:span 3}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.facts div{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}
+.facts b{display:block;font:700 34px 'Playfair Display';color:var(--berry)}
+.facts span{color:var(--mute);font-size:15px}
+.book{background:var(--sky)}
+.book .in{max-width:1320px;margin:0 auto;padding:100px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.book p.s{color:#4f5f6c;margin-top:16px;font-size:17px}
+.book dl{margin-top:30px;display:grid;gap:14px}
+.book dt{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#5d7080}
+.book dd{font-size:18px;font-weight:500}
+form{background:#fff;border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 30px 60px #2a142014}
+form .full{grid-column:1/-1}
+form label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:6px}
+input,select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font:16px 'Golos Text';color:var(--ink);background:var(--cream)}
+.zone{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.zone label{margin:0;text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:13px 8px;text-align:center;cursor:pointer;background:var(--cream)}
+.zone input{display:none}
+.zone label:has(input:checked){background:var(--berry);color:#fff;border-color:var(--berry)}
+footer{background:var(--ink);color:#c8b2bd;text-align:center;padding:40px 20px 110px;font-size:14px}
+footer b{display:block;font:700 26px 'Playfair Display';color:#fff;margin-bottom:6px}
+.mcta{display:none}
+@media(max-width:1000px){
+nav{display:none}
+.hero,.day,.book .in{grid-template-columns:1fr}
+.collage{height:480px}
+.menu{grid-template-columns:1fr 1fr}
+.facts{grid-template-columns:1fr 1fr}
+.inside{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:auto}
+.inside img{aspect-ratio:1;grid-column:span 1!important;grid-row:auto!important}
+.inside img:first-child{grid-column:span 2!important;aspect-ratio:16/10}
+}
+@media(max-width:600px){
+header{padding:14px 18px}header .btn{display:none}
+.hero{padding:10px 18px 60px}.hero h1{font-size:13vw}
+.collage{height:380px}
+section{padding:80px 18px}.book .in{padding:80px 18px}
+.clock button{padding:16px 18px}.clock button b{font-size:22px}
+.scene{aspect-ratio:4/5}
+.menu{gap:14px}.menu figcaption{font-size:17px}
+.facts{grid-template-columns:1fr}
+form{grid-template-columns:1fr;padding:22px 18px}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;gap:8px;background:#fbf4eeee;border-top:1px solid var(--line)}
+.mcta a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для кофейни Skyberry. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo"><i></i>Skyberry</a>
+<nav><a href="#day">Когда прийти</a><a href="#menu">Меню</a><a href="#inside">Зал</a><a href="#book">Бронь</a></nav>
+<a href="#book" class="btn">Забронировать</a>
+</header>
+
+<div class="hero">
+<div>
+<span class="award"><b>2GIS Awards</b> Лучшая кофейня 2025 и 2026</span>
+<h1>Кофе с утра, <em>ужин</em> к ночи</h1>
+<p>Кофейня на Токтогула, где можно позавтракать в восемь, поработать с ноутбуком днём и задержаться до двух ночи.</p>
+<div class="ctas"><a href="#book" class="btn">Забронировать стол</a><a href="#day" class="btn l">Что заказать</a></div>
+</div>
+<div class="collage">
+<img class="a" src="photos/y26.jpg" alt="Зал Skyberry">
+<img class="b" src="photos/y31.jpg" alt="Кофе">
+<img class="c" src="photos/y15.jpg" alt="Десерт">
+<div class="tag"><b>4,9</b>1349 отзывов в 2ГИС</div>
+</div>
+</div>
+
+<div class="strip"><div><span>завтраки с 8:00</span>·<span>пицца на дровах</span>·<span>боулы</span>·<span>паста</span>·<span>стейки</span>·<span>том-ям</span>·<span>летняя веранда</span>·<span>детская комната</span>·<span>завтраки с 8:00</span>·<span>пицца на дровах</span>·<span>боулы</span>·<span>паста</span>·<span>стейки</span>·<span>том-ям</span>·<span>летняя веранда</span>·<span>детская комната</span>·</div></div>
+
+<section id="day">
+<div class="k">Когда прийти</div>
+<h2>У Skyberry три настроения</h2>
+<div class="day">
+<div class="clock">
+<button class="on" data-i="0"><span><b>Утро</b><br><small>08:00 — 12:00</small></span><span class="arr">→</span></button>
+<button data-i="1"><span><b>День</b><br><small>12:00 — 18:00</small></span><span class="arr">→</span></button>
+<button data-i="2"><span><b>Вечер и ночь</b><br><small>18:00 — 02:00</small></span><span class="arr">→</span></button>
+</div>
+<div class="scene" id="scene">
+<img class="on" src="photos/y20.jpg" alt="">
+<img src="photos/y09.jpg" alt="">
+<img src="photos/y18.jpg" alt="">
+<div class="cap"><h3 id="ct">Завтрак без спешки</h3><p id="cp">Открываемся в 8 утра. Английский и турецкий завтраки, блины, кофе с собой — если бежите.</p><div class="chips" id="cc"></div></div>
+</div>
+</div>
+</section>
+
+<section id="menu" style="padding-top:0">
+<div class="k">Меню</div>
+<h2>Есть ради чего вернуться</h2>
+<div class="menu">
+<figure><img src="photos/y06.jpg" alt="" loading="lazy"><figcaption>Горячее<span>паста, стейки, том-ям</span></figcaption></figure>
+<figure><img src="photos/y08.jpg" alt="" loading="lazy"><figcaption>Закуски<span>салаты, сэндвичи, картофель фри</span></figcaption></figure>
+<figure><img src="photos/y02.jpg" alt="" loading="lazy"><figcaption>Напитки<span>кофе, авторские напитки, глинтвейн</span></figcaption></figure>
+<figure><img src="photos/y17.jpg" alt="" loading="lazy"><figcaption>Вечером<span>винная карта</span></figcaption></figure>
+</div>
+</section>
+
+<section id="inside" style="padding-top:0">
+<div class="k">Зал</div>
+<h2>До 200 гостей — и всё равно уютно</h2>
+<div class="inside">
+<img src="photos/y03.jpg" alt="" loading="lazy">
+<img src="photos/y14.jpg" alt="" loading="lazy">
+<img src="photos/y22.jpg" alt="" loading="lazy">
+<img src="photos/y32.jpg" alt="" loading="lazy">
+</div>
+<div class="facts">
+<div><b>08–02</b><span>каждый день</span></div>
+<div><b>~1500 с</b><span>средний чек</span></div>
+<div><b>до 200</b><span>мест в зале</span></div>
+<div><b>2</b><span>филиала</span></div>
+</div>
+</section>
+
+<div class="book" id="book"><div class="in">
+<div>
+<div class="k" style="color:#3d6584">Бронь</div>
+<h2>Оставим вам столик</h2>
+<p class="s">Выберите время и где удобнее сидеть — сообщение уйдёт администратору в WhatsApp.</p>
+<dl>
+<dt>Адрес</dt><dd>Токтогула, 125/1, 1 этаж</dd>
+<dt>Время</dt><dd>ежедневно 08:00–02:00</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996225308888">+996 225 308 888</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/skyberry.kg">@skyberry.kg</a></dd>
+</dl>
+</div>
+<form id="f">
+<div><label>Дата</label><input type="date" id="d"></div>
+<div><label>Время</label><input type="time" id="t" value="19:00"></div>
+<div><label>Гостей</label><input type="number" id="g" min="1" max="200" value="2"></div>
+<div><label>Имя</label><input type="text" id="n" placeholder="Как к вам обращаться"></div>
+<div class="full"><label>Где сесть</label>
+<div class="zone"><label><input type="radio" name="z" value="в зале" checked>В зале</label><label><input type="radio" name="z" value="на веранде">Веранда</label><label><input type="radio" name="z" value="рядом с детской комнатой">У детской</label></div></div>
+<div class="full"><button class="btn" style="width:100%">Отправить в WhatsApp</button></div>
+</form>
+</div></div>
+
+<footer><b>Skyberry</b>Кофейня · Токтогула, 125/1 · 08:00–02:00 · <a href="https://2gis.kg/bishkek/firm/70000001040380582">2ГИС</a></footer>
+<div class="mcta"><a href="#book" class="btn">Бронь</a><a href="https://wa.me/996225308888" class="btn l">WhatsApp</a></div>
+<script>
+var S=[
+{t:'Завтрак без спешки',p:'Открываемся в 8 утра. Английский и турецкий завтраки, блины, кофе с собой — если бежите.',c:['английский завтрак','турецкий завтрак','блины','кофе с собой']},
+{t:'Работать с ноутбуком',p:'Днём можно занять столик с ноутбуком и обедать, не отрываясь от дел.',c:['можно с ноутбуком','пицца на дровах','боулы','супы','паста']},
+{t:'Ужин до двух ночи',p:'Вечером — стейки, винная карта и глинтвейн. А открыты мы до двух.',c:['стейки','том-ям','винная карта','глинтвейн']}];
+var bs=document.querySelectorAll('.clock button'),im=document.querySelectorAll('#scene img');
+function show(i){bs.forEach(function(b,j){b.classList.toggle('on',i==j)});im.forEach(function(m,j){m.classList.toggle('on',i==j)});
+document.getElementById('ct').textContent=S[i].t;document.getElementById('cp').textContent=S[i].p;
+document.getElementById('cc').innerHTML=S[i].c.map(function(x){return '<span>'+x+'</span>'}).join('')}
+bs.forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
+var h=new Date().getHours();show(h>=8&&h<12?0:h>=12&&h<18?1:2);
+document.getElementById('d').valueAsDate=new Date();
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var n=document.getElementById('n').value;
+var m='Здравствуйте! Хочу забронировать стол в Skyberry.\nДата: '+document.getElementById('d').value+', '+document.getElementById('t').value+'\nГостей: '+document.getElementById('g').value+'\nГде: '+document.querySelector('[name=z]:checked').value+(n?'\nИмя: '+n:'');
+window.open('https://wa.me/996225308888?text='+encodeURIComponent(m),'_blank')};
+</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Toner — тонировка и детейлинг в Бишкеке</title>
+<meta name="description" content="Auto Toner: тонировка, детейлинг, химчистка салона, полировка, мойка паром. Фрунзе, 300/3. Ежедневно 10–22.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9ecef;--ink:#0d1117;--mute:#5d6672;--blue:#1f5eff;--card:#fff;--line:#cfd5dc;--dark:#0d1117}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.n{font-family:'Roboto Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.demo{background:var(--dark);color:#7d8793;font-size:12px;text-align:center;padding:8px 14px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 36px;max-width:1340px;margin:0 auto}
+.logo{font:900 22px "Inter Tight";text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--blue)}
+nav{display:flex;gap:28px;font:700 13px 'Roboto Condensed';text-transform:uppercase;letter-spacing:.1em}
+nav a{text-decoration:none}
+.btn{display:inline-block;padding:16px 26px;background:var(--blue);color:#fff;text-decoration:none;font:700 14px 'Roboto Condensed';text-transform:uppercase;letter-spacing:.1em;border:0;cursor:pointer;border-radius:2px}
+.btn.d{background:var(--ink)}
+.hero{max-width:1340px;margin:0 auto;padding:20px 36px 0}
+.hero h1{font:900 clamp(56px,10.5vw,170px)/.84 "Inter Tight";letter-spacing:-.05em;text-transform:uppercase}
+.hero h1 span{display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
+.hero .row{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:26px;flex-wrap:wrap}
+.hero p{max-width:440px;font-size:18px;color:var(--mute)}
+.tint{position:relative;max-width:1340px;margin:40px auto 0;padding:0 36px}
+.tint .frame{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:21/9;background:#000}
+.tint img{width:100%;height:100%;object-fit:cover;display:block}
+.tint .film{position:absolute;inset:0;background:#05070b;pointer-events:none;transition:opacity .15s}
+.tint .ui{position:absolute;left:24px;right:24px;bottom:22px;display:flex;align-items:center;gap:20px;background:#0d1117cc;backdrop-filter:blur(8px);color:#fff;padding:14px 20px;border-radius:4px}
+.tint .ui b{font:900 30px "Inter Tight";min-width:86px}
+.tint input{flex:1;accent-color:var(--blue)}
+.tint .lbl{font:700 12px 'Roboto Condensed';letter-spacing:.12em;text-transform:uppercase;color:#aab3bf}
+.tint small{display:block;margin-top:10px;font-size:13px;color:var(--mute)}
+section{max-width:1340px;margin:0 auto;padding:100px 36px}
+.k{font:700 12px 'Roboto Condensed';letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+h2{font:900 clamp(36px,5vw,72px)/.95 "Inter Tight";letter-spacing:-.04em;text-transform:uppercase}
+.svc{margin-top:44px;border-top:2px solid var(--ink)}
+.svc label{display:grid;grid-template-columns:70px 1fr 1.2fr 50px;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:.2s}
+.svc label:hover{background:#fff6}
+.svc input{display:none}
+.svc .no{font:700 14px 'Roboto Condensed';color:var(--mute)}
+.svc b{font:900 26px "Inter Tight";letter-spacing:-.02em;text-transform:uppercase}
+.svc span{color:var(--mute)}
+.svc .box{width:34px;height:34px;border:2px solid var(--ink);justify-self:end;display:grid;place-items:center;font-weight:900}
+.svc label:has(input:checked) .box{background:var(--blue);border-color:var(--blue);color:#fff}
+.svc label:has(input:checked) b{color:var(--blue)}
+.req{margin-top:26px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;background:var(--dark);color:#fff;padding:22px 26px;border-radius:4px}
+.req input{background:transparent;border:0;border-bottom:1px solid #3a4350;color:#fff;font:16px "Inter Tight";padding:8px 2px;min-width:240px}
+.req input::placeholder{color:#7d8793}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:44px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:4/3}
+.gal img:nth-child(1){grid-column:span 4;grid-row:span 2;aspect-ratio:auto}
+.gal img:nth-child(2),.gal img:nth-child(3){grid-column:span 2}
+.gal img:nth-child(n+4){grid-column:span 2}
+.dark{background:var(--dark);color:#fff}
+.dark .in{max-width:1340px;margin:0 auto;padding:100px 36px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.dark blockquote{font:500 clamp(24px,2.6vw,36px)/1.3 "Inter Tight";letter-spacing:-.01em}
+.dark cite{display:block;margin-top:18px;font:700 12px 'Roboto Condensed';letter-spacing:.14em;text-transform:uppercase;color:#7d8793;font-style:normal}
+.dark .big{font:900 clamp(90px,14vw,200px)/.8 "Inter Tight";letter-spacing:-.06em}
+.dark .big small{display:block;font:700 13px 'Roboto Condensed';letter-spacing:.14em;color:#7d8793;margin-top:16px}
+.cnt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:44px}
+.cnt div{background:var(--card);padding:24px;border-radius:4px}
+.cnt small{display:block;font:700 11px 'Roboto Condensed';letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.cnt b{font:700 18px "Inter Tight"}
+footer{text-align:center;padding:30px 20px 110px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:960px){
+nav{display:none}
+.tint .frame{aspect-ratio:4/3}
+.svc label{grid-template-columns:44px 1fr 40px}.svc label span{grid-column:2;grid-row:2;margin-top:-12px}
+.gal{grid-template-columns:1fr 1fr}.gal img{grid-column:span 1!important;grid-row:auto!important;aspect-ratio:1!important}.gal img:first-child{grid-column:span 2!important;aspect-ratio:16/10!important}
+.dark .in{grid-template-columns:1fr}
+.cnt{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+header{padding:14px 18px}header .btn{display:none}
+.hero,.tint,section{padding-left:18px;padding-right:18px}
+.hero h1{font-size:15.4vw}
+.hero h1 span{-webkit-text-stroke:1.5px var(--ink)}
+section{padding-top:70px;padding-bottom:70px}
+.tint .frame{aspect-ratio:3/4}
+.tint .ui{left:12px;right:12px;bottom:12px;flex-wrap:wrap;gap:8px 14px;padding:12px 14px}
+.tint .ui b{font-size:24px;min-width:0}
+.tint .ui input{flex-basis:100%;order:3}
+.svc b{font-size:20px}
+.req input{min-width:0;width:100%}
+.req .btn{width:100%;text-align:center}
+.dark .in{padding:70px 18px}
+.cnt{grid-template-columns:1fr}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30}
+.mcta a{flex:1;text-align:center;border-radius:0;padding:18px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для Auto Toner. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+<a href="#" class="logo">AUTO<span>TONER</span></a>
+<nav><a href="#tint">Тонировка</a><a href="#svc">Услуги</a><a href="#work">Работы</a><a href="#contacts">Контакты</a></nav>
+<a href="https://wa.me/996501414191" class="btn">Записаться</a>
+</header>
+
+<div class="hero">
+<h1>Тонировка<span>детейлинг</span></h1>
+<div class="row">
+<p>Тонируем стёкла, чистим салон, полируем кузов. Фрунзе, 300/3 — ежедневно с 10 до 22. 4,9 в 2ГИС по 226 отзывам.</p>
+<a href="#svc" class="btn">Выбрать услугу</a>
+</div>
+</div>
+
+<div class="tint" id="tint">
+<div class="frame">
+<img src="photos/t12.jpg" alt="Автомобиль в студии Auto Toner">
+<div class="film" id="film"></div>
+<div class="ui"><div><div class="lbl">светопропускание</div><b id="pct">70%</b></div><input type="range" id="r" min="5" max="95" value="70" aria-label="Затемнение"><span class="lbl">потяните</span></div>
+</div>
+<small>Наглядная иллюстрация затемнения. Какую плёнку можно ставить на какие стёкла — подскажет мастер.</small>
+</div>
+
+<section id="svc">
+<div class="k">Услуги</div>
+<h2>Что делаем<br>с вашей машиной</h2>
+<form id="f">
+<div class="svc">
+<label><input type="checkbox" value="Тонировка" checked><span class="no">01</span><b>Тонировка</b><span>Задние стёкла, полностью — обсудим плёнку.</span><i class="box">✓</i></label>
+<label><input type="checkbox" value="Детейлинг-чистка"><span class="no">02</span><b>Детейлинг</b><span>Глубокая чистка кузова и салона.</span><i class="box">✓</i></label>
+<label><input type="checkbox" value="Химчистка салона"><span class="no">03</span><b>Химчистка салона</b><span>Сиденья, потолок, ковры.</span><i class="box">✓</i></label>
+<label><input type="checkbox" value="Полировка"><span class="no">04</span><b>Полировка</b><span>Возвращаем глубину и блеск лака.</span><i class="box">✓</i></label>
+<label><input type="checkbox" value="Мойка паром"><span class="no">05</span><b>Мойка паром</b><span>Бережно к салону и деталям.</span><i class="box">✓</i></label>
+<label><input type="checkbox" value="Мойка двигателя"><span class="no">06</span><b>Мойка двигателя</b><span>Подкапотное пространство.</span><i class="box">✓</i></label>
+</div>
+<div class="req"><input type="text" id="car" placeholder="Марка и модель, например Camry 70"><button class="btn">Записаться в WhatsApp</button></div>
+</form>
+</section>
+
+<div class="dark"><div class="in">
+<div class="big">4,9<small>226 отзывов в 2ГИС</small></div>
+<div><blockquote>Клиент приезжал на «детейлинг-чистку и тонировку задних стёкол» — и оставил отзыв в 2ГИС. Таких отзывов у студии 226.</blockquote><cite>Auto Toner в 2ГИС</cite></div>
+</div></div>
+
+<section id="work">
+<div class="k">Работы</div>
+<h2>Под шестигранным светом</h2>
+<div class="gal">
+<img src="photos/t24.jpg" alt="" loading="lazy">
+<img src="photos/t06.jpg" alt="" loading="lazy">
+<img src="photos/t13.jpg" alt="" loading="lazy">
+<img src="photos/t01.jpg" alt="" loading="lazy">
+<img src="photos/t31.jpg" alt="" loading="lazy">
+<img src="photos/t11.jpg" alt="" loading="lazy">
+</div>
+</section>
+
+<section id="contacts" style="padding-top:0">
+<div class="k">Контакты</div>
+<h2>Фрунзе, 300/3</h2>
+<div class="cnt">
+<div><small>Адрес</small><b>Фрунзе, 300/3, цокольный этаж</b></div>
+<div><small>Время</small><b>ежедневно 10:00–22:00</b></div>
+<div><small>WhatsApp</small><b><a href="https://wa.me/996501414191">+996 501 414 191</a></b></div>
+<div><small>Телефон</small><b><a href="tel:+996777125802">+996 777 125 802</a></b></div>
+</div>
+<p style="margin-top:20px"><a href="https://instagram.com/autotoner.kg" class="btn d">Instagram</a> <a href="https://2gis.kg/bishkek/search/Auto%20Toner" class="btn d">2ГИС</a></p>
+</section>
+
+<footer>Auto Toner · тонировка и детейлинг · Бишкек · зал ожидания для клиентов</footer>
+<div class="mcta"><a href="#svc" class="btn">Записаться</a><a href="tel:+996777125802" class="btn d">Позвонить</a></div>
+<script>
+var r=document.getElementById('r');
+function up(){document.getElementById('pct').textContent=r.value+'%';document.getElementById('film').style.opacity=(1-r.value/100)*.92}
+r.oninput=up;up();
+document.getElementById('f').onsubmit=function(e){e.preventDefault();
+var s=[].map.call(document.querySelectorAll('.svc input:checked'),function(i){return i.value}),c=document.getElementById('car').value;
+var t='Здравствуйте! Хочу записаться в Auto Toner.\nУслуги: '+(s.join(', ')||'проконсультироваться')+(c?'\nАвто: '+c:'')+'\nКогда можно приехать?';
+window.open('https://wa.me/996501414191?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>

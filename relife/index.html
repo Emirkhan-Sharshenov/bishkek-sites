@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReLife — центр психологии в Бишкеке</title>
+<meta name="description" content="ReLife: психологи для взрослых, подростков, детей и семей, обучающие курсы. Очно и онлайн. Бишкек, Пожарского, 18.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf6f1;
+  --card:#ffffff;
+  --sand:#f1e8dc;
+  --clay:#b8643f;
+  --clay-2:#9d5130;
+  --clay-soft:#f6e3d8;
+  --ink:#2d2622;
+  --ink-2:#574c45;
+  --muted:#8d8178;
+  --line:#e8ddd0;
+  --radius:.5rem;
+  --serif:Lora,Georgia,serif;
+  --sans:Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.15}
+.k{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);font-weight:600}
+
+.note{font-size:12px;color:var(--muted);text-align:center;padding:8px 16px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:var(--serif);font-size:24px;font-weight:600}
+.logo span{color:var(--clay);font-style:italic}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:14.5px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-clay:hover{background:var(--clay-2)}
+.btn-line{border:1px solid var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
+
+.hero{padding:80px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,70px);margin:20px 0 22px}
+.hero h1 i{color:var(--clay)}
+.hero p{font-size:18.5px;color:var(--ink-2);max-width:540px}
+.hero-actions{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+.trust span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink-2)}
+.hero-ph{position:relative}
+.hero-ph img{width:100%;height:500px;object-fit:cover;border-radius:220px 220px 28px 28px}
+.hero-ph .cap{position:absolute;left:-24px;bottom:36px;background:var(--card);border-radius:18px;padding:16px 20px;box-shadow:0 18px 40px -18px rgba(45,38,34,.4);max-width:240px;font-family:var(--serif);font-size:17px;line-height:1.35}
+
+.topics{padding:72px 0;background:var(--card);border-block:1px solid var(--line)}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(32px,3.8vw,50px);margin:14px 0 12px}
+.sec-head p{color:var(--ink-2)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.topic{text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:22px;padding:24px;cursor:pointer;transition:border-color .2s,background .2s;color:var(--ink)}
+.topic:hover,.topic[aria-pressed="true"]{border-color:var(--clay);background:var(--clay-soft)}
+.topic b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;margin-bottom:6px}
+.topic span{color:var(--ink-2);font-size:15px}
+.tnext{margin-top:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.tnext p{color:var(--muted);font-size:14.5px}
+
+.who{padding:80px 0}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.w{border-radius:24px;padding:28px;background:var(--sand)}
+.w .ic{font-size:30px;margin-bottom:14px}
+.w h3{font-family:var(--serif);font-weight:600;font-size:21px;margin-bottom:6px}
+.w p{color:var(--ink-2);font-size:15px}
+
+.learn{padding:0 0 80px}
+.lbox{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:32px;overflow:hidden;background:var(--ink);color:#f3ece4}
+.lbox .t{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+.lbox .k{color:#e3a988}
+.lbox h2{font-size:clamp(30px,3.4vw,46px);margin:14px 0 16px}
+.lbox p{color:#cfc4b9}
+.lbox blockquote{margin-top:26px;border-left:2px solid var(--clay);padding-left:16px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45}
+.lbox blockquote small{display:block;font-family:var(--sans);font-style:normal;font-size:12.5px;color:#a69a8f;margin-top:8px}
+.lbox .ph{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:0}
+.lbox .ph img{width:100%;height:100%;object-fit:cover;min-height:240px}
+
+.reviews{padding:0 0 80px}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+.rv q{display:block;font-family:var(--serif);font-size:20px;line-height:1.45;quotes:"«" "»"}
+.rv small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+
+.contact{padding:0 0 80px}
+.cbox{background:var(--clay-soft);border-radius:36px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.cbox h2{font-size:clamp(32px,3.6vw,48px);margin:14px 0 14px}
+.cbox > div > p{color:var(--ink-2)}
+.priv{margin-top:20px;display:flex;gap:12px;background:var(--card);border-radius:18px;padding:16px 18px;font-size:14.5px;color:var(--ink-2)}
+.vl{margin-top:22px}
+.vl div{display:grid;grid-template-columns:100px 1fr;padding:11px 0;border-top:1px solid rgba(45,38,34,.1);font-size:15.5px}
+.vl dt{color:var(--muted);font-size:13px;padding-top:2px}
+.vl a{color:var(--clay-2);font-weight:600}
+form{background:var(--card);border-radius:28px;padding:30px}
+form h3{font-family:var(--serif);font-size:26px;margin-bottom:6px}
+form > p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.field label{font-size:13px;font-weight:600;color:var(--ink-2)}
+.field input,.field select{height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:0 16px;font:inherit;font-size:15px;color:var(--ink);outline:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23b8643f' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.field input:focus,.field select:focus{border-color:var(--clay)}
+form .btn{width:100%;height:54px;margin-top:4px}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-ph img{height:400px}
+  .hero-ph .cap{left:16px}
+  .tgrid{grid-template-columns:1fr 1fr}
+  .wgrid{grid-template-columns:1fr 1fr}
+  .lbox{grid-template-columns:1fr}
+  .rgrid{grid-template-columns:1fr}
+  .cbox{grid-template-columns:1fr;padding:36px 24px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:40px 0 56px}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-ph img{height:320px;border-radius:160px 160px 22px 22px}
+  .topics,.who{padding:56px 0}
+  .learn,.reviews,.contact{padding-bottom:56px}
+  .tgrid,.wgrid{grid-template-columns:1fr}
+  .lbox{border-radius:24px}
+  .lbox .t{padding:32px 22px}
+  .lbox .ph img{min-height:160px}
+  .cbox{border-radius:26px;padding:28px 18px}
+  form{padding:22px 16px}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.3)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для центра ReLife. Данные из открытой карточки 2ГИС. Фото клиентов намеренно не использованы.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Re<span>Life</span></a>
+    <ul>
+      <li><a href="#topics">С чем помогаем</a></li>
+      <li><a href="#who">Специалисты</a></li>
+      <li><a href="#learn">Обучение</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-clay">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="k">Центр психологии · Бишкек</span>
+      <h1 class="serif">Место, где можно <i>говорить</i> о том, что важно</h1>
+      <p>Психологи для взрослых, подростков, детей и семей. Консультации в центре на Пожарского, 18 или онлайн, если так спокойнее.</p>
+      <div class="hero-actions">
+        <a href="#topics" class="btn btn-clay">Выбрать, с чем пришли</a>
+        <a href="https://wa.me/996700111091" target="_blank" rel="noopener" class="btn btn-line">Задать вопрос</a>
+      </div>
+      <div class="trust"><span>5,0 · 170 отзывов в 2ГИС</span><span>Очно и онлайн</span><span>Ежедневно 10–20</span></div>
+    </div>
+    <div class="hero-ph">
+      <img src="photos/r08.jpg" alt="Зал центра ReLife">
+      <div class="cap">«Сейчас» важнее, чем «завтра»</div>
+    </div>
+  </div>
+</section>
+
+<section id="topics" class="topics">
+  <div class="wrap">
+    <div class="sec-head"><span class="k">С чем помогаем</span><h2 class="serif">С чем вы пришли?</h2><p>Выберите, что ближе. Это поможет подобрать специалиста. Подробности можно не писать, расскажете на встрече.</p></div>
+    <div class="tgrid">
+      <button class="topic" data-t="Тревога и стресс"><b>Тревога и стресс</b><span>Когда сложно успокоиться и отпустить мысли</span></button>
+      <button class="topic" data-t="Отношения"><b>Отношения</b><span>С партнёром, близкими, с собой</span></button>
+      <button class="topic" data-t="Семья"><b>Семья</b><span>Конфликты, кризисы, перемены</span></button>
+      <button class="topic" data-t="Подросток"><b>Подросток</b><span>Когда трудно найти общий язык</span></button>
+      <button class="topic" data-t="Ребёнок"><b>Ребёнок</b><span>Поведение, страхи, адаптация</span></button>
+      <button class="topic" data-t="Пока не знаю"><b>Пока не знаю</b><span>Просто хочу поговорить с психологом</span></button>
+    </div>
+    <div class="tnext"><a href="#contact" class="btn btn-clay" id="goContact">Подобрать специалиста</a><p>Всё, что вы расскажете, остаётся между вами и психологом.</p></div>
+  </div>
+</section>
+
+<section id="who" class="who">
+  <div class="wrap">
+    <div class="sec-head"><span class="k">Специалисты</span><h2 class="serif">Кто с вами поработает</h2></div>
+    <div class="wgrid">
+      <div class="w"><div class="ic">🌿</div><h3>Психолог для взрослых</h3><p>Индивидуальные консультации.</p></div>
+      <div class="w"><div class="ic">🏡</div><h3>Семейный психолог</h3><p>Для пар и всей семьи.</p></div>
+      <div class="w"><div class="ic">🎧</div><h3>Подростковый психолог</h3><p>Разговор на равных.</p></div>
+      <div class="w"><div class="ic">🧸</div><h3>Детский психолог</h3><p>Бережно и через игру.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="learn" class="learn">
+  <div class="wrap">
+    <div class="lbox">
+      <div class="t">
+        <span class="k">Обучение</span>
+        <h2 class="serif">Курсы и тренинги личностного роста</h2>
+        <p>В ReLife проходят курсы по психологии и отношениям. Выпускники получают сертификат, а главное — новые осознания.</p>
+        <blockquote>«Отличный центр психологии с профессиональными преподавателями, тёплой атмосферой и качественным обучением, которое даёт не только знания, но и ценные личные осознания.»<small>Отзыв в 2ГИС</small></blockquote>
+      </div>
+      <div class="ph">
+        <img src="photos/r26.jpg" alt="Учебные материалы" loading="lazy">
+        <img src="photos/r10.jpg" alt="Сертификат выпускника" loading="lazy">
+        <img src="photos/r27.jpg" alt="Записи на занятии" loading="lazy">
+        <img src="photos/r31.jpg" alt="Надпись на стене центра" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><span class="k">Отзывы</span><h2 class="serif">5,0 из 5 по 170 отзывам</h2></div>
+    <div class="rgrid">
+      <div class="rv"><q>Закончила курс «Навигатор отношений». Для меня он был непростым, но понять, что истина была рядом, — бесценно. Лучшая инвестиция в себя.</q><small>Выпускница курса, 2ГИС</small></div>
+      <div class="rv"><q>Тёплая атмосфера и качественное обучение, которое даёт не только знания, но и личные осознания. Рекомендую!</q><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="cbox">
+      <div>
+        <span class="k">Первый шаг</span>
+        <h2 class="serif">Запишитесь на консультацию</h2>
+        <p>Администратор ответит в WhatsApp и подберёт специалиста и удобное время.</p>
+        <div class="priv"><span>🔒</span><span>Мы не спрашиваем подробностей в переписке. Всё личное — только на встрече с психологом.</span></div>
+        <dl class="vl">
+          <div><dt>Адрес</dt><dd>ул. Пожарского, 18 · <a href="https://2gis.kg/bishkek/firm/70000001052059840" target="_blank" rel="noopener">в 2ГИС</a></dd></div>
+          <div><dt>Часы</dt><dd>Ежедневно 10:00–20:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+996700111091">+996 700 111 091</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/relifekg" target="_blank" rel="noopener">@relifekg</a></dd></div>
+        </dl>
+      </div>
+      <form id="bookForm">
+        <h3>Заявка</h3>
+        <p>Откроется WhatsApp центра.</p>
+        <div class="field"><label for="name">Как к вам обращаться</label><input id="name" required autocomplete="given-name"></div>
+        <div class="field"><label for="topic">Тема</label>
+          <select id="topic"><option>Пока не знаю</option><option>Тревога и стресс</option><option>Отношения</option><option>Семья</option><option>Подросток</option><option>Ребёнок</option><option>Обучение / курсы</option></select></div>
+        <div class="field"><label for="fmt">Формат</label>
+          <select id="fmt"><option>Очно в центре</option><option>Онлайн</option></select></div>
+        <button class="btn btn-clay" type="submit">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>ReLife · центр психологии и развития личности · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="tel:+996700111091" class="btn btn-line" style="background:var(--bg)">Позвонить</a>
+  <a href="#contact" class="btn btn-clay">Записаться</a>
+</div>
+
+<script>
+document.querySelectorAll('.topic').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.topic').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    var s = document.getElementById('topic');
+    for (var i = 0; i < s.options.length; i++) if (s.options[i].text === b.dataset.t) s.selectedIndex = i;
+  });
+});
+document.getElementById('bookForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var msg = 'Здравствуйте! Хочу записаться на консультацию.\nИмя: ' + document.getElementById('name').value.trim() + '\nТема: ' + document.getElementById('topic').value + '\nФормат: ' + document.getElementById('fmt').value;
+  window.open('https://wa.me/996700111091?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>

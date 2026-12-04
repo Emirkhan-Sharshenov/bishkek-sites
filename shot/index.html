@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9X19 — спортивно-стрелковый комплекс в Бишкеке</title>
+<meta name="description" content="Крытый стрелковый комплекс 9X19: пробная стрельба с инструктором и курс безопасного обращения с оружием. Ул. Чокана Валиханова, 2/14. Ежедневно 12:00–21:00 по записи.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f10;--panel:#17191b;--steel:#2a2d30;--txt:#ecebe7;--mute:#8c8f92;--pink:#ff3f7f;--line:rgba(236,235,231,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:400 16px/1.6 Manrope,sans-serif;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',monospace}
+.demo{background:var(--pink);color:#160008;font:600 12px 'JetBrains Mono';text-align:center;padding:7px 16px}
+.wrap{max-width:1260px;margin:0 auto;padding:0 32px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;max-width:1260px;margin:0 auto;border-bottom:1px solid var(--line)}
+.logo{font:400 26px 'Russo One';letter-spacing:.02em}
+.logo span{color:var(--pink)}
+nav{display:flex;gap:30px;font:400 13px 'JetBrains Mono';text-transform:uppercase;color:var(--mute)}
+nav a:hover{color:var(--txt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--pink);color:#fff;border:0;padding:15px 24px;font:600 13px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.06em;cursor:pointer;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);transition:.2s}
+.btn:hover{background:#ff6798}
+.btn.dark{background:var(--txt);color:var(--bg)}
+.hero{position:relative;min-height:690px;display:grid;grid-template-columns:1.1fr .9fr;max-width:1260px;margin:0 auto;padding:0 32px;gap:40px;align-items:center}
+.hero .tag{font:400 12px 'JetBrains Mono';color:var(--pink);text-transform:uppercase;letter-spacing:.14em}
+h1{font:400 clamp(46px,6.6vw,96px)/.95 'Russo One';text-transform:uppercase;margin:20px 0 26px}
+h1 b{font-weight:400;-webkit-text-stroke:2px var(--txt);color:transparent}
+.hero p{font-size:18px;color:#c2c3c4;max-width:500px}
+.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.hud{display:flex;gap:0;margin-top:46px;border:1px solid var(--line)}
+.hud div{flex:1;padding:16px 18px;border-right:1px solid var(--line)}
+.hud div:last-child{border:0}
+.hud b{font:400 26px 'Russo One';display:block}
+.hud span{font:400 11px 'JetBrains Mono';color:var(--mute);text-transform:uppercase}
+.shot{position:relative;height:580px}
+.shot .ph{position:absolute;inset:0;clip-path:polygon(40px 0,100% 0,100% calc(100% - 40px),calc(100% - 40px) 100%,0 100%,0 40px);overflow:hidden}
+.shot .ph img{filter:grayscale(.35) contrast(1.05)}
+.shot .cross{position:absolute;inset:0;pointer-events:none}
+.shot .lbl{position:absolute;left:20px;bottom:20px;background:rgba(14,15,16,.85);padding:10px 14px;font:400 12px 'JetBrains Mono';border-left:3px solid var(--pink)}
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+h2{font:400 clamp(32px,4.4vw,60px)/1 'Russo One';text-transform:uppercase}
+.sub{color:var(--mute);max-width:480px}
+.range{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--panel);padding:44px;border:1px solid var(--line)}
+.target{position:relative;width:100%;max-width:420px;aspect-ratio:1;margin:0 auto;cursor:crosshair;border-radius:50%;background:repeating-radial-gradient(circle,#fff 0 9.5%,var(--pink) 9.5% 10%);box-shadow:0 0 0 8px #fff}
+.target .c{position:absolute;inset:40%;border-radius:50%;background:var(--pink)}
+.hole{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#111;box-shadow:0 0 0 3px rgba(0,0,0,.25);animation:pop .25s}
+@keyframes pop{from{transform:scale(2.4);opacity:0}}
+.score{font:400 64px 'Russo One';line-height:1}
+.score small{font:400 14px 'JetBrains Mono';color:var(--mute);display:block;margin-top:8px}
+.log{font:400 13px 'JetBrains Mono';color:var(--mute);margin-top:22px;min-height:90px}
+.log div{border-bottom:1px dashed var(--line);padding:5px 0}
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prog{background:var(--panel);border:1px solid var(--line);padding:30px;position:relative;min-width:0}
+.prog .n{font:400 12px 'JetBrains Mono';color:var(--pink)}
+.prog h3{font:400 24px 'Russo One';text-transform:uppercase;margin:14px 0 10px}
+.prog p{color:#b9babb;font-size:15px;margin-bottom:22px}
+.prog .pr{font:400 30px 'Russo One'}
+.prog .pr small{font:400 12px 'JetBrains Mono';color:var(--mute);display:block}
+.arsenal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+.arsenal div{overflow:hidden;position:relative;background:var(--panel)}
+.arsenal div.w{grid-column:span 2}
+.arsenal div.t{grid-row:span 2}
+.arsenal span{position:absolute;left:12px;bottom:12px;font:400 11px 'JetBrains Mono';background:rgba(14,15,16,.85);padding:5px 9px;text-transform:uppercase}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line)}
+.rules div{padding:28px;border-right:1px solid var(--line)}
+.rules div:last-child{border:0}
+.rules b{font:400 40px 'Russo One';color:var(--pink);display:block;margin-bottom:10px}
+.rules p{font-size:15px;color:#c2c3c4}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line)}
+.book .ph{min-height:520px}
+.book .f{padding:44px;background:var(--panel);display:grid;gap:18px;align-content:start}
+.l{font:400 11px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin-bottom:8px;display:block}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.seg button{background:transparent;border:0;border-right:1px solid var(--line);color:var(--txt);padding:14px 8px;font:600 13px Manrope;cursor:pointer}
+.seg button:last-child{border:0}
+.seg button.on{background:var(--txt);color:var(--bg)}
+.r2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+input,select{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--txt);padding:13px 14px;font:400 15px Manrope;color-scheme:dark}
+.est{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);padding-top:18px;gap:12px}
+.est b{font:400 34px 'Russo One'}
+.est span{font:400 12px 'JetBrains Mono';color:var(--mute);max-width:240px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{border-left:3px solid var(--pink);padding:6px 0 6px 22px}
+.rev p{font-size:18px;margin-bottom:10px}
+.rev small{font:400 12px 'JetBrains Mono';color:var(--mute)}
+.visit{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.visit div{padding:28px;border-right:1px solid var(--line)}
+.visit div:last-child{border:0}
+.visit span{font:400 11px 'JetBrains Mono';color:var(--mute);text-transform:uppercase;display:block;margin-bottom:8px}
+footer{padding:40px 16px;text-align:center;font:400 12px 'JetBrains Mono';color:var(--mute);border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+.hero,.range,.book{grid-template-columns:minmax(0,1fr)}
+.hero{padding-top:40px;padding-bottom:60px}
+.progs,.revs{grid-template-columns:minmax(0,1fr)}
+.arsenal{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rules,.visit{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rules div:nth-child(2),.visit div:nth-child(2){border-right:0}
+.rules div:nth-child(-n+2),.visit div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+nav{display:none}
+.shot{height:440px}
+}
+@media(max-width:600px){
+.wrap,.hero{padding-left:16px;padding-right:16px}
+header{padding:16px}header .btn{display:none}
+h1{font-size:44px}h1 b{-webkit-text-stroke:1.5px var(--txt)}
+.hud b{font-size:20px}.hud div{padding:12px 10px}
+.shot{height:340px}
+section{padding:70px 0}
+.range{padding:24px 16px}
+.score{font-size:48px}
+.arsenal{grid-auto-rows:150px;gap:8px}
+.arsenal div.t{grid-row:span 1}
+.rules,.visit{grid-template-columns:minmax(0,1fr)}
+.rules div,.visit div{border-right:0!important;border-bottom:1px solid var(--line)}
+.book .ph{min-height:240px}
+.book .f{padding:24px 16px}
+.r2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.r2>div:first-child{grid-column:span 2}
+.seg button{font-size:12px;padding:12px 4px}
+.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+.mcta a{flex:1}
+footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для 9X19. Фото и данные из открытой карточки 2ГИС.</div>
+<header>
+  <a href="#" class="logo">9<span>X</span>19</a>
+  <nav><a href="#range">Тир онлайн</a><a href="#progs">Программы</a><a href="#arsenal">Арсенал</a><a href="#book">Запись</a></nav>
+  <a href="#book" class="btn">Записаться</a>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag">// Спортивно-стрелковый комплекс · Бишкек</div>
+    <h1>Первый выстрел <b>под присмотром</b> инструктора</h1>
+    <p>Крытый тир с несколькими залами и большим арсеналом. Можно прийти просто пострелять, а можно пройти курс безопасного обращения с оружием.</p>
+    <div class="cta"><a href="#book" class="btn">Записаться на стрельбу</a><a href="#range" class="btn dark">Попробовать онлайн</a></div>
+    <div class="hud mono">
+      <div><b>5,0</b><span>133 отзыва в 2ГИС</span></div>
+      <div><b>12–21</b><span>ежедневно, по записи</span></div>
+      <div><b>от 3 000</b><span>сом за 10 выстрелов</span></div>
+    </div>
+  </div>
+  <div class="shot">
+    <div class="ph"><img src="photos/x20.jpg" alt="Комплекс 9X19"></div>
+    <svg class="cross" viewBox="0 0 100 100" preserveAspectRatio="none"><g stroke="#ff3f7f" stroke-width=".25" fill="none"><path d="M4 4h8M4 4v8M96 4h-8M96 4v8M4 96h8M4 96v-8M96 96h-8M96 96v-8"/></g></svg>
+    <div class="lbl">LANE 01 · ЧОКАНА ВАЛИХАНОВА, 2/14</div>
+  </div>
+</div>
+
+<section id="range"><div class="wrap">
+  <div class="sh"><h2>Пристрелка</h2><p class="sub">Пять выстрелов по мишени — проверьте руку, пока едете к нам. Настоящая стрельба — в тире, с инструктором рядом.</p></div>
+  <div class="range">
+    <div class="target" id="target"><div class="c"></div></div>
+    <div>
+      <div class="score" id="score">0<small>очков из 50 · осталось выстрелов: <span id="left">5</span></small></div>
+      <div class="log" id="log"><div>Кликните по мишени</div></div>
+      <button class="btn dark" id="reset" style="margin-top:14px">Новая мишень</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="progs" style="padding-top:0"><div class="wrap">
+  <div class="sh"><h2>С чего начать</h2><p class="sub">Цены — из карточки комплекса в 2ГИС, обновлены в сентябре 2026. Точный список оружия и патронов уточняйте у администратора.</p></div>
+  <div class="progs">
+    <div class="prog"><div class="n">01 / ПРОБНАЯ</div><h3>Минимальный пакет</h3><p>10 выстрелов на человека с инструктором. Хороший первый раз — понять, нравится ли.</p><div class="pr">3 000 с<small>на человека</small></div></div>
+    <div class="prog"><div class="n">02 / ОБУЧЕНИЕ</div><h3>Курс безопасности</h3><p>Курс по безопасному обращению с огнестрельным оружием — для тех, кто хочет разобраться всерьёз.</p><div class="pr">45 000 с<small>за курс</small></div></div>
+    <div class="prog"><div class="n">03 / КОМПАНИЯ</div><h3>Стрельба группой</h3><p>Друзья, коллеги, день рождения. Количество людей и программу соберём под вас.</p><div class="pr">по запросу<small>напишите в WhatsApp</small></div></div>
+  </div>
+</div></section>
+
+<section id="arsenal" style="padding-top:0"><div class="wrap">
+  <div class="sh"><h2>Арсенал</h2><p class="sub">«Арсенал шикарный» и «множество разновидностей оружия» — так пишут о комплексе гости.</p></div>
+  <div class="arsenal">
+    <div class="t"><img src="photos/x14.jpg" alt="" loading="lazy"><span>Пистолет CZ</span></div>
+    <div class="w"><img src="photos/x39.jpg" alt="" loading="lazy" style="object-fit:contain;background:#f1f0ec"><span>Карабин</span></div>
+    <div><img src="photos/x27.jpg" alt="" loading="lazy"><span>Оптика</span></div>
+    <div><img src="photos/x10.jpg" alt="" loading="lazy"><span>Экипировка</span></div>
+    <div><img src="photos/x28.jpg" alt="" loading="lazy"><span>Витрина</span></div>
+    <div class="w"><img src="photos/x32.jpg" alt="" loading="lazy"><span>Стрелковый зал</span></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><h2>Правила тира</h2></div>
+  <div class="rules">
+    <div><b>01</b><p>Сначала инструктаж: как держать оружие и что делать на рубеже.</p></div>
+    <div><b>02</b><p>Инструктор всё время рядом и объясняет каждое действие.</p></div>
+    <div><b>03</b><p>Защита слуха и глаз на рубеже обязательна.</p></div>
+    <div><b>04</b><p>Запись заранее — так за вами закрепят время и зал.</p></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="book">
+    <div class="ph"><img src="photos/x34.jpg" alt="" loading="lazy"></div>
+    <div class="f">
+      <h2 style="font-size:40px">Запись</h2>
+      <div><span class="l">Программа</span><div class="seg" id="prog"><button class="on" data-p="3000">Пробная</button><button data-p="45000" data-once="1">Курс</button><button data-p="0">Группа</button></div></div>
+      <div class="r2">
+        <div><span class="l">Дата</span><input type="date" id="d"></div>
+        <div><span class="l">Время</span><select id="t"></select></div>
+        <div><span class="l">Человек</span><input type="number" id="n" min="1" max="30" value="2"></div>
+      </div>
+      <div><span class="l">Имя</span><input id="nm" placeholder="Как к вам обращаться"></div>
+      <div class="est"><b id="sum">6 000 с</b><span id="sumN">примерно, 2 × минимальный пакет. Итог подтвердит администратор</span></div>
+      <button class="btn" id="send">Отправить в WhatsApp</button>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><h2>Отзывы</h2></div>
+  <div class="revs">
+    <div class="rev"><p>«Впечатления 10/10. Арсенал шикарный. Инструктор Рыспек лучший. Очень понятно и аккуратно».</p><small>Диана · 2ГИС</small></div>
+    <div class="rev"><p>«Обслуживание, объяснение всех действий, очень чисто и аккуратно всё, советуем».</p><small>S M · 2ГИС</small></div>
+    <div class="rev"><p>«Инструкторы квалифицированные. Можно пройти курс по обращению с огнестрельным оружием».</p><small>Изат · 2ГИС</small></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="visit">
+    <div><span>Адрес</span>ул. Чокана Валиханова, 2/14, Октябрьский район</div>
+    <div><span>Часы</span>Ежедневно 12:00–21:00, по предварительной записи</div>
+    <div><span>Связь</span><a href="https://wa.me/996999919919" target="_blank">WhatsApp +996 999 919 919</a><br><a href="https://instagram.com/the_9_19" target="_blank">Instagram @the_9_19</a></div>
+    <div><span>Оплата</span>Карта, наличные, перевод, QR, через банк</div>
+  </div>
+</div></section>
+
+<footer>9X19 · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#book">Записаться</a><a class="btn dark" href="https://wa.me/996999919919">WhatsApp</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let left=5,score=0;const tg=$('#target');
+tg.onclick=e=>{if(!left)return;const r=tg.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;const dx=x/r.width-.5,dy=y/r.height-.5;const dist=Math.sqrt(dx*dx+dy*dy)*2;const pts=Math.max(0,10-Math.floor(dist*10));const h=document.createElement('div');h.className='hole';h.style.left=x+'px';h.style.top=y+'px';tg.appendChild(h);left--;score+=pts;$('#score').firstChild.nodeValue=score;$('#left').textContent=left;if(left===4)$('#log').innerHTML='';$('#log').insertAdjacentHTML('beforeend',`<div>Выстрел ${5-left}: ${pts} ${pts>=9?'— в яблочко':''}</div>`);if(!left)$('#log').insertAdjacentHTML('beforeend',`<div style="color:var(--pink)">${score>=40?'Отличная рука. Пора в настоящий тир.':'Неплохо! С инструктором будет лучше.'}</div>`)};
+$('#reset').onclick=()=>{left=5;score=0;tg.querySelectorAll('.hole').forEach(h=>h.remove());$('#score').firstChild.nodeValue=0;$('#left').textContent=5;$('#log').innerHTML='<div>Кликните по мишени</div>'};
+const t=$('#t');for(let h=12;h<=20;h++)for(const m of['00','30'])t.add(new Option(`${h}:${m}`));t.value='18:00';
+const d=$('#d');d.valueAsDate=new Date();d.min=d.value;
+let prog=$('#prog .on');
+$$('#prog button').forEach(b=>b.onclick=()=>{$$('#prog button').forEach(x=>x.classList.remove('on'));b.classList.add('on');prog=b;upd()});
+const fmt=x=>x.toLocaleString('ru-RU')+' с';
+function upd(){const n=Math.max(1,+$('#n').value||1),p=+prog.dataset.p;if(!p){$('#sum').textContent='по запросу';$('#sumN').textContent='программу и цену для группы предложит администратор'}else{const tot=p*n;$('#sum').textContent=fmt(tot);$('#sumN').textContent=prog.dataset.once?`курс × ${n} чел. по цене из 2ГИС, итог подтвердит администратор`:`примерно, ${n} × минимальный пакет. Итог подтвердит администратор`}}
+['#n'].forEach(s=>$(s).oninput=upd);upd();
+$('#send').onclick=()=>{const date=new Date(d.value).toLocaleDateString('ru-RU',{day:'numeric',month:'long'});let s=`Здравствуйте! Хочу записаться: ${prog.textContent==='Пробная'?'пробная стрельба (минимальный пакет, 10 выстрелов)':prog.textContent==='Курс'?'курс по безопасному обращению с оружием':'стрельба группой'}. Человек: ${$('#n').value}. Дата: ${date}, ${t.value}.`;const nm=$('#nm').value.trim();if(nm)s+=` Меня зовут ${nm}.`;window.open('https://wa.me/996999919919?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

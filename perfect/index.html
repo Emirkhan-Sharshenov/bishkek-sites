@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect Way — курсы иностранных языков в Бишкеке</title>
+<meta name="description" content="Perfect Way: английский, корейский, китайский, японский, немецкий, турецкий и русский. Очно и онлайн. Бишкек, Фурманова, 21/1. 5,0 в 2ГИС.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f3;
+  --card:#ffffff;
+  --red:#c8102e;
+  --red-2:#a50d26;
+  --red-soft:#fbe4e7;
+  --ink:#141414;
+  --ink-2:#4a4744;
+  --muted:#8b8782;
+  --line:#ebe5dc;
+  --radius:.5rem;
+  --font:Montserrat,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:900;letter-spacing:-.035em;line-height:1}
+.k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-weight:700}
+
+.note{font-size:12px;color:var(--muted);text-align:center;padding:8px 16px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:21px;letter-spacing:-.02em;display:flex;gap:6px;align-items:center}
+.logo b{color:var(--red);font-size:26px;line-height:0}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:14.5px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:14px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-2)}
+.btn-line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hello{height:1.1em;overflow:hidden;font-size:clamp(46px,6.8vw,100px);font-weight:900;letter-spacing:-.04em;color:var(--red);line-height:1.1}
+.hello ul{list-style:none;animation:roll 14s infinite}
+.hello li{height:1.1em}
+@keyframes roll{0%,10%{transform:translateY(0)}14%,24%{transform:translateY(-1.1em)}28%,38%{transform:translateY(-2.2em)}42%,52%{transform:translateY(-3.3em)}56%,66%{transform:translateY(-4.4em)}70%,80%{transform:translateY(-5.5em)}84%,94%{transform:translateY(-6.6em)}100%{transform:translateY(-7.7em)}}
+@media (prefers-reduced-motion:reduce){.hello ul{animation:none}}
+.hero h1{font-size:clamp(38px,5vw,72px);margin:4px 0 22px}
+.hero p{font-size:18px;color:var(--ink-2);max-width:480px;font-weight:500}
+.hero-actions{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
+.stats b{display:block;font-size:32px;font-weight:900}
+.stats span{font-size:13px;color:var(--muted);font-weight:600}
+.hero-ph{position:relative}
+.hero-ph img{width:100%;height:520px;object-fit:cover;border-radius:28px}
+.hero-ph .bubble{position:absolute;background:var(--card);border-radius:20px 20px 20px 4px;padding:14px 18px;font-weight:700;box-shadow:0 18px 40px -16px rgba(0,0,0,.3)}
+.b1{left:-22px;top:40px}.b2{right:-14px;bottom:60px;border-radius:20px 20px 4px 20px!important;background:var(--red)!important;color:#fff}
+
+.langs{padding:72px 0;background:var(--card);border-block:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.4vw,60px);margin-top:12px}
+.sec-head p{color:var(--ink-2);max-width:420px;font-weight:500}
+.lgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.lang{text-align:left;border:2px solid var(--line);border-radius:22px;padding:24px;background:var(--bg);cursor:pointer;transition:all .2s;color:var(--ink)}
+.lang:hover,.lang[aria-pressed="true"]{border-color:var(--red);background:var(--red-soft)}
+.lang .g{font-size:30px;font-weight:800;display:block;margin-bottom:18px}
+.lang b{display:block;font-size:19px;font-weight:800}
+.lang span{color:var(--muted);font-size:14px;font-weight:500}
+.lang.online{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lang.online span{color:#bbb}
+
+.why{padding:72px 0}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.wph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wph img{width:100%;height:240px;object-fit:cover;border-radius:22px}
+.wph img:first-child{grid-column:span 2;height:300px}
+.list{display:grid;gap:12px;margin-top:24px}
+.list > div{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.list i{font-style:normal;width:48px;height:48px;border-radius:14px;background:var(--red-soft);display:grid;place-items:center;font-size:22px}
+.list h3{font-size:17px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px;line-height:1.3}
+.list p{color:var(--ink-2);font-size:14.5px;font-weight:500}
+
+.reviews{padding:0 0 72px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.rv .tag{display:inline-block;background:var(--red-soft);color:var(--red);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
+.rv p{font-size:16px;font-weight:500;margin:14px 0}
+.rv small{color:var(--muted);font-size:13px;font-weight:600}
+
+.signup{padding:0 0 80px}
+.sbox{background:var(--red);color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:1fr 1.1fr;gap:44px}
+.sbox h2{font-size:clamp(34px,4vw,56px);margin-bottom:14px}
+.sbox > div > p{color:#ffd9de;font-weight:500}
+.vl{margin-top:24px}
+.vl div{display:grid;grid-template-columns:100px 1fr;padding:11px 0;border-top:1px solid rgba(255,255,255,.22);font-size:15.5px;font-weight:500}
+.vl dt{color:#ffd0d6;font-size:13px;padding-top:2px}
+.vl a{color:#fff;font-weight:700;border-bottom:1px solid rgba(255,255,255,.4)}
+form{background:var(--card);color:var(--ink);border-radius:24px;padding:28px}
+form h3{font-size:26px;margin-bottom:16px}
+.lbl{display:block;font-size:12.5px;font-weight:700;color:var(--ink-2);margin-bottom:8px;letter-spacing:.04em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:10px 14px;border-radius:12px;border:2px solid var(--line);font-weight:700;font-size:14px;transition:all .15s}
+.chips input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips input:focus-visible + span{outline:2px solid var(--red);outline-offset:2px}
+.field{margin-bottom:14px}
+.field input{width:100%;height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:0 16px;font:inherit;font-size:15px;font-weight:500;color:var(--ink);outline:none}
+.field input:focus{border-color:var(--red)}
+form .btn{width:100%;height:54px}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line);font-weight:500}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid,.wgrid,.sbox{grid-template-columns:1fr;gap:32px}
+  .hero-ph img{height:380px}
+  .b1{left:12px}.b2{right:12px}
+  .lgrid{grid-template-columns:1fr 1fr}
+  .rgrid{grid-template-columns:1fr}
+  .sbox{padding:36px 24px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:32px 0 56px}
+  .hello{font-size:13vw}
+  .hero h1{font-size:9.6vw}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-ph img{height:300px}
+  .langs,.why{padding:56px 0}
+  .reviews,.signup{padding-bottom:56px}
+  .lang{padding:18px}
+  .lang .g{font-size:24px;margin-bottom:10px}
+  .wph img{height:160px}
+  .wph img:first-child{height:200px}
+  .sbox{border-radius:24px;padding:28px 18px}
+  form{padding:22px 16px}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для языкового центра Perfect Way. Фото и данные из открытой карточки 2ГИС.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><b>{</b>Perfect Way<b>}</b></a>
+    <ul>
+      <li><a href="#langs">Языки</a></li>
+      <li><a href="#why">Почему мы</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#signup">Записаться</a></li>
+    </ul>
+    <a href="#signup" class="btn btn-red">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="k">Языковой центр · Бишкек · с 2019</span>
+      <div class="hello" aria-hidden="true" style="margin-top:18px"><ul><li>Hello!</li><li>안녕하세요!</li><li>你好!</li><li>こんにちは!</li><li>Hallo!</li><li>Merhaba!</li><li>Привет!</li><li>Hello!</li></ul></div>
+      <h1>7 языков в одном центре</h1>
+      <p>Английский, корейский, китайский, японский, немецкий, турецкий и русский. Занятия на Фурманова или онлайн.</p>
+      <div class="hero-actions">
+        <a href="#langs" class="btn btn-red">Выбрать язык</a>
+        <a href="https://wa.me/996705624856" target="_blank" rel="noopener" class="btn btn-line">WhatsApp</a>
+      </div>
+      <div class="stats">
+        <div><b>5,0</b><span>рейтинг в 2ГИС</span></div>
+        <div><b>101</b><span>отзыв</span></div>
+        <div><b>7</b><span>языков</span></div>
+      </div>
+    </div>
+    <div class="hero-ph">
+      <img src="photos/p12.jpg" alt="Стена с логотипом Perfect Way">
+      <div class="bubble b1">Learn · Study · Discover</div>
+      <div class="bubble b2">«Очень атмосферно» 😍</div>
+    </div>
+  </div>
+</section>
+
+<section id="langs" class="langs">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Языки</span><h2>Какой язык учим?</h2></div><p>Нажмите на язык, и он появится в заявке. Можно выбрать несколько.</p></div>
+    <div class="lgrid">
+      <button class="lang" data-l="Английский"><span class="g">Hello</span><b>Английский</b><span>Для учёбы, работы и путешествий</span></button>
+      <button class="lang" data-l="Корейский"><span class="g">안녕</span><b>Корейский</b><span>Для учёбы и работы в Корее</span></button>
+      <button class="lang" data-l="Китайский"><span class="g">你好</span><b>Китайский</b><span>Для бизнеса и учёбы</span></button>
+      <button class="lang" data-l="Японский"><span class="g">こんにちは</span><b>Японский</b><span>Учат целый год с удовольствием</span></button>
+      <button class="lang" data-l="Немецкий"><span class="g">Hallo</span><b>Немецкий</b><span>Понятным языком и с юмором</span></button>
+      <button class="lang" data-l="Турецкий"><span class="g">Merhaba</span><b>Турецкий</b><span>Близкий и понятный</span></button>
+      <button class="lang" data-l="Русский"><span class="g">Привет</span><b>Русский</b><span>Для учёбы и работы</span></button>
+      <div class="lang online"><span class="g">🌐</span><b>Онлайн</b><span>Любой язык из дома</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap wgrid">
+    <div class="wph">
+      <img src="photos/p25.jpg" alt="Учебная доска" loading="lazy">
+      <img src="photos/p21.jpg" alt="Книжные полки" loading="lazy">
+      <img src="photos/p16.jpg" alt="Надписи на стене класса" loading="lazy">
+    </div>
+    <div>
+      <span class="k">Почему Perfect Way</span>
+      <h2 style="font-size:clamp(32px,3.8vw,52px);margin-top:12px">Учиться здесь хочется</h2>
+      <div class="list">
+        <div><i>👩‍🏫</i><div><h3>Преподаватели объясняют понятно</h3><p>«Очень круто преподаёт, понятным языком и иногда шутит», — пишут о преподавателе немецкого.</p></div></div>
+        <div><i>☕</i><div><h3>Спокойная атмосфера</h3><p>Уютные классы, доброжелательный ресепшен и даже кошка в одном из филиалов.</p></div></div>
+        <div><i>🏅</i><div><h3>Сертификат по окончании</h3><p>Выпускники получают сертификат курса.</p></div></div>
+        <div><i>📍</i><div><h3>Два филиала и онлайн</h3><p>Выбирайте, где удобнее.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Отзывы</span><h2>5,0 из 5</h2></div><p>101 отзыв в 2ГИС.</p></div>
+    <div class="rgrid">
+      <div class="rv"><span class="tag">Немецкий</span><p>«Учусь почти полгода. Преподаватель очень круто объясняет, понятным языком и иногда шутит. Атмосфера очень спокойная.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><span class="tag">Японский</span><p>«Проучился целый год в японском и остался очень доволен. За этот год получил много знаний и хорошие впечатления.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><span class="tag">Курсы</span><p>«Очень хорошие курсы! Уроки проходят интересно, преподаватель всегда помогает и отвечает на вопросы.»</p><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="signup" class="signup">
+  <div class="wrap">
+    <div class="sbox">
+      <div>
+        <h2>Запишитесь на курс</h2>
+        <p>Отметьте язык и уровень, и администратор подберёт группу и время.</p>
+        <dl class="vl">
+          <div><dt>Адрес</dt><dd>ул. Фурманова, 21/1, 1 этаж<br><a href="https://2gis.kg/bishkek/firm/70000001042033623" target="_blank" rel="noopener">Маршрут в 2ГИС</a></dd></div>
+          <div><dt>Часы</dt><dd>Пн–Сб 09:00–21:00</dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/996705624856" target="_blank" rel="noopener">+996 705 624 856</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/perfect.way.kg" target="_blank" rel="noopener">@perfect.way.kg</a></dd></div>
+        </dl>
+      </div>
+      <form id="signForm">
+        <h3>Заявка</h3>
+        <span class="lbl">Язык</span>
+        <div class="chips" id="langChips">
+          <label><input type="checkbox" value="Английский"><span>Английский</span></label>
+          <label><input type="checkbox" value="Корейский"><span>Корейский</span></label>
+          <label><input type="checkbox" value="Китайский"><span>Китайский</span></label>
+          <label><input type="checkbox" value="Японский"><span>Японский</span></label>
+          <label><input type="checkbox" value="Немецкий"><span>Немецкий</span></label>
+          <label><input type="checkbox" value="Турецкий"><span>Турецкий</span></label>
+          <label><input type="checkbox" value="Русский"><span>Русский</span></label>
+        </div>
+        <span class="lbl">Уровень</span>
+        <div class="chips">
+          <label><input type="radio" name="lvl" value="С нуля" checked><span>С нуля</span></label>
+          <label><input type="radio" name="lvl" value="Немного знаю"><span>Немного знаю</span></label>
+          <label><input type="radio" name="lvl" value="Средний и выше"><span>Средний+</span></label>
+        </div>
+        <span class="lbl">Формат</span>
+        <div class="chips">
+          <label><input type="radio" name="fmt" value="В центре" checked><span>В центре</span></label>
+          <label><input type="radio" name="fmt" value="Онлайн"><span>Онлайн</span></label>
+        </div>
+        <div class="field"><input id="name" placeholder="Ваше имя" autocomplete="given-name"></div>
+        <button class="btn btn-red" type="submit">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>Perfect Way · языковой центр · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="https://wa.me/996705624856" target="_blank" rel="noopener" class="btn btn-line" style="background:var(--bg)">WhatsApp</a>
+  <a href="#signup" class="btn btn-red">Записаться</a>
+</div>
+
+<script>
+document.querySelectorAll('.lang[data-l]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', on);
+    var cb = document.querySelector('#langChips input[value="' + b.dataset.l + '"]'); if (cb) cb.checked = on;
+  });
+});
+document.getElementById('signForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var langs = []; document.querySelectorAll('#langChips input:checked').forEach(function (c) { langs.push(c.value); });
+  var msg = 'Здравствуйте! Хочу записаться на курсы.\nЯзык: ' + (langs.join(', ') || 'подскажите') + '\nУровень: ' + document.querySelector('input[name=lvl]:checked').value + '\nФормат: ' + document.querySelector('input[name=fmt]:checked').value;
+  var n = document.getElementById('name').value.trim(); if (n) msg += '\nИмя: ' + n;
+  window.open('https://wa.me/996705624856?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>

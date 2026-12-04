@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Фортуна — бильярдный клуб на Космической</title>
+<meta name="description" content="Бильярдный клуб Фортуна: общий зал от 250 сом/час и VIP-залы. Ул. Космическая, 57/1, 2 этаж. Ежедневно с 10:00 до 05:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--felt:#0c3a2c;--felt2:#0f4a38;--deep:#061f18;--brass:#d2ad62;--ivory:#f3ecdc;--mute:#9db5aa;--line:rgba(243,236,220,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ivory);font:400 16px/1.6 Manrope,sans-serif;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.demo{background:var(--brass);color:#1c1406;font-size:13px;text-align:center;padding:7px 16px;font-weight:500}
+.wrap{max-width:1220px;margin:0 auto;padding:0 32px}
+header{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;max-width:1220px;margin:0 auto}
+.logo{font:700 24px Oswald;text-transform:uppercase;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
+.ball{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#111;color:#111;font:700 12px Oswald;position:relative}
+.ball:after{content:"8";position:absolute;width:15px;height:15px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:10px;line-height:15px;text-align:center}
+nav{display:flex;gap:28px;font-size:14px;color:#cfe0d8}
+nav a:hover{color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brass);color:#1c1406;border:0;border-radius:6px;padding:15px 26px;font:600 15px Oswald;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;transition:.2s}
+.btn:hover{background:#e6c47b}
+.btn.line{background:transparent;color:var(--ivory);border:1px solid var(--line)}
+.btn.line:hover{border-color:var(--brass);color:var(--brass)}
+.hero{position:relative;min-height:760px;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;filter:brightness(.42) saturate(1.1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,31,24,.2) 30%,var(--deep) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:130px;padding-bottom:80px;width:100%}
+.hero small{font:600 14px Oswald;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+h1{font:700 clamp(58px,10vw,150px)/.88 Oswald;text-transform:uppercase;margin:16px 0 22px;letter-spacing:-.01em}
+.hero p{max-width:520px;font-size:18px;color:#dbe6e0}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.board{display:flex;gap:0;margin-top:50px;border-top:1px solid var(--line)}
+.board div{padding:20px 34px 0 0;margin-right:34px;border-right:1px solid var(--line)}
+.board div:last-child{border:0}
+.board b{font:600 34px Oswald;display:block;color:var(--brass)}
+.board span{font-size:13px;color:var(--mute)}
+.balls{position:absolute;right:6%;top:24%;z-index:2;display:flex;gap:14px}
+.balls i{width:58px;height:58px;border-radius:50%;box-shadow:inset -8px -10px 16px rgba(0,0,0,.45),inset 6px 6px 10px rgba(255,255,255,.25);animation:roll 6s ease-in-out infinite}
+.balls i:nth-child(1){background:#f2c230}.balls i:nth-child(2){background:#c22d2d;animation-delay:.4s}.balls i:nth-child(3){background:#1d3e9a;animation-delay:.8s}
+@keyframes roll{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+section{padding:110px 0}
+h2{font:700 clamp(36px,5vw,68px)/1 Oswald;text-transform:uppercase;margin-bottom:16px}
+.sub{color:var(--mute);max-width:560px}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.menu{border:1px solid var(--brass);border-radius:6px;padding:36px;background:var(--felt);position:relative}
+.menu:before{content:"";position:absolute;inset:8px;border:1px solid rgba(210,173,98,.35);border-radius:4px;pointer-events:none}
+.menu h3{font:600 15px Oswald;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin:6px 0 16px}
+.pl{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;font-size:17px}
+.pl i{flex:1;border-bottom:1px dotted rgba(243,236,220,.35)}
+.pl b{font:600 26px Oswald}
+.promo{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:#cfe0d8}
+.promo b{color:var(--brass)}
+.calc{background:var(--felt2);border-radius:6px;padding:36px}
+.l{font:600 12px Oswald;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);display:block;margin:0 0 10px}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.zones button{background:var(--deep);border:1px solid var(--line);color:var(--ivory);padding:14px 8px;border-radius:6px;font:600 15px Oswald;text-transform:uppercase;cursor:pointer;line-height:1.2}
+.zones button small{display:block;font:400 12px Manrope;color:var(--mute);text-transform:none;margin-top:3px}
+.zones button.on{background:var(--brass);color:#1c1406;border-color:var(--brass)}
+.zones button.on small{color:#4a3a17}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+input,select{width:100%;background:var(--deep);border:1px solid var(--line);color:var(--ivory);border-radius:6px;padding:13px 14px;font:500 15px Manrope;color-scheme:dark}
+.hrs{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.hrs input{accent-color:var(--brass);padding:0;flex:1}
+.hrs b{font:600 28px Oswald;min-width:70px}
+.tot{display:flex;justify-content:space-between;align-items:end;border-top:1px dashed var(--line);padding-top:18px;margin-bottom:20px;gap:12px}
+.tot b{font:700 46px Oswald;color:var(--brass);line-height:1}
+.tot span{font-size:13px;color:var(--mute);max-width:240px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal div{border-radius:6px;overflow:hidden}
+.gal div:first-child{grid-row:span 2}
+.gal div:nth-child(4){grid-column:span 2}
+.revs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.rev{border-top:2px solid var(--brass);padding-top:18px}
+.rev p{font:400 20px/1.35 Oswald;margin-bottom:10px}
+.rev small{color:var(--mute)}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.visit dl{display:grid;grid-template-columns:120px 1fr;gap:14px 20px;margin:28px 0 32px;font-size:17px}
+.visit dt{font:600 13px Oswald;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.visit .ph{border-radius:6px;overflow:hidden;height:440px}
+footer{text-align:center;padding:40px 16px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+.price,.visit{grid-template-columns:minmax(0,1fr)}
+.revs{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav,.balls{display:none}
+}
+@media(max-width:600px){
+.wrap{padding:0 16px}
+header{padding:16px}header .btn{display:none}
+.hero{min-height:640px}
+h1{font-size:60px}
+.board div{padding-right:16px;margin-right:16px}.board b{font-size:24px}
+section{padding:70px 0}
+.menu,.calc{padding:24px 18px}
+.zones{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:6px}
+.zones button{font-size:13px;padding:12px 4px}
+.r2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tot b{font-size:36px}
+.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:200px 140px 140px}
+.gal div:first-child{grid-row:span 1;grid-column:span 2}
+.gal div:nth-child(4){grid-column:span 2}
+.revs{grid-template-columns:minmax(0,1fr)}
+.visit dl{grid-template-columns:90px minmax(0,1fr)}
+.visit .ph{height:280px}
+.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+.mcta a{flex:1}
+footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для бильярдного клуба «Фортуна». Фото и данные из открытой карточки 2ГИС.</div>
+<div class="hero">
+  <header><a href="#" class="logo"><span class="ball"></span>Фортуна</a><nav><a href="#price">Цены</a><a href="#hall">Зал</a><a href="#visit">Адрес</a></nav><a href="#price" class="btn">Забронировать стол</a></header>
+  <img src="photos/f03.jpg" alt="Зал бильярдного клуба Фортуна">
+  <div class="balls"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <small>Бильярдный клуб · Космическая, 57/1</small>
+    <h1>Ваш удар.<br>До пяти утра.</h1>
+    <p>Просторный зал с ровными столами, два VIP-зала для своих и честные цены по часам. Открыто каждый день с 10:00 до 05:00.</p>
+    <div class="cta"><a href="#price" class="btn">Посчитать и забронировать</a><a href="https://wa.me/996705333939" class="btn line" target="_blank">WhatsApp</a></div>
+    <div class="board"><div><b>4,9</b><span>111 отзывов в 2ГИС</span></div><div><b>250 с</b><span>час днём, общий зал</span></div><div><b>10–05</b><span>ежедневно</span></div></div>
+  </div>
+</div>
+
+<section id="price"><div class="wrap price">
+  <div>
+    <h2>Прайс</h2>
+    <p class="sub" style="margin-bottom:30px">Цены с прайса клуба. Днём дешевле — успейте до 16:00.</p>
+    <div class="menu">
+      <h3>1 час · общий зал</h3>
+      <div class="pl"><span>10:00 – 16:00</span><i></i><b>250 с</b></div>
+      <div class="pl"><span>16:00 – 05:00</span><i></i><b>400 с</b></div>
+      <h3 style="margin-top:26px">VIP-залы · 1 час</h3>
+      <div class="pl"><span>VIP малый</span><i></i><b>500 с</b></div>
+      <div class="pl"><span>VIP большой</span><i></i><b>650 с</b></div>
+      <div class="promo"><b>Акция по данным клуба:</b> новые столы Start — 200 с/час с 10:00 до 17:00. Условия уточняйте у администратора.</div>
+    </div>
+  </div>
+  <div class="calc">
+    <h2 style="font-size:40px">Сколько выйдет</h2>
+    <p class="sub" style="margin-bottom:26px">Выберите зал, время и сколько будете играть.</p>
+    <span class="l">Зал</span>
+    <div class="zones" id="zones"><button class="on" data-z="hall">Общий<small>250 / 400</small></button><button data-z="vs">VIP малый<small>500 с/ч</small></button><button data-z="vb">VIP большой<small>650 с/ч</small></button></div>
+    <div class="r2"><div><span class="l">Дата</span><input type="date" id="d"></div><div><span class="l">Начало</span><select id="t"></select></div></div>
+    <span class="l">Часов игры</span>
+    <div class="hrs"><input type="range" id="h" min="1" max="6" value="2"><b id="hv">2 ч</b></div>
+    <div class="tot"><b id="sum">800 с</b><span id="sumN">общий зал, вечерний тариф</span></div>
+    <div class="r2"><div><span class="l">Игроков</span><select id="p"><option>2</option><option>3</option><option>4</option><option>5+</option></select></div><div><span class="l">Имя</span><input id="nm" placeholder="Ваше имя"></div></div>
+    <button class="btn" id="send" style="width:100%">Забронировать в WhatsApp</button>
+  </div>
+</div></section>
+
+<section id="hall" style="padding-top:0"><div class="wrap">
+  <h2>Зал</h2>
+  <p class="sub" style="margin-bottom:40px">«Столдору таза, кийлер түз» — столы чистые, кии ровные, пишут гости.</p>
+  <div class="gal">
+    <div><img src="photos/f02.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/f05.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/f06.jpg" alt="" loading="lazy"></div>
+    <div><img src="photos/f07.jpg" alt="" loading="lazy"></div>
+  </div>
+  <div class="revs">
+    <div class="rev"><p>«Самый лучший бильярдный клуб в Бишкеке»</p><small>007 · 2ГИС</small></div>
+    <div class="rev"><p>«Шикарная цена»</p><small>Эрмырза · 2ГИС</small></div>
+    <div class="rev"><p>«Идеальный бильярдный клуб»</p><small>nnn · 2ГИС</small></div>
+    <div class="rev"><p>«Лузы строгие»</p><small>Belek · 2ГИС — для тех, кто любит честную игру</small></div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit">
+  <div>
+    <h2>Как найти</h2>
+    <dl>
+      <dt>Адрес</dt><dd>ул. Космическая, 57/1, 2 этаж, Ленинский район</dd>
+      <dt>Часы</dt><dd>Ежедневно с 10:00 до 05:00</dd>
+      <dt>Телефон</dt><dd><a href="tel:+996220250087">+996 220 250 087</a></dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/fortuna.billiard_kg" target="_blank">@fortuna.billiard_kg</a></dd>
+      <dt>Оплата</dt><dd>Наличные, перевод, QR</dd>
+    </dl>
+    <div class="cta"><a class="btn" href="https://wa.me/996705333939" target="_blank">Написать в WhatsApp</a><a class="btn line" href="https://2gis.kg/bishkek/firm/70000001080560641" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <div class="ph"><img src="photos/f10.jpg" alt="Здание" loading="lazy"></div>
+</div></section>
+
+<footer>Бильярдный клуб «Фортуна» · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#price">Бронь</a><a class="btn line" style="background:var(--deep)" href="tel:+996220250087">Позвонить</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const t=$('#t');for(let h=10;h<29;h++){const hh=h%24;t.add(new Option(`${String(hh).padStart(2,'0')}:00`,h))}t.value=19;
+const d=$('#d');d.valueAsDate=new Date();d.min=d.value;
+let z='hall';
+$$('#zones button').forEach(b=>b.onclick=()=>{$$('#zones button').forEach(x=>x.classList.remove('on'));b.classList.add('on');z=b.dataset.z;upd()});
+const rate=h=>z==='vs'?500:z==='vb'?650:(h>=10&&h<16?250:400);
+function calc(){const s=+t.value,n=+$('#h').value;let sum=0,day=0;for(let i=0;i<n;i++){const hh=s+i;if(hh>=29)break;const r=rate(hh%24);sum+=r;if(r===250)day++}return{sum,n:Math.min(n,29-s),day}}
+const fmt=x=>x.toLocaleString('ru-RU')+' с';
+function upd(){const c=calc();$('#hv').textContent=c.n+' ч';$('#sum').textContent=fmt(c.sum);$('#sumN').textContent=z==='hall'?(c.day===c.n?'общий зал, дневной тариф':c.day?'общий зал, часть по дневному тарифу':'общий зал, вечерний тариф'):(z==='vs'?'VIP малый':'VIP большой')+', по прайсу клуба';if(c.n<+$('#h').value)$('#sumN').textContent+=' · клуб закрывается в 05:00'}
+['#t','#h'].forEach(s=>$(s).oninput=upd);upd();
+$('#send').onclick=()=>{const c=calc();const date=new Date(d.value).toLocaleDateString('ru-RU',{day:'numeric',month:'long'});const zn={hall:'общий зал',vs:'VIP малый',vb:'VIP большой'}[z];let s=`Здравствуйте! Хочу забронировать стол: ${zn}, ${date}, с ${t.options[t.selectedIndex].text}, на ${c.n} ч. Игроков: ${$('#p').value}. По прайсу выходит около ${fmt(c.sum)}.`;const nm=$('#nm').value.trim();if(nm)s+=` Меня зовут ${nm}.`;window.open('https://wa.me/996705333939?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mir Tattoo — тату-салон в Бишкеке</title>
+<meta name="description" content="Mir Tattoo: художественные татуировки, графика, цвет, минимализм, перекрытие и удаление тату. Бишкек, Ахунбаева, 133. Ежедневно 11:00–02:00.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0b;
+  --bg-2:#121214;
+  --bg-3:#1a1a1d;
+  --line:#2a2a2e;
+  --white:#f2f0ed;
+  --grey:#9a9795;
+  --red:#e0242f;
+  --red-glow:rgba(224,36,47,.5);
+  --teal:#1f5c57;
+  --radius:.5rem;
+  --display:"Rubik Mono One",Impact,sans-serif;
+  --sans:Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.d{font-family:var(--display);font-weight:400;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+.k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--red);font-weight:600}
+
+.note{font-size:12px;color:var(--grey);text-align:center;padding:8px 16px;background:#000}
+
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:var(--display);font-size:20px}
+.logo b{color:var(--red);text-shadow:0 0 18px var(--red-glow)}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+.nav ul a:hover{color:var(--white)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:background .2s,box-shadow .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{box-shadow:0 0 30px -4px var(--red-glow)}
+.btn-out{border:1px solid #3a3a3f;color:var(--white);background:transparent}
+.btn-out:hover{border-color:var(--white)}
+
+.hero{position:relative;overflow:hidden;padding:72px 0 64px}
+.hero::before{content:"";position:absolute;right:-10%;top:-20%;width:60%;height:120%;background:radial-gradient(circle at 60% 40%,rgba(224,36,47,.22),transparent 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(46px,7vw,104px);margin:22px 0 24px}
+.hero h1 span{color:var(--red);text-shadow:0 0 30px var(--red-glow)}
+.hero p{font-size:18px;color:#c9c6c3;max-width:470px}
+.hero-actions{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.meta{display:flex;gap:28px;margin-top:40px;flex-wrap:wrap}
+.meta b{display:block;font-family:var(--display);font-size:28px}
+.meta span{font-size:13px;color:var(--grey)}
+.hero-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero-ph img{width:100%;height:270px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.hero-ph img:nth-child(2){margin-top:40px}
+.hero-ph img:nth-child(3){margin-top:-40px}
+
+.works{padding:80px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.6vw,64px);margin-top:14px}
+.sec-head p{color:var(--grey);max-width:420px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{height:40px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--grey);font-weight:600;font-size:14px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--white);color:var(--bg);border-color:var(--white)}
+.wgrid{columns:4 220px;column-gap:10px}
+.wgrid figure{break-inside:avoid;margin-bottom:10px;border-radius:10px;overflow:hidden;border:1px solid var(--line);position:relative}
+.wgrid figure[hidden]{display:none}
+.wgrid img{width:100%;transition:transform .5s,filter .5s;filter:saturate(.9)}
+.wgrid figure:hover img{transform:scale(1.04);filter:saturate(1.1)}
+.works .fine{color:var(--grey);font-size:13px;margin-top:14px}
+
+.studio{padding:0 0 80px}
+.sbox{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.sbox .ph{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.sbox .ph img{width:100%;height:100%;object-fit:cover;min-height:220px}
+.sbox .t{background:var(--teal);padding:52px 44px;display:flex;flex-direction:column;justify-content:center}
+.sbox .k{color:#ffb3b8}
+.sbox h2{font-size:clamp(28px,3.4vw,46px);margin:14px 0 18px}
+.sbox p{color:#d5e6e3}
+.sbox ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.sbox li{display:flex;gap:10px}
+.sbox li::before{content:"✕";color:var(--red);font-weight:700}
+
+.idea{padding:0 0 80px}
+.ibox{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px}
+.ibox h2{font-size:clamp(32px,4vw,56px);margin:14px 0 14px}
+.ibox > div > p{color:var(--grey)}
+.vl{margin-top:24px}
+.vl div{display:grid;grid-template-columns:100px 1fr;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.vl dt{color:var(--grey);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
+.vl a{color:#ff8a91;font-weight:600}
+.lbl{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:10px 14px;border-radius:6px;border:1px solid var(--line);font-weight:600;font-size:14px;transition:all .15s;color:#d7d4d0}
+.chips input:checked + span{background:var(--red);border-color:var(--red);color:#fff}
+.chips input:focus-visible + span{outline:2px solid var(--red);outline-offset:2px}
+.field{margin-bottom:14px}
+textarea,.field input{width:100%;border-radius:8px;border:1px solid var(--line);background:var(--bg-3);color:var(--white);padding:14px 16px;font:inherit;font-size:15px;outline:none;resize:vertical}
+textarea{min-height:110px}
+textarea::placeholder,.field input::placeholder{color:#6d6a68}
+textarea:focus,.field input:focus{border-color:var(--red)}
+form .btn{width:100%;height:54px}
+
+.reviews{padding:0 0 80px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.rv{border-left:2px solid var(--red);padding:6px 0 6px 20px}
+.rv p{font-size:17px;margin-bottom:12px}
+.rv small{color:var(--grey);font-size:13px}
+
+footer{padding:26px 0;border-top:1px solid var(--line);font-size:13px;color:var(--grey)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero .wrap,.sbox,.ibox{grid-template-columns:1fr;gap:32px}
+  .hero-ph img{height:200px}
+  .sbox .t{padding:40px 26px}
+  .ibox{padding:36px 24px}
+  .rgrid{grid-template-columns:1fr;gap:24px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:36px 0 48px}
+  .hero h1{font-size:11vw}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-ph img{height:150px}
+  .hero-ph img:nth-child(2){margin-top:20px}
+  .hero-ph img:nth-child(3){margin-top:-20px}
+  .works{padding:56px 0}
+  .studio,.idea,.reviews{padding-bottom:56px}
+  .wgrid{columns:2;column-gap:8px}
+  .sbox .ph img{min-height:140px}
+  .ibox{padding:26px 16px}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.8)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для тату-салона Mir Tattoo. Фото и данные из открытой карточки 2ГИС.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><b>MIR</b> TATTOO</a>
+    <ul>
+      <li><a href="#works">Работы</a></li>
+      <li><a href="#studio">Студия</a></li>
+      <li><a href="#idea">Записаться</a></li>
+    </ul>
+    <a href="#idea" class="btn btn-red">Обсудить эскиз</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="k">Тату-салон · Бишкек</span>
+      <h1 class="d">Тату, которое <span>хочется</span> повторить</h1>
+      <p>Графика, цвет и минимализм. Чисто, аккуратно и в спокойной атмосфере. Открыты каждый день до 2 ночи.</p>
+      <div class="hero-actions">
+        <a href="#idea" class="btn btn-red">Обсудить идею</a>
+        <a href="#works" class="btn btn-out">Смотреть работы</a>
+      </div>
+      <div class="meta">
+        <div><b>5,0</b><span>в 2ГИС</span></div>
+        <div><b>53</b><span>отзыва</span></div>
+        <div><b>11–02</b><span>каждый день</span></div>
+      </div>
+    </div>
+    <div class="hero-ph" aria-hidden="true">
+      <img src="photos/t05.jpg" alt="">
+      <img src="photos/t19.jpg" alt="">
+      <img src="photos/t14.jpg" alt="">
+      <img src="photos/t23.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="works" class="works">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Портфолио</span><h2 class="d">Работы мастеров</h2></div><p>Настоящие работы из галереи салона в 2ГИС.</p></div>
+    <div class="filters" role="group" aria-label="Фильтр работ">
+      <button aria-pressed="true" data-f="all">Все</button>
+      <button aria-pressed="false" data-f="g">Графика</button>
+      <button aria-pressed="false" data-f="c">Цвет</button>
+      <button aria-pressed="false" data-f="m">Мини</button>
+    </div>
+    <div class="wgrid">
+      <figure data-c="g"><img src="photos/t06.jpg" alt="Графическая татуировка" loading="lazy"></figure>
+      <figure data-c="c"><img src="photos/t01.jpg" alt="Цветная татуировка" loading="lazy"></figure>
+      <figure data-c="m"><img src="photos/t04.jpg" alt="Татуировка-надпись" loading="lazy"></figure>
+      <figure data-c="g"><img src="photos/t17.jpg" alt="Графика на руке" loading="lazy"></figure>
+      <figure data-c="c"><img src="photos/t02.jpg" alt="Цветная мини-тату" loading="lazy"></figure>
+      <figure data-c="g"><img src="photos/t29.jpg" alt="Крупная графика" loading="lazy"></figure>
+      <figure data-c="m"><img src="photos/t21.jpg" alt="Тату паук" loading="lazy"></figure>
+      <figure data-c="g"><img src="photos/t13.jpg" alt="Татуировка на руке" loading="lazy"></figure>
+      <figure data-c="m"><img src="photos/t10.jpg" alt="Тонкая линия" loading="lazy"></figure>
+      <figure data-c="c"><img src="photos/t08.jpg" alt="Татуировка с красным" loading="lazy"></figure>
+    </div>
+    <p class="fine">Стиль и размер обсудим с мастером: он подготовит эскиз под вас.</p>
+  </div>
+</section>
+
+<section id="studio" class="studio">
+  <div class="wrap">
+    <div class="sbox">
+      <div class="ph">
+        <img src="photos/t11.jpg" alt="Интерьер студии" loading="lazy">
+        <img src="photos/t12.jpg" alt="Маски на стене" loading="lazy">
+        <img src="photos/t09.jpg" alt="Рабочее место мастера" loading="lazy">
+        <img src="photos/t31.jpg" alt="Неоновый свет" loading="lazy">
+      </div>
+      <div class="t">
+        <span class="k">Студия</span>
+        <h2 class="d">Чисто. Спокойно. Аккуратно</h2>
+        <p>Именно этими словами гости чаще всего описывают Mir Tattoo в отзывах.</p>
+        <ul>
+          <li>Новые тату и исправление старых</li>
+          <li>Удаление татуировок</li>
+          <li>Сеансы до 2 часов ночи</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Отзывы</span><h2 class="d">5,0 из 5</h2></div><p>53 отзыва в 2ГИС.</p></div>
+    <div class="rgrid">
+      <div class="rv"><p>«Пришёл исправить одну тату, уже на протяжении года хожу. Плюс 10 новых тату. Мастера внимательные, работы аккуратные.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><p>«Мастер сделала мне такую шикарную татуировку. Всё чисто и аккуратно.»</p><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><p>«Аккуратная и красивая работа. Атмосфера спокойная, всё чисто, результатом очень довольна.»</p><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="idea" class="idea">
+  <div class="wrap">
+    <div class="ibox">
+      <div>
+        <span class="k">Запись</span>
+        <h2 class="d">Расскажите идею</h2>
+        <p>Опишите, что хотите набить. Мастер ответит в WhatsApp, предложит эскиз, цену и время.</p>
+        <dl class="vl">
+          <div><dt>Адрес</dt><dd>ул. Исы Ахунбаева, 133, 3 этаж, кабинет 6<br><a href="https://2gis.kg/bishkek/firm/70000001074364631" target="_blank" rel="noopener">Маршрут в 2ГИС</a></dd></div>
+          <div><dt>Часы</dt><dd>Ежедневно 11:00–02:00</dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/996707519293" target="_blank" rel="noopener">+996 707 519 293</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/mir_tattoo_kg" target="_blank" rel="noopener">@mir_tattoo_kg</a></dd></div>
+        </dl>
+      </div>
+      <form id="ideaForm">
+        <span class="lbl">Что нужно</span>
+        <div class="chips">
+          <label><input type="radio" name="w" value="Новая тату" checked><span>Новая тату</span></label>
+          <label><input type="radio" name="w" value="Исправить / перекрыть"><span>Исправить</span></label>
+          <label><input type="radio" name="w" value="Удаление тату"><span>Удаление</span></label>
+        </div>
+        <span class="lbl">Размер</span>
+        <div class="chips">
+          <label><input type="radio" name="s" value="Мини (до 5 см)" checked><span>Мини</span></label>
+          <label><input type="radio" name="s" value="Средняя (5–15 см)"><span>Средняя</span></label>
+          <label><input type="radio" name="s" value="Большая (от 15 см)"><span>Большая</span></label>
+        </div>
+        <div class="field"><span class="lbl">Место на теле</span><input id="place" placeholder="Например, предплечье"></div>
+        <div class="field"><span class="lbl">Идея</span><textarea id="idea_t" placeholder="Например, тонкая графика: веточка с цветами"></textarea></div>
+        <button class="btn btn-red" type="submit">Отправить в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>Mir Tattoo · тату-салон · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="#works" class="btn btn-out" style="background:var(--bg)">Работы</a>
+  <a href="#idea" class="btn btn-red">Обсудить идею</a>
+</div>
+
+<script>
+document.querySelectorAll('.filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.wgrid figure').forEach(function (f) { f.hidden = !(b.dataset.f === 'all' || f.dataset.c === b.dataset.f); });
+  });
+});
+document.getElementById('ideaForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = function (n) { return document.querySelector('input[name=' + n + ']:checked').value; };
+  var msg = 'Здравствуйте! Хочу записаться.\nЧто: ' + v('w') + '\nРазмер: ' + v('s');
+  var p = document.getElementById('place').value.trim(); if (p) msg += '\nМесто: ' + p;
+  var i = document.getElementById('idea_t').value.trim(); if (i) msg += '\nИдея: ' + i;
+  window.open('https://wa.me/996707519293?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>

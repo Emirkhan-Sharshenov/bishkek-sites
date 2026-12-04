@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KapaGhost — хоррор-квест в Бишкеке</title>
+<meta name="description" content="KapaGhost — хоррор-квест с актёрами в Бишкеке. Октябрьская, 250. Ежедневно 11:00–03:00. Бронь в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Mono&family=Oswald:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0909;--ink:#e9e4dc;--mute:#8d867c;--red:#c8161d;--red2:#ff2a2a;--line:#2a2523}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.type{font-family:'PT Mono',monospace}
+.top{position:absolute;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:linear-gradient(#0a0909,transparent)}
+.logo{font:700 22px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.logo b{color:var(--red2)}
+.top nav{display:flex;gap:24px;font-size:14px;color:var(--mute)}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding:120px 28px 70px}
+.hero:before{content:"";position:absolute;inset:0;background:url(photos/g31.jpg) center/cover;filter:grayscale(.4) contrast(1.2) brightness(.45)}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,transparent 10%,#0a0909 75%)}
+.hero>*{position:relative;z-index:2}
+.rec{position:absolute;top:90px;right:28px;z-index:3;font:14px 'PT Mono';color:var(--red2);display:flex;gap:8px;align-items:center}
+.rec i{width:10px;height:10px;border-radius:50%;background:var(--red2);animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero h1{font:700 clamp(54px,11vw,170px)/.86 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 span{color:var(--red);display:block;animation:fl 6s infinite}
+@keyframes fl{0%,92%,100%{opacity:1}93%{opacity:.2}95%{opacity:1}97%{opacity:.4}}
+.hero .sub{max-width:520px;margin:26px 0 30px;font-size:18px;color:#c9c2b8}
+.btn{display:inline-block;padding:16px 28px;background:var(--red);color:#fff;text-decoration:none;font:600 15px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;border:0;cursor:pointer}
+.btn:hover{background:var(--red2)}
+.btn.ghost{background:transparent;border:1px solid #5a514c;margin-left:10px}
+.stamp{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap}
+.stamp div{font:13px 'PT Mono';color:var(--mute)}
+.stamp b{display:block;font:700 34px Oswald;color:var(--ink)}
+section{padding:110px 28px;max-width:1240px;margin:0 auto}
+.label{font:13px 'PT Mono';color:var(--red2);letter-spacing:.1em;margin-bottom:18px}
+h2{font:700 clamp(36px,5.5vw,72px)/.95 Oswald,sans-serif;text-transform:uppercase}
+.file{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.paper{background:#e6ddcc;color:#1d1916;padding:38px 36px;transform:rotate(-1deg);box-shadow:0 30px 60px #000;font:16px/1.7 'PT Mono',monospace;position:relative}
+.paper:before{content:"ДЕЛО № 250";position:absolute;top:-14px;left:24px;background:var(--red);color:#fff;padding:3px 12px;font-size:13px}
+.paper p+p{margin-top:14px}
+.paper s{color:#7a2020}
+.file .txt p{color:#bdb5aa;margin-top:18px;max-width:520px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:50px;background:var(--line)}
+.rules>div{background:var(--bg);padding:30px 26px}
+.rules b{font:700 20px Oswald;text-transform:uppercase;display:block;margin-bottom:8px}
+.rules small{font:13px 'PT Mono';color:var(--red2)}
+.rules p{color:var(--mute);font-size:15px}
+.loc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.loc figure{position:relative;overflow:hidden;aspect-ratio:3/4}
+.loc img{width:100%;height:100%;object-fit:cover;filter:grayscale(.7) contrast(1.15) brightness(.7);transition:.6s}
+.loc figure:hover img{filter:none;transform:scale(1.04)}
+.loc figcaption{position:absolute;left:14px;bottom:12px;font:13px 'PT Mono';background:#000a;padding:4px 8px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:44px}
+.quotes blockquote{border-left:3px solid var(--red);padding:6px 0 6px 24px;font:22px/1.4 'PT Mono';color:#ddd5ca}
+.quotes cite{display:block;margin-top:12px;font:13px Inter;color:var(--mute);font-style:normal}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+form{border:1px solid var(--line);padding:34px;background:#100e0d}
+.f{margin-bottom:22px}
+.f>span{display:block;font:13px 'PT Mono';color:var(--mute);margin-bottom:10px}
+.cnt{display:flex;align-items:center;gap:18px}
+.cnt button{width:46px;height:46px;background:transparent;border:1px solid #4a423e;color:var(--ink);font-size:22px;cursor:pointer}
+.cnt output{font:700 40px Oswald;min-width:50px;text-align:center}
+.seg{display:flex;gap:0;border:1px solid #4a423e}
+.seg label{flex:1;text-align:center;padding:12px 6px;cursor:pointer;font:600 14px Oswald;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.seg input{display:none}
+.seg label:has(input:checked){background:var(--red);color:#fff}
+.meter{height:6px;background:#2a2523;margin-top:12px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--red2);transition:.4s;width:40%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input[type=date],input[type=time],input[type=text]{width:100%;background:#0a0909;border:1px solid #4a423e;color:var(--ink);padding:13px;font:15px Inter;color-scheme:dark}
+form .btn{width:100%;margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.info p{color:#bdb5aa;margin-top:16px}
+.info dl{margin-top:30px;display:grid;grid-template-columns:auto 1fr;gap:12px 24px;font-size:15px}
+.book>*,.file>*{min-width:0}.info dd{overflow-wrap:anywhere}
+.info dt{font:13px 'PT Mono';color:var(--mute);padding-top:2px}
+footer{border-top:1px solid var(--line);padding:40px 28px 110px;text-align:center;color:var(--mute);font-size:13px}
+.demo{background:#1a1514;color:#9a918a;font-size:12px;text-align:center;padding:8px 14px}
+.mcta{display:none}
+@media(max-width:900px){
+.top nav{display:none}
+.file,.book{grid-template-columns:1fr;gap:40px}
+.rules{grid-template-columns:1fr}
+.loc{grid-template-columns:1fr 1fr}.loc figure:last-child{grid-column:span 2;aspect-ratio:16/10}
+.quotes{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+section{padding:80px 18px}.hero{padding:110px 18px 60px}.top{padding:14px 18px}
+.hero h1{font-size:17vw}
+.btn.ghost{margin:10px 0 0}
+.rec{right:18px}
+.paper{padding:30px 22px}
+form{padding:24px 18px}
+.quotes blockquote{font-size:19px}
+.mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30}
+.mcta a{flex:1;text-align:center;padding:16px;background:var(--red);color:#fff;text-decoration:none;font:600 15px Oswald;letter-spacing:.1em;text-transform:uppercase}
+.mcta a+a{background:#1a1514}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для KapaGhost. Фото и данные из открытой карточки 2ГИС.</div>
+<header class="top">
+<a href="#" class="logo">Kapa<b>Ghost</b></a>
+<nav><a href="#story">Квест</a><a href="#rules">Как проходит</a><a href="#reviews">Отзывы</a><a href="#book">Бронь</a></nav>
+</header>
+
+<section class="hero" style="max-width:none">
+<div class="rec"><i></i> REC · 03:00</div>
+<div>
+<h1>Ты зайдёшь<span>сам.</span></h1>
+<p class="sub">Хоррор-квест с живыми актёрами в цокольном этаже на Октябрьской. Свет выключат. Дверь закроют. Остальное — внутри.</p>
+<a href="#book" class="btn">Забронировать время</a><a href="https://wa.me/996555702227" class="btn ghost">WhatsApp</a>
+<div class="stamp">
+<div><b>4,9</b>рейтинг в 2ГИС</div>
+<div><b>843</b>отзыва</div>
+<div><b>11–03</b>каждый день</div>
+<div><b>2020</b>пугаем с</div>
+</div>
+</div>
+</section>
+
+<section id="story">
+<div class="file">
+<div class="txt">
+<div class="label">// материалы дела</div>
+<h2>Это не комната<br>с замками</h2>
+<p>В KapaGhost вас ведут не загадки, а люди. Актёры работают в полную силу, локация большая, и каждый поворот коридора — повод держаться за друга покрепче.</p>
+<p>Можно прийти компанией на день рождения, можно — вдвоём, проверить, кто первым закричит. Админ встретит, объяснит правила и подберёт уровень страха под вашу команду.</p>
+</div>
+<div class="paper">
+<p>Адрес: ул. Октябрьская, 250.<br>Вход: цокольный этаж.</p>
+<p>Свидетели сообщают: «реально страшно», «даже на лайте страшно».</p>
+<p>Особые приметы: <s>выход</s> — неизвестен.</p>
+<p>Режим работы: ежедневно, 11:00 — 03:00.</p>
+</div>
+</div>
+</section>
+
+<section id="rules" style="padding-top:20px">
+<div class="label">// как проходит вечер</div>
+<h2>Три шага до крика</h2>
+<div class="rules">
+<div><small>01</small><b>Бронь</b><p>Выбираете дату, время и сколько вас. Пишете в WhatsApp — администратор подтвердит слот.</p></div>
+<div><small>02</small><b>Инструктаж</b><p>Перед входом администратор расскажет правила и что делать, если станет совсем не по себе.</p></div>
+<div><small>03</small><b>Внутри</b><p>Темнота, актёры, большая локация. Сколько продержитесь — расскажете потом в отзыве.</p></div>
+</div>
+<div class="loc">
+<figure><img src="photos/g01.jpg" alt="Здание KapaGhost" loading="lazy"><figcaption>объект: снаружи</figcaption></figure>
+<figure><img src="photos/g31.jpg" alt="Красная дверь" loading="lazy"><figcaption>дверь, которую лучше не открывать</figcaption></figure>
+<figure><img src="photos/g13.jpg" alt="Окрестности" loading="lazy"><figcaption>после 03:00 здесь никого</figcaption></figure>
+</div>
+</section>
+
+<section id="reviews" style="padding-top:20px">
+<div class="label">// показания</div>
+<h2>843 отзыва.<br>Средний — 4,9</h2>
+<div class="quotes">
+<blockquote>«Реально страшно… даже на лайте страшно»<cite>отзыв в 2ГИС</cite></blockquote>
+<blockquote>«Крутая актёрская работа, большая локация, харизматичный админ»<cite>отзыв в 2ГИС</cite></blockquote>
+</div>
+</section>
+
+<section id="book">
+<div class="book">
+<div class="info">
+<div class="label">// бронь</div>
+<h2>Назначь<br>свою ночь</h2>
+<p>Заполните форму — откроется WhatsApp с готовым сообщением. Администратор ответит и подтвердит время.</p>
+<dl>
+<dt>адрес</dt><dd>Октябрьская, 250, цокольный этаж</dd>
+<dt>время</dt><dd>ежедневно 11:00–03:00</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/996555702227">+996 555 702 227</a></dd>
+<dt>телефон</dt><dd><a href="tel:+996505702227">+996 505 702 227</a></dd>
+<dt>Telegram</dt><dd><a href="https://t.me/horrorshow_kapaghost">@horrorshow_kapaghost</a></dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/kapaghost_kg">@kapaghost_kg</a></dd>
+</dl>
+</div>
+<form id="f">
+<div class="f"><span>сколько вас</span>
+<div class="cnt"><button type="button" data-d="-1">−</button><output id="n">4</output><button type="button" data-d="1">+</button></div></div>
+<div class="f"><span>уровень страха</span>
+<div class="seg">
+<label><input type="radio" name="lv" value="лайт">Лайт</label>
+<label><input type="radio" name="lv" value="средний" checked>Средний</label>
+<label><input type="radio" name="lv" value="максимальный">Хард</label>
+</div>
+<div class="meter"><i id="m"></i></div></div>
+<div class="row f">
+<div><span class="type" style="font-size:13px;color:var(--mute);display:block;margin-bottom:10px">дата</span><input type="date" id="d"></div>
+<div><span class="type" style="font-size:13px;color:var(--mute);display:block;margin-bottom:10px">время</span><input type="time" id="t" value="21:00"></div>
+</div>
+<div class="f"><span>повод (необязательно)</span><input type="text" id="p" placeholder="день рождения, тимбилдинг…"></div>
+<button class="btn">Отправить в WhatsApp</button>
+<p class="note">Уровни и цены — уточняйте у администратора.</p>
+</form>
+</div>
+</section>
+
+<footer>KapaGhost · хоррор-квест · Бишкек, Октябрьская, 250 · <a href="https://2gis.kg/bishkek/search/KapaGhost">открыть в 2ГИС</a></footer>
+<div class="mcta"><a href="#book">Бронь</a><a href="tel:+996505702227">Позвонить</a></div>
+<script>
+var n=4,o=document.getElementById('n');
+document.querySelectorAll('.cnt button').forEach(function(b){b.onclick=function(){n=Math.min(15,Math.max(1,n+ +b.dataset.d));o.textContent=n}});
+var w={'лайт':'30%','средний':'62%','максимальный':'100%'};
+document.querySelectorAll('[name=lv]').forEach(function(r){r.onchange=function(){document.getElementById('m').style.width=w[r.value]}});
+document.getElementById('m').style.width='62%';
+document.getElementById('d').valueAsDate=new Date();
+document.getElementById('f').onsubmit=function(e){e.preventDefault();
+var lv=document.querySelector('[name=lv]:checked').value,p=document.getElementById('p').value;
+var t='Здравствуйте! Хотим на квест KapaGhost.\nНас: '+n+' чел.\nУровень страха: '+lv+'\nДата: '+document.getElementById('d').value+', '+document.getElementById('t').value+(p?'\nПовод: '+p:'')+'\nЕсть свободное время?';
+window.open('https://wa.me/996555702227?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>

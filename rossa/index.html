@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Róssa Flowers — цветы и доставка в Бишкеке 24/7</title>
+<meta name="description" content="Róssa Flowers: букеты из роз и сезонных цветов, доставка по Бишкеку, круглосуточно. 5,0 по 331 отзыву в 2ГИС. Айтматова, 317а.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8f6;
+  --card:#ffffff;
+  --blush:#fbe3e1;
+  --rose:#d9576a;
+  --wine:#6e1630;
+  --wine-2:#8a1e3f;
+  --ink:#2c1a20;
+  --ink-2:#5c4249;
+  --muted:#9a8288;
+  --line:#f1dcd9;
+  --radius:.5rem;
+  --display:"El Messiri",Georgia,serif;
+  --sans:Manrope,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+.d{font-family:var(--display);font-weight:600;letter-spacing:-.005em;line-height:1.05}
+.k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:700}
+
+.note{font-size:12px;color:var(--muted);text-align:center;padding:8px 16px}
+.top{background:var(--wine);color:#fbe3e1;font-size:14px;font-weight:600;text-align:center;padding:9px 16px}
+.top a{color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,246,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:var(--display);font-size:30px;color:var(--wine)}
+.logo small{font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--muted);display:block;margin-top:-6px}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:14.5px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-wine:hover{background:var(--wine-2)}
+.btn-soft{background:var(--card);border:1.5px solid var(--line);color:var(--ink)}
+.btn-soft:hover{border-color:var(--rose)}
+
+.hero{padding:48px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,6vw,88px);margin:18px 0 20px;color:var(--wine)}
+.hero p{font-size:18px;color:var(--ink-2);max-width:460px}
+.hero-actions{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.facts{display:flex;gap:30px;margin-top:40px;flex-wrap:wrap}
+.facts b{display:block;font-family:var(--display);font-size:34px;color:var(--wine)}
+.facts span{font-size:13.5px;color:var(--muted)}
+.bouq{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.bouq img{width:100%;height:100%;object-fit:cover;border-radius:24px}
+.bouq img:first-child{grid-row:span 2;border-radius:220px 220px 24px 24px}
+
+.catalog{padding:80px 0;background:var(--card);border-block:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(36px,4.6vw,62px);color:var(--wine);margin-top:12px}
+.sec-head p{color:var(--ink-2);max-width:420px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{height:42px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:14.5px;color:var(--ink-2);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--wine);border-color:var(--wine);color:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{position:relative;border-radius:22px;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--blush);aspect-ratio:4/5;text-align:left}
+.card[hidden]{display:none}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.05)}
+.card span{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.95);border-radius:999px;padding:10px 14px;font-weight:700;font-size:14px;color:var(--wine);display:flex;justify-content:space-between}
+.card:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.catalog .fine{color:var(--muted);font-size:13px;margin-top:16px}
+
+.why{padding:80px 0}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.w{background:var(--blush);border-radius:26px;padding:32px}
+.w b{font-family:var(--display);font-size:44px;color:var(--wine);display:block;line-height:1;margin-bottom:12px}
+.w h3{font-size:19px;margin-bottom:6px}
+.w p{color:var(--ink-2);font-size:15.5px}
+
+.reviews{padding:0 0 80px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.rv q{display:block;font-family:var(--display);font-size:21px;line-height:1.35;quotes:"«" "»";color:var(--ink)}
+.rv small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+
+.order{padding:0 0 80px}
+.obox{background:var(--wine);color:#fff;border-radius:36px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.obox h2{font-size:clamp(34px,4vw,54px);margin-bottom:16px}
+.obox > div > p{color:#f2c9d0}
+.vl{margin-top:26px}
+.vl div{display:grid;grid-template-columns:110px 1fr;padding:12px 0;border-top:1px solid rgba(255,255,255,.16);font-size:15.5px}
+.vl dt{color:#f2c9d0;font-size:13px;padding-top:2px}
+.vl a{color:#fff;font-weight:700;border-bottom:1px solid rgba(255,255,255,.35)}
+form{background:#fff;color:var(--ink);border-radius:28px;padding:30px}
+form h3{font-family:var(--display);font-size:30px;color:var(--wine);margin-bottom:6px}
+form > p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.picked{display:none;align-items:center;gap:12px;background:var(--blush);border-radius:16px;padding:10px;margin-bottom:14px;font-size:14px;font-weight:600}
+.picked.on{display:flex}
+.picked img{width:54px;height:54px;border-radius:12px;object-fit:cover}
+.picked button{margin-left:auto;border:0;background:none;color:var(--wine);font-weight:800;cursor:pointer;font-size:18px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.field label{font-size:13px;font-weight:700;color:var(--ink-2)}
+.field input,.field select{height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:0 16px;font:inherit;font-size:15px;color:var(--ink);outline:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236e1630' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.field input:focus,.field select:focus{border-color:var(--rose)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form .btn{width:100%;height:54px;margin-top:4px}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .cgrid{grid-template-columns:repeat(3,1fr)}
+  .wgrid,.rgrid{grid-template-columns:1fr}
+  .obox{grid-template-columns:1fr;padding:36px 24px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .nav .btn{display:none}
+  .hero{padding:28px 0 56px}
+  .hero-actions .btn{flex:1 1 100%}
+  .bouq{grid-template-rows:180px 180px}
+  .catalog,.why{padding:56px 0}
+  .reviews,.order{padding-bottom:56px}
+  .cgrid{grid-template-columns:1fr 1fr;gap:8px}
+  .card span{font-size:12.5px;padding:8px 10px}
+  .obox{border-radius:26px;padding:28px 18px}
+  form{padding:22px 16px}
+  .row2{grid-template-columns:1fr}
+  footer{padding-bottom:96px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+  .mobile-cta .btn{flex:1;height:54px;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+}
+</style>
+</head>
+<body>
+
+<div class="note">Демо-концепт сайта для Róssa Flowers. Фото и данные из открытой карточки 2ГИС.</div>
+<div class="top">Работаем круглосуточно · Заказ в WhatsApp: <a href="https://wa.me/996509198919" target="_blank" rel="noopener">+996 509 198 919</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Róssa<small>FLOWERS</small></a>
+    <ul>
+      <li><a href="#catalog">Букеты</a></li>
+      <li><a href="#why">Почему мы</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#order">Заказать</a></li>
+    </ul>
+    <a href="#catalog" class="btn btn-wine">Выбрать букет</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="k">Цветочный магазин · Бишкек</span>
+      <h1 class="d">Букет, после которого не нужны слова</h1>
+      <p>Розы, хризантемы, гортензии и сезонные цветы. Соберём букет под ваш повод и доставим по городу. Магазин открыт круглосуточно.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-wine">Смотреть букеты</a>
+        <a href="https://wa.me/996509198919" target="_blank" rel="noopener" class="btn btn-soft">Собрать свой</a>
+      </div>
+      <div class="facts">
+        <div><b>5,0</b><span>рейтинг в 2ГИС</span></div>
+        <div><b>331</b><span>отзыв</span></div>
+        <div><b>24/7</b><span>без выходных</span></div>
+      </div>
+    </div>
+    <div class="bouq">
+      <img src="photos/r05.jpg" alt="Большой букет розовых роз">
+      <img src="photos/r06.jpg" alt="Букет красных и белых роз">
+      <img src="photos/r15.jpg" alt="Букет с гортензиями">
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="catalog">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Каталог</span><h2 class="d">Нажмите на букет, который нравится</h2></div><p>Фото прикрепится к заказу, и флорист соберёт такой же или подскажет похожий по вашему бюджету.</p></div>
+    <div class="filters" role="group" aria-label="Фильтр букетов">
+      <button aria-pressed="true" data-f="all">Все</button>
+      <button aria-pressed="false" data-f="red">Красные</button>
+      <button aria-pressed="false" data-f="pink">Розовые</button>
+      <button aria-pressed="false" data-f="white">Белые</button>
+      <button aria-pressed="false" data-f="mix">Микс</button>
+    </div>
+    <div class="cgrid">
+      <button class="card" data-c="red" data-id="r18"><img src="photos/r18.jpg" alt="Красные розы" loading="lazy"><span>Красные розы<b>→</b></span></button>
+      <button class="card" data-c="pink" data-id="r02"><img src="photos/r02.jpg" alt="Розовые розы" loading="lazy"><span>Нежно-розовый<b>→</b></span></button>
+      <button class="card" data-c="white" data-id="r19"><img src="photos/r19.jpg" alt="Белые розы" loading="lazy"><span>Белые розы<b>→</b></span></button>
+      <button class="card" data-c="mix" data-id="r14"><img src="photos/r14.jpg" alt="Яркий микс" loading="lazy"><span>Яркий микс<b>→</b></span></button>
+      <button class="card" data-c="red" data-id="r21"><img src="photos/r21.jpg" alt="Розы с эвкалиптом" loading="lazy"><span>С эвкалиптом<b>→</b></span></button>
+      <button class="card" data-c="pink" data-id="r23"><img src="photos/r23.jpg" alt="Малиновые розы" loading="lazy"><span>Малиновый<b>→</b></span></button>
+      <button class="card" data-c="white" data-id="r10"><img src="photos/r10.jpg" alt="Белый букет" loading="lazy"><span>Белоснежный<b>→</b></span></button>
+      <button class="card" data-c="mix" data-id="r11"><img src="photos/r11.jpg" alt="Бело-красный букет" loading="lazy"><span>Сердце<b>→</b></span></button>
+      <button class="card" data-c="pink" data-id="r25"><img src="photos/r25.jpg" alt="Розовые розы в упаковке" loading="lazy"><span>Пудровый<b>→</b></span></button>
+      <button class="card" data-c="mix" data-id="r03"><img src="photos/r03.jpg" alt="Розово-белый микс" loading="lazy"><span>Розово-белый<b>→</b></span></button>
+      <button class="card" data-c="red" data-id="r17"><img src="photos/r17.jpg" alt="Классика из красных роз" loading="lazy"><span>Классика<b>→</b></span></button>
+      <button class="card" data-c="mix" data-id="r29"><img src="photos/r29.jpg" alt="Цветы в магазине" loading="lazy"><span>Соберём с нуля<b>→</b></span></button>
+    </div>
+    <p class="fine">Фото настоящих букетов из галереи магазина в 2ГИС. Цену флорист назовёт в WhatsApp: она зависит от количества цветов.</p>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Почему Róssa</span><h2 class="d">Цветы с душой</h2></div></div>
+    <div class="wgrid">
+      <div class="w"><b>24/7</b><h3>Круглосуточно</h3><p>Забыли про праздник до последней минуты? Мы открыты даже ночью.</p></div>
+      <div class="w"><b>3</b><h3>Магазина в городе</h3><p>Главный на Айтматова, 317а, и ещё два филиала.</p></div>
+      <div class="w"><b>♥</b><h3>Учтём все пожелания</h3><p>Флорист соберёт композицию под повод, цвет и бюджет.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="k">Отзывы</span><h2 class="d">5,0 из 5</h2></div><p>331 отзыв в 2ГИС.</p></div>
+    <div class="rgrid">
+      <div class="rv"><q>Заказывала букет на подарок. Флорист очень внимательная, учли все пожелания и собрали невероятно красивую композицию.</q><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><q>Девушка очень выручила, очень добрая, и букет быстро собрала. Спасибо!</q><small>Отзыв в 2ГИС</small></div>
+      <div class="rv"><q>Лучший магазин цветов. Очень понравилось оформление и обслуживание. Обязательно вернусь снова.</q><small>Отзыв в 2ГИС</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="wrap">
+    <div class="obox">
+      <div>
+        <h2 class="d">Заказать букет</h2>
+        <p>Выберите букет в каталоге или опишите, какой хотите. Флорист ответит в WhatsApp, назовёт цену и время доставки.</p>
+        <dl class="vl">
+          <div><dt>Адрес</dt><dd>пр. Чынгыза Айтматова, 317а<br><a href="https://2gis.kg/bishkek/firm/70000001110281356" target="_blank" rel="noopener">Маршрут в 2ГИС</a></dd></div>
+          <div><dt>Часы</dt><dd>Круглосуточно</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+996777125816">+996 777 125 816</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/rossa.f1owers" target="_blank" rel="noopener">@rossa.f1owers</a></dd></div>
+        </dl>
+      </div>
+      <form id="orderForm">
+        <h3>Ваш заказ</h3>
+        <p>Откроется WhatsApp магазина с готовым сообщением.</p>
+        <div class="picked" id="picked"><img id="pickedImg" src="" alt="Выбранный букет"><span id="pickedName">Букет</span><button type="button" id="unpick" aria-label="Убрать">×</button></div>
+        <div class="row2">
+          <div class="field"><label for="occ">Повод</label><select id="occ"><option>День рождения</option><option>Свидание</option><option>Извиниться</option><option>Свадьба</option><option>Выписка из роддома</option><option>Просто так</option></select></div>
+          <div class="field"><label for="get">Как получить</label><select id="get"><option>Доставка</option><option>Самовывоз</option></select></div>
+        </div>
+        <div class="field"><label for="when">Когда</label><input id="when" placeholder="Например, сегодня к 19:00"></div>
+        <div class="field"><label for="budget">Бюджет</label><input id="budget" placeholder="Например, до 5000 сом"></div>
+        <button class="btn btn-wine" type="submit">Заказать в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span>Róssa Flowers · цветы · Бишкек</span><span>Демо-концепт сайта</span></div></footer>
+
+<div class="mobile-cta">
+  <a href="tel:+996777125816" class="btn btn-soft">Позвонить</a>
+  <a href="#catalog" class="btn btn-wine">Выбрать букет</a>
+</div>
+
+<script>
+var picked = null;
+document.querySelectorAll('.filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.card').forEach(function (c) { c.hidden = !(b.dataset.f === 'all' || c.dataset.c === b.dataset.f); });
+  });
+});
+document.querySelectorAll('.card').forEach(function (c) {
+  c.addEventListener('click', function () {
+    picked = c.dataset.id;
+    document.getElementById('pickedImg').src = 'photos/' + picked + '.jpg';
+    document.getElementById('pickedName').textContent = c.querySelector('span').firstChild.textContent;
+    document.getElementById('picked').classList.add('on');
+    document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+  });
+});
+document.getElementById('unpick').addEventListener('click', function () { picked = null; document.getElementById('picked').classList.remove('on'); });
+document.getElementById('orderForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var msg = 'Здравствуйте! Хочу заказать букет.\nПовод: ' + document.getElementById('occ').value + '\nПолучение: ' + document.getElementById('get').value;
+  if (picked) msg += '\nБукет как на фото: ' + location.origin + location.pathname.replace(/index\.html$/, '') + 'photos/' + picked + '.jpg';
+  var w = document.getElementById('when').value.trim(); if (w) msg += '\nКогда: ' + w;
+  var b = document.getElementById('budget').value.trim(); if (b) msg += '\nБюджет: ' + b;
+  window.open('https://wa.me/996509198919?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>
