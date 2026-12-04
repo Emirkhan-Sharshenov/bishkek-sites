@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karven — спортивный клуб с бассейном в Бишкеке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--pool:#0a66c2;--navy:#0b1f3a;--ice:#eef5fc;--lane:#e23a3a;--ink:#0d1b2a;--mute:#5f6f82}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Raleway,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:var(--navy);color:#b9cfe8;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:900;line-height:.98;letter-spacing:-.025em}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--pool);color:#fff;border:0;border-radius:4px;padding:15px 26px;font:800 14px Raleway,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:900 26px Raleway,sans-serif;letter-spacing:.22em}
+nav a{margin-left:26px;text-decoration:none;font-weight:500;font-size:15px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:6px 12px;border-radius:30px;background:var(--ice)}
+.open i{width:8px;height:8px;border-radius:50%;background:#1cb36b}
+.open.off i{background:#c33}
+.hero{position:relative;height:min(82vh,760px);min-height:520px;overflow:hidden;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,58,.92) 0%,rgba(11,31,58,.7) 45%,rgba(11,31,58,.2) 100%)}
+.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center}
+.award{display:inline-block;font:800 12px Raleway,sans-serif;letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(255,255,255,.5);padding:8px 12px;margin-bottom:22px;align-self:flex-start}
+.hero h1{font-size:clamp(48px,8vw,116px);text-transform:uppercase}
+.hero p{font-size:20px;max-width:28em;margin:22px 0 30px;color:#dce8f6;font-weight:300}
+/* lane ropes */
+.lanes{height:26px;background:repeating-linear-gradient(90deg,var(--lane) 0 14px,#fff 14px 28px,var(--pool) 28px 42px,#fff 42px 56px)}
+section{padding:96px 0}
+.k{font:800 12px Raleway,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--pool);margin-bottom:14px}
+h2{font-size:clamp(36px,5vw,66px);margin-bottom:18px}
+.pool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.nums b{display:block;font:900 56px Raleway,sans-serif;color:var(--pool);line-height:1}
+.nums span{font-size:14px;color:var(--mute)}
+.pool img{width:100%;height:480px;object-fit:cover}
+.dirs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#dbe6f2;margin-top:40px}
+.dir{background:#fff;padding:0;cursor:pointer;border:0;text-align:left;font:inherit;color:inherit;position:relative}
+.dir img{width:100%;height:200px;object-fit:cover;transition:transform .4s}
+.dir div{padding:20px 22px 24px}
+.dir h3{font-size:24px;margin-bottom:6px}
+.dir p{font-size:15px;color:var(--mute)}
+.dir .tick{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--pool);display:grid;place-items:center;font-weight:900;color:#fff}
+.dir.on .tick{background:var(--pool)}
+.dir.on{outline:3px solid var(--pool);outline-offset:-3px;z-index:1}
+.trial{background:var(--navy);color:#fff}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:start}
+.form{background:#132b4d;padding:30px}
+label{display:block;font:800 11px Raleway,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8fb0d6;margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:transparent;color:#fff;border:1.5px solid #3a5a85;padding:9px 14px;font:500 15px Raleway,sans-serif;cursor:pointer}
+.chips button.on{background:#fff;color:var(--navy);border-color:#fff}
+input{width:100%;padding:12px 14px;background:#0e2442;border:1.5px solid #3a5a85;color:#fff;font:500 16px Raleway,sans-serif}
+.picked{font-size:15px;color:#cfe0f3;min-height:24px}
+.hours{width:100%;border-collapse:collapse;margin-top:20px}
+.hours td{padding:12px 0;border-bottom:1px solid #26446d;font-size:16px}
+.hours td:last-child{text-align:right;font-weight:800}
+.hours tr.today td{color:#7fc3ff}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:36px}
+.gal img{width:100%;height:240px;object-fit:cover}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:30px}
+.rv p{font-size:20px;font-weight:500;border-top:3px solid var(--pool);padding-top:16px}
+.rv span{display:block;font-size:13px;color:var(--mute);margin-top:8px;font-weight:300}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+dl dt{font:800 11px Raleway,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pool);margin-top:16px}
+dl dd{font-size:20px;font-weight:500}
+.contact img{width:100%;height:380px;object-fit:cover}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 16px 36px;border-top:1px solid #e3ebf4}
+.mcta{display:none}
+@media(max-width:1000px){
+ .pool,.tgrid,.contact{grid-template-columns:minmax(0,1fr)}
+ .dirs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rv{grid-template-columns:minmax(0,1fr)}
+ .pool img{height:340px}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{display:none}
+ section{padding:64px 0}
+ .dirs{grid-template-columns:minmax(0,1fr)}
+ .nums b{font-size:42px}
+ .gal img{height:150px}
+ .form{padding:20px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:8px;z-index:20}
+ .mcta a{flex:1}
+ .mcta .o{background:#fff}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для спортивного клуба Karven. Фото и данные из открытой карточки 2ГИС.</div>
+<div class="wrap"><header><div class="logo">KARVEN</div><nav><a href="#pool">Бассейн</a><a href="#dirs">Направления</a><a href="#trial">Пробное</a><a href="#contacts">Контакты</a></nav><span class="open" id="open"><i></i><span>…</span></span></header></div>
+<div class="hero">
+  <img src="photos/v07.jpg" alt="Бассейн Karven">
+  <div class="wrap">
+    <span class="award">2GIS Awards · Номинант 2026</span>
+    <h1>Плыви.<br>Качай.<br>Дыши.</h1>
+    <p>Спортивный клуб в центре Бишкека: 25-метровый бассейн, тренажёрный зал, групповые программы, теннисный корт и массаж — под одной крышей.</p>
+    <div><a class="btn" href="#trial">Записаться на пробное</a> <a class="btn o" href="https://wa.me/996556681515" target="_blank">WhatsApp</a></div>
+  </div>
+</div>
+<div class="lanes"></div>
+
+<section id="pool"><div class="wrap pool">
+  <div>
+    <div class="k">Бассейн</div>
+    <h2>Вода, в которую хочется вернуться</h2>
+    <p>В отзывах отмечают чистую воду и тренеров, которые ставят разные техники плавания. Аквааэробика, секции для детей и подготовка к триатлону.</p>
+    <div class="nums"><div><b>25</b><span>метров длина</span></div><div><b>6</b><span>дорожек</span></div><div><b>4,9</b><span>рейтинг в 2ГИС</span></div></div>
+  </div>
+  <img src="photos/v10.jpg" alt="Дорожки бассейна">
+</div></section>
+
+<section id="dirs" style="background:var(--ice)"><div class="wrap">
+  <div class="k">Направления</div>
+  <h2>Выберите, с чего начать</h2>
+  <p style="color:var(--mute)">Отметьте одно или несколько — добавим в заявку на пробное занятие.</p>
+  <div class="dirs" id="dirsG">
+    <button class="dir" data-d="Бассейн"><span class="tick">✓</span><img src="photos/v11.jpg" alt=""><div><h3>Бассейн</h3><p>Свободное плавание, обучение, аквааэробика.</p></div></button>
+    <button class="dir" data-d="Тренажёрный зал"><span class="tick">✓</span><img src="photos/v04.jpg" alt=""><div><h3>Тренажёрный зал</h3><p>Свободные веса, кардио, персональный тренер.</p></div></button>
+    <button class="dir" data-d="Групповые программы"><span class="tick">✓</span><img src="photos/v28.jpg" alt=""><div><h3>Групповые</h3><p>Йога, пилатес, стретчинг, сайкл, танцы, аэробика.</p></div></button>
+    <button class="dir" data-d="Теннис"><span class="tick">✓</span><img src="photos/v15.jpg" alt=""><div><h3>Теннисный корт</h3><p>Свой корт в клубе — игра и тренировки.</p></div></button>
+    <button class="dir" data-d="Детские секции"><span class="tick">✓</span><img src="photos/v05.jpg" alt=""><div><h3>Для детей</h3><p>Плавание, кикбоксинг, художественная гимнастика.</p></div></button>
+    <button class="dir" data-d="Массаж"><span class="tick">✓</span><img src="photos/v38.jpg" alt=""><div><h3>Массаж и восстановление</h3><p>Спортивный, оздоровительный, релакс.</p></div></button>
+  </div>
+</div></section>
+
+<section id="trial" class="trial"><div class="wrap tgrid">
+  <div>
+    <div class="k" style="color:#7fc3ff">Пробное занятие</div>
+    <h2>Приходите знакомиться</h2>
+    <p style="color:#cfe0f3">Расскажем про месячный и годовой абонементы, покажем клуб и бассейн.</p>
+    <table class="hours" id="hours"></table>
+  </div>
+  <div class="form">
+    <label style="margin-top:0">Выбрано</label>
+    <div class="picked" id="picked">Отметьте направления выше</div>
+    <label>Когда удобно</label>
+    <div class="chips" id="when"><button class="on">Утро</button><button>День</button><button>Вечер</button><button>Выходные</button></div>
+    <label>Абонемент интересует</label>
+    <div class="chips" id="plan"><button class="on">Пока пробное</button><button>Месячный</button><button>Годовой</button></div>
+    <label>Имя</label><input id="nm" placeholder="Как к вам обращаться">
+    <button class="btn" id="send" style="width:100%;margin-top:22px;background:#fff;color:var(--navy)">Отправить в WhatsApp</button>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Клуб</div>
+  <h2>Внутри Karven</h2>
+  <div class="gal"><img src="photos/v03.jpg" alt="Зал"><img src="photos/v09.jpg" alt="Тренажёры"><img src="photos/v20.jpg" alt="Ресепшен"><img src="photos/v21.jpg" alt="Фитнес-бар"><img src="photos/v31.jpg" alt="Полотенца"><img src="photos/v36.jpg" alt="Коридор"><img src="photos/v33.jpg" alt="Здание"><img src="photos/v35.jpg" alt="Логотип"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="k">Отзывы из 2ГИС</div>
+  <div class="rv">
+    <p>Тренеры учат разным техникам плавания.<span>пересказ отзыва</span></p>
+    <p>Вода чистая, бассейн — отличный.<span>пересказ отзывов и тегов</span></p>
+    <p>Тренер по фитнесу Канат — внимательный и грамотный.<span>пересказ отзыва</span></p>
+  </div>
+</div></section>
+
+<section id="contacts" style="background:var(--ice)"><div class="wrap contact">
+  <div>
+    <div class="k">Контакты</div>
+    <h2>Karven</h2>
+    <dl>
+      <dt>Адрес</dt><dd>ул. Гоголя, 77 (рядом Токтогула)</dd>
+      <dt>Время работы</dt><dd>Пн–Пт 07:00–23:00 · Сб–Вс 08:00–22:00</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/996556681515" target="_blank">+996 556 681 515</a></dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/karven_sportclub" target="_blank">@karven_sportclub</a></dd>
+    </dl>
+    <div style="margin-top:24px"><a class="btn" href="https://wa.me/996556681515" target="_blank">Написать</a> <a class="btn o" href="https://2gis.kg/bishkek/firm/70000001019336083" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <img src="photos/v34.jpg" alt="Вход в клуб">
+</div></section>
+<footer>Karven · спортивный клуб · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#trial">Пробное</a><a class="btn o" href="https://wa.me/996556681515" target="_blank">WhatsApp</a></div>
+<script>
+const $=s=>document.querySelector(s);const sel=new Set();
+const H=[['Понедельник',7,23],['Вторник',7,23],['Среда',7,23],['Четверг',7,23],['Пятница',7,23],['Суббота',8,22],['Воскресенье',8,22]];
+const now=new Date();const di=(now.getDay()+6)%7;$('#hours').innerHTML=H.map((h,i)=>`<tr class="${i===di?'today':''}"><td>${h[0]}${i===di?' · сегодня':''}</td><td>${String(h[1]).padStart(2,'0')}:00–${h[2]}:00</td></tr>`).join('');
+const hr=now.getHours()+now.getMinutes()/60;const op=hr>=H[di][1]&&hr<H[di][2];$('#open').classList.toggle('off',!op);$('#open span').textContent=op?`Открыто до ${H[di][2]}:00`:`Закрыто · откроется в ${String(H[(hr>=H[di][2]?di+1:di)%7][1]).padStart(2,'0')}:00`;
+document.querySelectorAll('.dir').forEach(b=>b.onclick=()=>{const d=b.dataset.d;sel.has(d)?sel.delete(d):sel.add(d);b.classList.toggle('on');$('#picked').textContent=sel.size?[...sel].join(' · '):'Отметьте направления выше'});
+document.querySelectorAll('#when button').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+document.querySelectorAll('#plan button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#plan button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+$('#send').onclick=()=>{let s='Здравствуйте! Хочу на пробное занятие в Karven.';if(sel.size)s+=' Интересует: '+[...sel].join(', ').toLowerCase()+'.';const w=[...document.querySelectorAll('#when .on')].map(b=>b.textContent.toLowerCase());if(w.length)s+=' Удобно: '+w.join(', ')+'.';s+=' Абонемент: '+$('#plan .on').textContent.toLowerCase()+'.';const n=$('#nm').value.trim();if(n)s+=' Меня зовут '+n+'.';window.open('https://wa.me/996556681515?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

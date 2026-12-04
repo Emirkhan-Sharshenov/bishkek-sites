@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Гибрид сервис — ремонт гибридов в Бишкеке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c1210;--panel:#121a17;--line:#22302a;--volt:#3ddc84;--amber:#ffb020;--blue:#4cc3ff;--text:#e8f1ec;--mute:#8aa096}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Ubuntu,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:"Ubuntu Mono",monospace}
+.demo{background:#0f1f18;color:var(--volt);font:400 13px "Ubuntu Mono",monospace;text-align:center;padding:7px 16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;line-height:1.05;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--volt);color:#06210f;border:0;border-radius:10px;padding:14px 24px;font:700 15px Ubuntu,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--line)}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{font:700 22px Ubuntu,sans-serif;display:flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px}
+nav a{margin-left:24px;text-decoration:none;color:var(--mute);font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:center;padding:60px 0 80px}
+.hero h1{font-size:clamp(40px,5.6vw,74px)}
+.hero h1 span{color:var(--volt)}
+.hero p{font-size:19px;color:#b8cbc2;margin:20px 0 28px;max-width:30em}
+.gift{display:inline-flex;gap:10px;align-items:center;border:1px dashed var(--amber);color:var(--amber);padding:10px 14px;border-radius:10px;font:400 15px "Ubuntu Mono",monospace;margin-bottom:24px}
+.screen{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.screen img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.9)}
+.hud{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(12,18,16,.86);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font:400 14px "Ubuntu Mono",monospace;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hud b{display:block;color:var(--volt);font-size:22px}
+section{padding:90px 0}
+.k{font:700 13px "Ubuntu Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);margin-bottom:12px}
+h2{font-size:clamp(32px,4.4vw,54px);margin-bottom:16px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.svc div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.svc .ic{font:700 13px "Ubuntu Mono",monospace;color:var(--blue)}
+.svc h3{font-size:20px;margin:12px 0 8px}
+.svc p{font-size:15px;color:var(--mute)}
+/* dashboard picker */
+.dash{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:start}
+.lights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.light{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 14px;text-align:left;cursor:pointer;color:var(--text);font:400 15px Ubuntu,sans-serif;display:flex;flex-direction:column;gap:12px;min-height:120px}
+.light svg{width:34px;height:34px;stroke:#4d5f57;fill:none;stroke-width:2;transition:.2s}
+.light.on{border-color:var(--amber);background:#1c1a10}
+.light.on svg{stroke:var(--amber);filter:drop-shadow(0 0 6px rgba(255,176,32,.7))}
+.out{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.term{font:400 15px/1.7 "Ubuntu Mono",monospace;color:#b9d3c6;min-height:130px;background:#0a0f0d;border-radius:10px;padding:14px;border:1px solid var(--line)}
+.term .ok{color:var(--volt)}
+.term .w{color:var(--amber)}
+label{display:block;font:400 13px "Ubuntu Mono",monospace;color:var(--mute);margin:16px 0 6px}
+input{width:100%;padding:12px 14px;background:#0a0f0d;border:1px solid var(--line);border-radius:10px;color:var(--text);font:400 16px Ubuntu,sans-serif}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px}
+.gal img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.rv div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;font-size:18px}
+.rv .t{font:700 26px "Ubuntu Mono",monospace;color:var(--volt);display:block;margin-bottom:8px}
+.rv span{display:block;margin-top:10px;font-size:13px;color:var(--mute)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+dl dt{font:400 12px "Ubuntu Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);margin-top:16px}
+dl dd{font-size:20px}
+.contact img{width:100%;height:360px;object-fit:cover;border-radius:16px}
+footer{text-align:center;color:var(--mute);font:400 13px "Ubuntu Mono",monospace;padding:26px 16px 36px;border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+ .hero,.dash,.contact{grid-template-columns:minmax(0,1fr)}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rv{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{display:none}
+ section{padding:60px 0}
+ .hero{padding:36px 0 60px}
+ .svc{grid-template-columns:minmax(0,1fr)}
+ .lights{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .hud{font-size:12px}.hud b{font-size:17px}
+ .gal img{height:140px}
+ .out{padding:18px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:8px;z-index:20}
+ .mcta a{flex:1}
+ .mcta .o{background:var(--bg)}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для «Гибрид сервис». Фото и данные из открытой карточки 2ГИС.</div>
+<div class="wrap">
+<header>
+  <div class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M16 2 6 16h7l-2 10 11-15h-7z" fill="#3ddc84"/></svg>Гибрид сервис</div>
+  <nav><a href="#svc">Услуги</a><a href="#check">Диагностика</a><a href="#contacts">Контакты</a></nav>
+</header>
+<div class="hero">
+  <div>
+    <div class="gift">★ Диагностика в подарок при ремонте</div>
+    <h1>Гибрид снова <span>в режиме READY</span></h1>
+    <p>Ремонт гибридных автомобилей, компьютерная диагностика, автоэлектрика и кондиционеры. Находим причину быстро и объясняем простыми словами.</p>
+    <a class="btn" href="#check">Что горит на панели?</a> <a class="btn o" href="https://wa.me/996999193990" target="_blank">WhatsApp</a>
+  </div>
+  <div class="screen"><img src="photos/i11.jpg" alt="Приборная панель гибрида">
+    <div class="hud"><div><b>4,8</b>рейтинг 2ГИС</div><div><b>150+</b>оценок</div><div><b>10–19</b>ежедневно</div></div>
+  </div>
+</div>
+</div>
+
+<section id="svc" style="background:#0e1512;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="k">// услуги</div>
+  <h2>С чем к нам приезжают</h2>
+  <div class="svc">
+    <div><span class="ic">01_HV</span><h3>Гибридная система</h3><p>Ошибки Check Hybrid System, батарея, инвертор.</p></div>
+    <div><span class="ic">02_SCAN</span><h3>Компьютерная диагностика</h3><p>Считываем ошибки и смотрим параметры в работе.</p></div>
+    <div><span class="ic">03_AC</span><h3>Кондиционер</h3><p>Заправка и ремонт климатической системы.</p></div>
+    <div><span class="ic">04_ELEC</span><h3>Автоэлектрика</h3><p>Электронные системы, проводка, датчики.</p></div>
+  </div>
+</div></section>
+
+<section id="check"><div class="wrap dash">
+  <div>
+    <div class="k">// быстрая проверка</div>
+    <h2>Отметьте, что беспокоит</h2>
+    <div class="lights" id="lights">
+      <button class="light" data-s="горит Check Hybrid System"><svg viewBox="0 0 34 34"><path d="M17 4 3 29h28z"/><path d="M17 13v8M17 24v2"/></svg>Check Hybrid</button>
+      <button class="light" data-s="горит Check Engine"><svg viewBox="0 0 34 34"><path d="M6 12h4l2-3h8l2 3h4v10h-4l-2 3h-8l-2-3H6z"/><path d="M2 15v4M30 15v4"/></svg>Check Engine</button>
+      <button class="light" data-s="быстро садится батарея / вырос расход"><svg viewBox="0 0 34 34"><rect x="4" y="9" width="24" height="16" rx="2"/><path d="M28 14h3v6h-3M10 17h5M20 14v6M17 17h6"/></svg>Батарея, расход</button>
+      <button class="light" data-s="плохо холодит кондиционер"><svg viewBox="0 0 34 34"><path d="M17 3v28M5 10l24 14M29 10 5 24"/></svg>Кондиционер</button>
+      <button class="light" data-s="горит ABS / тормоза"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="10"/><path d="M7 7a14 14 0 0 0 0 20M27 7a14 14 0 0 1 0 20"/></svg>ABS / тормоза</button>
+      <button class="light" data-s="не заводится / не включается READY"><svg viewBox="0 0 34 34"><circle cx="17" cy="18" r="11"/><path d="M17 4v12"/></svg>Нет READY</button>
+    </div>
+  </div>
+  <div class="out">
+    <div class="term" id="term"><span class="ok">&gt;</span> ожидание выбора…</div>
+    <label>Марка, модель, год</label><input id="car" placeholder="Например, Toyota Prius 30, 2012">
+    <button class="btn" id="send" style="width:100%;margin-top:18px">Записаться на диагностику</button>
+    <p style="font-size:13px;color:var(--mute);margin-top:10px">Откроется WhatsApp с готовым сообщением мастеру.</p>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="k">// из бокса</div>
+  <h2>Как это выглядит</h2>
+  <div class="gal"><img src="photos/i13.jpg" alt="Подкапотное пространство"><img src="photos/i10.jpg" alt="Диагностика"><img src="photos/i27.jpg" alt="Дроссельная заслонка"><img src="photos/i12.jpg" alt="Монитор в салоне"><img src="photos/i15.jpg" alt="Автомобиль на ремонте"><img src="photos/i02.jpg" alt="Гибридный автомобиль"><img src="photos/i22.jpg" alt="Задние фонари"><img src="photos/i31.jpg" alt="Территория сервиса"></div>
+</div></section>
+
+<section style="background:#0e1512;border-top:1px solid var(--line)"><div class="wrap">
+  <div class="k">// отзывы из 2ГИС</div>
+  <h2>Говорят клиенты</h2>
+  <div class="rv">
+    <div><span class="t">10 мин</span>Диагностика заняла минут десять, причину нашли сразу.<span>пересказ отзыва</span></div>
+    <div><span class="t">30 мин</span>Починили за полчаса и недорого.<span>пересказ отзыва</span></div>
+    <div><span class="t">A/C</span>«Дядя Дима заправил кондей» — кондиционер снова холодит.<span>из отзыва</span></div>
+  </div>
+</div></section>
+
+<section id="contacts"><div class="wrap contact">
+  <div>
+    <div class="k">// контакты</div>
+    <h2>Гибрид сервис</h2>
+    <dl>
+      <dt>Адрес</dt><dd>ул. Алтымышева, 96Б</dd>
+      <dt>Время работы</dt><dd>Ежедневно, 10:00–19:00</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/996999193990" target="_blank">+996 999 193 990</a></dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/hybrid.service.kg" target="_blank">@hybrid.service.kg</a></dd>
+    </dl>
+    <div style="margin-top:24px"><a class="btn" href="https://wa.me/996999193990" target="_blank">Написать</a> <a class="btn o" href="https://2gis.kg/bishkek/firm/70000001078923074" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <img src="photos/i03.jpg" alt="Вывеска Гибрид сервис">
+</div></section>
+<footer>Гибрид сервис · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#check">Диагностика</a><a class="btn o" href="https://wa.me/996999193990" target="_blank">WhatsApp</a></div>
+<script>
+const $=s=>document.querySelector(s);const sel=new Set();
+const tips={'горит Check Hybrid System':'считать ошибки гибридной системы','горит Check Engine':'проверить двигатель и датчики','быстро садится батарея / вырос расход':'проверить ВВБ и режимы работы','плохо холодит кондиционер':'проверить давление и заправку','горит ABS / тормоза':'проверить блок ABS и датчики','не заводится / не включается READY':'диагностика системы пуска'};
+document.querySelectorAll('.light').forEach(b=>b.onclick=()=>{const s=b.dataset.s;sel.has(s)?sel.delete(s):sel.add(s);b.classList.toggle('on');
+ $('#term').innerHTML=sel.size?[...sel].map(x=>`<div><span class="w">!</span> ${x}</div><div><span class="ok">&gt;</span> план: ${tips[x]}</div>`).join(''):'<span class="ok">&gt;</span> ожидание выбора…'});
+$('#send').onclick=()=>{let s='Здравствуйте! Хочу на диагностику.';const c=$('#car').value.trim();if(c)s+=' Машина: '+c+'.';if(sel.size)s+=' Симптомы: '+[...sel].join('; ')+'.';s+=' Когда можно подъехать?';window.open('https://wa.me/996999193990?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

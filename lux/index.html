@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lux — караоке-бар в Бишкеке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;600;800&family=Sofia+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0709;--card:#160d12;--line:#2c1a22;--neon:#ff2d55;--pink:#ff7aa2;--text:#f3e9ee;--mute:#9b8791}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Sofia Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:#22121a;color:var(--pink);font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Tektur,sans-serif;line-height:1;letter-spacing:-.01em}
+.glow{color:var(--neon);text-shadow:0 0 6px rgba(255,45,85,.8),0 0 22px rgba(255,45,85,.55),0 0 48px rgba(255,45,85,.35)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--neon);color:#fff;border:0;border-radius:6px;padding:14px 24px;font:600 15px Tektur,sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 0 24px rgba(255,45,85,.45)}
+.btn.o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--neon);color:var(--pink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;position:relative;z-index:2}
+.logo{font:800 30px Tektur,sans-serif;letter-spacing:.1em}
+nav a{margin-left:24px;text-decoration:none;color:var(--mute);font-size:15px}
+nav a:hover{color:var(--text)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;padding-bottom:70px}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,7,9,.6) 0%,rgba(11,7,9,.1) 40%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(52px,9vw,128px);font-weight:800;text-transform:uppercase}
+.hero p{font-size:21px;max-width:30em;margin:20px 0 30px;color:#e2d3da}
+.meta{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap;color:var(--mute);font-size:15px}
+.meta b{color:var(--text);font:600 22px Tektur,sans-serif;display:block}
+section{padding:96px 0}
+.k{font:600 12px Tektur,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--neon);margin-bottom:14px}
+h2{font-size:clamp(36px,5vw,64px);margin-bottom:18px}
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.feat div{background:var(--bg);padding:28px 24px}
+.feat b{display:block;font:800 46px Tektur,sans-serif;color:var(--neon)}
+.feat h3{font-size:19px;margin:8px 0}
+.feat p{color:var(--mute);font-size:15px}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:190px;gap:10px;margin-top:40px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:4px;filter:saturate(1.1)}
+.m1{grid-column:span 3;grid-row:span 2}.m2{grid-column:span 3}.m3,.m4{grid-column:span 3}.m3{grid-column:span 2}.m4{grid-column:span 1}
+.m5,.m6,.m7{grid-column:span 2}
+.deal{border:1px solid var(--neon);border-radius:10px;padding:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px;align-items:center;background:radial-gradient(circle at 0 50%,rgba(255,45,85,.18),transparent 60%)}
+.deal .big{font:800 clamp(64px,10vw,120px) Tektur,sans-serif;line-height:.9}
+/* booking */
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:30px}
+label{display:block;font-size:13px;color:var(--mute);margin:16px 0 8px;letter-spacing:.06em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:400 15px "Sofia Sans",sans-serif;cursor:pointer}
+.chips button.on{border-color:var(--neon);color:#fff;background:rgba(255,45,85,.18)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+input,select{width:100%;background:#0f090c;border:1px solid var(--line);color:var(--text);padding:12px 14px;border-radius:6px;font:400 16px "Sofia Sans",sans-serif;color-scheme:dark}
+.count{display:flex;align-items:center;gap:14px}
+.count button{width:44px;height:44px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:22px;cursor:pointer}
+.count span{font:600 28px Tektur,sans-serif;min-width:40px;text-align:center}
+.flag{margin-top:18px;padding:12px 14px;border-radius:6px;font-size:15px;background:#1e1016;color:var(--mute)}
+.flag.on{background:rgba(255,45,85,.15);color:#fff}
+.bimg img{width:100%;height:540px;object-fit:cover;border-radius:12px}
+.rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.rev div{border-left:2px solid var(--neon);padding:6px 0 6px 18px;font-size:19px}
+.rev span{display:block;color:var(--mute);font-size:13px;margin-top:8px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+dl dt{font:600 11px Tektur,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--neon);margin-top:18px}
+dl dd{font-size:20px}
+.contact img{width:100%;height:380px;object-fit:cover;border-radius:12px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 16px 40px;border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+ .feat{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .book,.contact,.deal{grid-template-columns:minmax(0,1fr)}
+ .rev{grid-template-columns:minmax(0,1fr)}
+ .bimg img{height:320px}
+ .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+ .mosaic img{grid-column:auto!important;grid-row:auto!important}
+ .mosaic .m1{grid-column:span 2!important;grid-row:span 2!important}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{display:none}
+ section{padding:64px 0}
+ .hero{min-height:80vh}
+ .feat{grid-template-columns:minmax(0,1fr)}
+ .form,.deal{padding:22px}
+ .mosaic{grid-auto-rows:130px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:8px;z-index:20}
+ .mcta a{flex:1}
+ .mcta .o{background:var(--bg)}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для караоке-бара Lux. Фото и данные из открытой карточки 2ГИС.</div>
+<div class="hero">
+  <img src="photos/l02.jpg" alt="Неоновая вывеска BAR в Lux">
+  <div class="wrap" style="position:absolute;top:0;left:0;right:0;z-index:2"><header><div class="logo">LUX</div><nav><a href="#rooms">Кабинки</a><a href="#book">Бронь</a><a href="#contacts">Контакты</a></nav></header></div>
+  <div class="wrap">
+    <div class="k">Караоке-бар · Бишкек</div>
+    <h1>Пой <span class="glow">громко.</span><br>Это твой вечер</h1>
+    <p>Девять VIP-кабинок с караоке без ограничений, 4K-проектор, настольные игры, бар с авторскими коктейлями и кухня.</p>
+    <a class="btn" href="#book">Забронировать кабинку</a> <a class="btn o" href="https://wa.me/996705995510" target="_blank">WhatsApp</a>
+    <div class="meta"><div><b>4,8</b>рейтинг в 2ГИС</div><div><b>1350</b>оценок гостей</div><div><b>9</b>VIP-кабинок</div></div>
+  </div>
+</div>
+
+<section id="rooms"><div class="wrap">
+  <div class="k">В каждой кабинке</div>
+  <h2>Всё для своей компании</h2>
+  <div class="feat">
+    <div><b>01</b><h3>Караоке без лимита</h3><p>Пойте любимые хиты сколько угодно — кабинка только ваша.</p></div>
+    <div><b>02</b><h3>4K-проектор</h3><p>Большой экран: клипы, кино, трансляции.</p></div>
+    <div><b>03</b><h3>Настольные игры</h3><p>Большой выбор — для паузы между песнями.</p></div>
+    <div><b>04</b><h3>Бар и кухня</h3><p>Коктейли, пицца, роллы, бургеры — прямо в кабинку.</p></div>
+  </div>
+  <div class="mosaic">
+    <img class="m1" src="photos/l06.jpg" alt="Интерьер с росписью">
+    <img class="m2" src="photos/l13.jpg" alt="Экран в кабинке">
+    <img class="m3" src="photos/l03.jpg" alt="Кабинка">
+    <img class="m4" src="photos/l20.jpg" alt="Неон Cocktails">
+    <img class="m5" src="photos/l12.jpg" alt="Бургер и картофель">
+    <img class="m6" src="photos/l21.jpg" alt="Барная стойка">
+    <img class="m7" src="photos/l07.jpg" alt="Декор с драконом">
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="deal">
+    <div class="big glow">−20%</div>
+    <div><h3 style="font-size:28px;margin-bottom:10px">На аренду кабинки после 17:00</h3><p style="color:#d9c8d0">Заказываете еду по меню и напитки с бара — скидка на кабинку активируется автоматически. Повод собрать друзей. <span style="color:var(--mute)">(акция из карточки 2ГИС, условия уточняйте)</span></p></div>
+  </div>
+</div></section>
+
+<section id="book" style="background:#0e080b"><div class="wrap book">
+  <div>
+    <div class="k">Бронь</div>
+    <h2>Займите кабинку заранее</h2>
+    <p style="color:#d9c8d0;margin-bottom:26px">Особенно в пятницу и субботу. Заполните форму — откроется WhatsApp с готовым сообщением администратору.</p>
+    <div class="bimg"><img src="photos/l04.jpg" alt="Кабинка в Lux"></div>
+  </div>
+  <div class="form">
+    <label style="margin-top:0">Повод</label>
+    <div class="chips" id="why"><button class="on">С друзьями</button><button>День рождения</button><button>Свидание</button><button>Корпоратив</button></div>
+    <label>Гостей</label>
+    <div class="count"><button id="minus" aria-label="Меньше">−</button><span id="n">4</span><button id="plus" aria-label="Больше">+</button></div>
+    <div class="row"><div><label>Дата</label><input type="date" id="d"></div><div><label>Время</label><select id="t"></select></div></div>
+    <label>Имя</label><input id="nm" placeholder="Как к вам обращаться">
+    <div class="flag" id="flag"></div>
+    <button class="btn" id="send" style="width:100%;margin-top:18px">Отправить бронь</button>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Отзывы из 2ГИС</div>
+  <h2>Гости о Lux</h2>
+  <div class="rev">
+    <div>Цены адекватные, атмосфера — то что нужно для вечера.<span>пересказ отзывов</span></div>
+    <div>Бармены — профессионалы, коктейли на уровне.<span>пересказ отзывов</span></div>
+    <div>Пицца и роллы — гости отдельно отмечают кухню.<span>по тегам отзывов</span></div>
+  </div>
+</div></section>
+
+<section id="contacts" style="padding-top:20px"><div class="wrap contact">
+  <div>
+    <div class="k">Контакты</div>
+    <h2>Lux karaoke bar</h2>
+    <dl>
+      <dt>Адрес</dt><dd>Валдайская ул., 41</dd>
+      <dt>Время работы</dt><dd>Круглосуточно — по данным 2ГИС</dd>
+      <dt>Телефон</dt><dd><a href="tel:+996772555170">+996 772 555 170</a></dd>
+      <dt>WhatsApp · Instagram</dt><dd><a href="https://wa.me/996705995510" target="_blank">+996 705 995 510</a> · <a href="https://instagram.com/lux.karaoke.bar" target="_blank">@lux.karaoke.bar</a></dd>
+    </dl>
+    <div style="margin-top:26px"><a class="btn" href="#book">Забронировать</a> <a class="btn o" href="https://2gis.kg/bishkek/firm/70000001059356717" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <img src="photos/l17.jpg" alt="Вход в Lux">
+</div></section>
+<footer>Lux · караоке-бар · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#book">Бронь</a><a class="btn o" href="tel:+996772555170">Позвонить</a></div>
+<script>
+const $=s=>document.querySelector(s);let n=4;
+document.querySelectorAll('#why button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#why button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+$('#minus').onclick=()=>{n=Math.max(1,n-1);$('#n').textContent=n};$('#plus').onclick=()=>{n=Math.min(30,n+1);$('#n').textContent=n};
+const td=new Date();$('#d').value=td.toISOString().slice(0,10);$('#d').min=$('#d').value;
+for(let h=12;h<=27;h++){const hh=String(h%24).padStart(2,'0')+':00';const o=document.createElement('option');o.textContent=hh;o.value=h;if(h===20)o.selected=true;$('#t').appendChild(o)}
+function flag(){const h=+$('#t').value;const on=h>=17;$('#flag').className='flag'+(on?' on':'');$('#flag').textContent=on?'Время после 17:00 — при заказе еды и напитков действует −20% на кабинку.':'Скидка −20% на кабинку действует после 17:00.'}
+$('#t').onchange=flag;flag();
+$('#send').onclick=()=>{const date=new Date($('#d').value).toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'});let s=`Здравствуйте! Хочу забронировать кабинку. Повод: ${$('#why .on').textContent.toLowerCase()}. Гостей: ${n}. Дата: ${date}, ${$('#t').selectedOptions[0].textContent}.`;const nm=$('#nm').value.trim();if(nm)s+=` Меня зовут ${nm}.`;window.open('https://wa.me/996705995510?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

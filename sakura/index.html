@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сакура — чайхана в Бишкеке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Sofia+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5ee;--rose:#d9577a;--blush:#f7dde4;--wine:#5b1f33;--leaf:#3f6b4a;--ink:#2b1d20;--mute:#7d6a6e;--line:#ecdcd2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Sofia Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:var(--wine);color:#f6d6df;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:700;line-height:1.08}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--wine);color:#fff;border:0;border-radius:30px;padding:14px 26px;font:600 16px "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--wine)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{display:flex;align-items:center;gap:10px;font:700 26px Lora,serif;color:var(--wine)}
+.logo svg{width:34px;height:34px}
+.logo small{font:400 13px "Sofia Sans",sans-serif;color:var(--mute);margin-left:4px}
+nav a{margin-left:24px;text-decoration:none;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:46px;align-items:center;padding:30px 0 80px}
+.hero h1{font-size:clamp(44px,6vw,80px);color:var(--wine)}
+.hero h1 em{color:var(--rose)}
+.hero p{font-size:20px;color:#5a4a4d;margin:20px 0 28px;max-width:28em}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:300px 300px 18px 18px}
+.petal{position:absolute;width:16px;height:12px;background:var(--rose);border-radius:12px 0 12px 0;opacity:.75;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{from{transform:translateY(-40px) rotate(0)}to{transform:translateY(620px) rotate(320deg)}}
+.facts{display:flex;gap:30px;flex-wrap:wrap;margin-top:30px}
+.facts b{display:block;font:700 30px Lora,serif;color:var(--rose)}
+.facts span{font-size:14px;color:var(--mute)}
+section{padding:90px 0}
+.k{font:600 13px "Sofia Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+h2{font-size:clamp(34px,4.6vw,56px);color:var(--wine);margin-bottom:16px}
+.menu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:50px;align-items:center}
+.menu ul{list-style:none;columns:2;column-gap:30px;margin-top:20px}
+.menu li{padding:12px 0;border-bottom:1px dotted #d8c3b8;font:500 20px Lora,serif;break-inside:avoid}
+.menu li small{display:block;font:400 14px "Sofia Sans",sans-serif;color:var(--mute)}
+.food{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.food img{width:100%;height:240px;object-fit:cover;border-radius:16px}
+.food img:first-child{grid-column:span 2;height:300px}
+.zones{background:var(--blush)}
+.zgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.zone{background:#fff;border:2px solid transparent;border-radius:18px;padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.zone img{width:100%;height:160px;object-fit:cover}
+.zone div{padding:16px 18px 20px}
+.zone h3{font-size:21px;color:var(--wine)}
+.zone p{font-size:14px;color:var(--mute);margin-top:4px}
+.zone.on{border-color:var(--rose);box-shadow:0 10px 30px rgba(217,87,122,.25)}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:14px;margin-top:26px;background:#fff;border-radius:20px;padding:22px;align-items:end}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+input,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:400 16px "Sofia Sans",sans-serif;background:var(--bg);color:var(--ink)}
+.status{margin-top:12px;font-size:15px;color:var(--wine)}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.rv div{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--line)}
+.rv p{font:500 italic 20px/1.4 Lora,serif}
+.rv span{display:block;margin-top:12px;font-size:13px;color:var(--mute)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.gal img{width:100%;height:220px;object-fit:cover;border-radius:16px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+dl dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-top:16px;font-weight:600}
+dl dd{font-size:20px}
+.contact img{width:100%;height:380px;object-fit:cover;border-radius:20px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px 36px;border-top:1px solid var(--line)}
+.mcta{display:none}
+@media(max-width:1000px){
+ .hero,.menu,.contact{grid-template-columns:minmax(0,1fr)}
+ .zgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .book{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .rv{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .arch{max-width:480px;margin:0 auto;width:100%}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{display:none}
+ section{padding:60px 0}
+ .menu ul{columns:1}
+ .zgrid{grid-template-columns:minmax(0,1fr)}
+ .book{grid-template-columns:minmax(0,1fr);padding:18px}
+ .food img{height:160px}
+ .food img:first-child{height:220px}
+ .gal img{height:150px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:8px;z-index:20}
+ .mcta a{flex:1}
+ .mcta .o{background:var(--bg)}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для чайханы «Сакура». Фото и данные из открытой карточки 2ГИС.</div>
+<div class="wrap">
+<header>
+  <div class="logo"><svg viewBox="0 0 34 34" aria-hidden="true"><g fill="#d9577a"><circle cx="17" cy="8" r="6"/><circle cx="26" cy="15" r="6"/><circle cx="22" cy="26" r="6"/><circle cx="12" cy="26" r="6"/><circle cx="8" cy="15" r="6"/></g><circle cx="17" cy="18" r="3.5" fill="#fbf5ee"/></svg>Сакура<small>чайхана</small></div>
+  <nav><a href="#menu">Меню</a><a href="#zones">Зал и бронь</a><a href="#contacts">Контакты</a></nav>
+</header>
+<div class="hero">
+  <div>
+    <div class="k">Узбекская и кыргызская кухня · Ак-Тилек</div>
+    <h1>Плов, чай и <em>долгие разговоры</em></h1>
+    <p>Чайхана с кабинками, летней верандой и VIP-залом. Собирайтесь семьёй, отмечайте праздники, заказывайте навынос и с доставкой.</p>
+    <a class="btn" href="#zones">Забронировать стол</a> <a class="btn o" href="https://wa.me/996708070272" target="_blank">WhatsApp</a>
+    <div class="facts"><div><b>4,9</b><span>рейтинг в 2ГИС</span></div><div><b>1290+</b><span>оценок гостей</span></div><div><b>до 100</b><span>мест</span></div></div>
+  </div>
+  <div class="arch" id="arch"><img src="photos/s01.jpg" alt="Цветущая веранда чайханы"></div>
+</div>
+</div>
+
+<section id="menu" style="background:#fff"><div class="wrap menu">
+  <div>
+    <div class="k">Меню</div>
+    <h2>То, за чем возвращаются</h2>
+    <p style="color:var(--mute)">По карточке заведения в 2ГИС. Полное меню с ценами — по запросу в WhatsApp.</p>
+    <ul>
+      <li>Плов<small>гости хвалят в отзывах</small></li>
+      <li>Манты</li>
+      <li>Самса</li>
+      <li>Пельмени</li>
+      <li>На гриле<small>мясо и рыба</small></li>
+      <li>Балык экмек<small>рыба в лепёшке</small></li>
+      <li>Супы</li>
+      <li>Детское меню<small>для маленьких гостей</small></li>
+    </ul>
+  </div>
+  <div class="food"><img src="photos/s13.jpg" alt="Рыба на гриле"><img src="photos/s12.jpg" alt="Меню чайханы"><img src="photos/s02.jpg" alt="Веранда вечером"></div>
+</div></section>
+
+<section id="zones" class="zones"><div class="wrap">
+  <div class="k">Зал и бронь</div>
+  <h2>Где вам будет уютнее?</h2>
+  <div class="zgrid">
+    <button class="zone on" data-z="кабинка"><img src="photos/s11.jpg" alt=""><div><h3>Кабинка</h3><p>Отдельная, с тёплым полом — гости отмечают это в отзывах.</p></div></button>
+    <button class="zone" data-z="летняя веранда"><img src="photos/s08.jpg" alt=""><div><h3>Летняя веранда</h3><p>Цветы, гирлянды и свежий воздух.</p></div></button>
+    <button class="zone" data-z="VIP-зал"><img src="photos/s06.jpg" alt=""><div><h3>VIP-зал</h3><p>Для семейных праздников и встреч.</p></div></button>
+    <button class="zone" data-z="банкет"><img src="photos/s09.jpg" alt=""><div><h3>Банкет</h3><p>Той, юбилей, корпоратив — до 100 гостей.</p></div></button>
+  </div>
+  <div class="book">
+    <div><label>Дата</label><input type="date" id="d"></div>
+    <div><label>Время</label><select id="t"></select></div>
+    <div><label>Гостей</label><input type="number" id="g" value="6" min="1" max="100"></div>
+    <div><button class="btn" id="send" style="width:100%">Забронировать в WhatsApp</button></div>
+  </div>
+  <div class="status" id="st"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Отзывы из 2ГИС</div>
+  <h2>Гости пишут</h2>
+  <div class="rv">
+    <div><p>Плов вкусный — его хвалят чаще всего.</p><span>пересказ отзывов</span></div>
+    <div><p>Кабинки с тёплым полом — зимой особенно уютно.</p><span>пересказ отзыва</span></div>
+    <div><p>Официант Максат — внимательный и быстрый.</p><span>пересказ отзыва</span></div>
+  </div>
+  <div class="gal"><img src="photos/s03.jpg" alt="Двор"><img src="photos/s05.jpg" alt="Вечер"><img src="photos/s10.jpg" alt="Здание"><img src="photos/s14.jpg" alt="Аллея с гирляндами"></div>
+</div></section>
+
+<section id="contacts" style="background:#fff"><div class="wrap contact">
+  <div>
+    <div class="k">Контакты</div>
+    <h2>Чайхана «Сакура»</h2>
+    <dl>
+      <dt>Адрес</dt><dd>ул. Тарагай, 1 · ж/м Ак-Тилек</dd>
+      <dt>Время работы</dt><dd>Ежедневно, 10:00–23:30</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/996708070272" target="_blank">+996 708 070 272</a></dd>
+      <dt>Удобства</dt><dd>Wi-Fi, детская комната, некурящий зал, оплата картой и QR</dd>
+    </dl>
+    <div style="margin-top:24px"><a class="btn" href="https://wa.me/996708070272" target="_blank">Написать</a> <a class="btn o" href="https://2gis.kg/bishkek/firm/70000001020651791" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <img src="photos/s08.jpg" alt="Веранда с гирляндами">
+</div></section>
+<footer>Чайхана «Сакура» · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#zones">Бронь</a><a class="btn o" href="https://wa.me/996708070272" target="_blank">WhatsApp</a></div>
+<script>
+const $=s=>document.querySelector(s);
+const a=$('#arch');for(let i=0;i<9;i++){const p=document.createElement('span');p.className='petal';p.style.cssText=`left:${Math.random()*95}%;top:0;animation-duration:${7+Math.random()*7}s;animation-delay:${-Math.random()*10}s`;a.appendChild(p)}
+document.querySelectorAll('.zone').forEach(z=>z.onclick=()=>{document.querySelectorAll('.zone').forEach(x=>x.classList.remove('on'));z.classList.add('on');upd()});
+const td=new Date();$('#d').value=td.toISOString().slice(0,10);$('#d').min=$('#d').value;
+for(let m=10*60;m<=22*60+30;m+=30){const o=document.createElement('option');o.textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');if(m===19*60)o.selected=true;$('#t').appendChild(o)}
+function upd(){const z=$('.zone.on').dataset.z;const g=+$('#g').value||1;$('#st').textContent=`Выбрано: ${z}, ${g} ${g%10===1&&g%100!==11?'гость':(g%10>=2&&g%10<=4&&(g%100<10||g%100>=20))?'гостя':'гостей'}.`+(z==='банкет'&&g<15?' Для банкета обычно бронируют от 15 человек — уточним.':'')}
+$('#g').oninput=upd;upd();
+$('#send').onclick=()=>{const date=new Date($('#d').value).toLocaleDateString('ru-RU',{day:'numeric',month:'long',weekday:'long'});const s=`Здравствуйте! Хочу забронировать: ${$('.zone.on').dataset.z}. Дата: ${date}, ${$('#t').value}. Гостей: ${$('#g').value}. Подскажите, есть ли место?`;window.open('https://wa.me/996708070272?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>

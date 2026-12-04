@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Континент — чистка ковров в Бишкеке</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alice&family=Geologica:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2a2b;--teal:#0f4c4a;--deep:#0a3534;--terra:#c0552f;--sand:#f3ead9;--paper:#faf6ee;--line:#d8ccb4;--mute:#6b6a5e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Geologica,system-ui,sans-serif;font-weight:300;color:var(--ink);background:var(--paper);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:var(--deep);color:#d9e8e4;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Alice,Georgia,serif;font-weight:400;line-height:1.08}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--terra);color:#fff;text-decoration:none;border:0;border-radius:999px;padding:14px 26px;font:500 15px Geologica,sans-serif;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+/* ornament band */
+.orn{height:18px;background:
+ linear-gradient(135deg,var(--terra) 25%,transparent 25%) -9px 0/18px 18px,
+ linear-gradient(225deg,var(--terra) 25%,transparent 25%) -9px 0/18px 18px,
+ linear-gradient(315deg,var(--teal) 25%,transparent 25%) 0 0/18px 18px,
+ linear-gradient(45deg,var(--teal) 25%,var(--sand) 25%) 0 0/18px 18px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:Alice,serif;font-size:26px;letter-spacing:.02em}
+.logo small{display:block;font:400 11px Geologica,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+nav a{margin-left:26px;text-decoration:none;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding:36px 0 70px}
+.hero h1{font-size:clamp(44px,6vw,80px)}
+.hero h1 em{font-style:normal;color:var(--terra)}
+.hero p.lead{font-size:19px;margin:22px 0 30px;max-width:30em;color:#3b4644}
+.stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
+.stats b{display:block;font:400 34px Alice,serif;color:var(--teal)}
+.stats span{font-size:13px;color:var(--mute)}
+.frame{position:relative;padding:14px;background:var(--sand);border:1px solid var(--line)}
+.frame:before{content:"";position:absolute;inset:6px;border:1px dashed var(--terra);pointer-events:none}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tag{position:absolute;left:-18px;bottom:40px;background:var(--teal);color:#fff;padding:14px 18px;font-size:14px;max-width:220px}
+.tag b{font:400 24px Alice,serif;display:block}
+section{padding:90px 0}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:14px}
+h2{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:44px}
+.step{border-top:2px solid var(--teal);padding-top:18px}
+.step i{font:400 15px Alice,serif;color:var(--terra);font-style:normal}
+.step h3{font-size:24px;margin:8px 0}
+.step p{font-size:15px;color:#4a5452}
+.line{background:var(--teal);color:#e7f0ed}
+.line .kicker{color:#f0a487}
+.line-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.line-grid img{width:100%;height:260px;object-fit:cover}
+.line-grid figure:first-child{grid-row:span 2}
+.line-grid figure:first-child img{height:532px}
+figcaption{font-size:13px;opacity:.8;margin-top:8px}
+/* calc */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);padding:30px}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.sizes button,.chips button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font:400 14px Geologica,sans-serif;cursor:pointer;color:var(--ink)}
+.sizes button.on,.chips button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+label{display:block;font-size:13px;color:var(--mute);margin:14px 0 6px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+input,select,textarea{width:100%;font:400 16px Geologica,sans-serif;padding:12px 14px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.list{margin-top:18px;border-top:1px dashed var(--line)}
+.list div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.list button{background:none;border:0;color:var(--terra);cursor:pointer;font-size:18px;margin-left:10px}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 6px}
+.total b{font:400 42px Alice,serif;color:var(--teal)}
+.note{font-size:13px;color:var(--mute)}
+.free{margin-top:10px;font-size:14px;padding:10px 12px;background:var(--sand)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:40px}
+.q{padding:26px;background:var(--sand);position:relative}
+.q p{font:400 20px/1.4 Alice,serif}
+.q span{display:block;margin-top:14px;font-size:13px;color:var(--mute)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+dl dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:18px}
+dl dd{font-size:19px}
+.cimg img{width:100%;height:100%;min-height:320px;object-fit:cover}
+footer{text-align:center;padding:36px 16px;font-size:13px;color:var(--mute)}
+.mcta{display:none}
+@media(max-width:1000px){
+ .hero,.calc,.contact{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .quotes{grid-template-columns:minmax(0,1fr)}
+ .tag{left:10px}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{display:none}
+ section{padding:60px 0}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .line-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .line-grid figure:first-child{grid-column:span 2;grid-row:auto}
+ .line-grid figure:first-child img{height:260px}
+ .line-grid img{height:160px}
+ .panel{padding:20px}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:8px;z-index:20}
+ .mcta a{flex:1}
+ .mcta .o{background:var(--paper)}
+ footer{padding-bottom:90px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для «Континент». Фото и данные из открытой карточки 2ГИС.</div>
+<div class="wrap">
+<header>
+  <div class="logo">Континент<small>чистка ковров · Бишкек</small></div>
+  <nav><a href="#how">Как работаем</a><a href="#calc">Стоимость</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+</header>
+<div class="hero">
+  <div>
+    <div class="kicker">Цех стирки ковров</div>
+    <h1>Ковёр уезжает уставшим, <em>возвращается</em> как новый</h1>
+    <p class="lead">Заберём ковёр из дома, промоем на машинной линии, высушим и привезём обратно. Узоры, ворс и цвет — бережно.</p>
+    <a class="btn" href="#calc">Посчитать стоимость</a> <a class="btn o" href="https://wa.me/996500779000" target="_blank">WhatsApp</a>
+    <div class="stats"><div><b>4,9</b><span>рейтинг в 2ГИС</span></div><div><b>300+</b><span>оценок клиентов</span></div><div><b>09–21</b><span>ежедневно</span></div></div>
+  </div>
+  <div class="frame"><img src="photos/n01.jpg" alt="Узор ковра после чистки"><div class="tag"><b>от 15 м²</b>вывоз и доставка бесплатно</div></div>
+</div>
+</div>
+<div class="orn"></div>
+
+<section id="how"><div class="wrap">
+  <div class="kicker">Как это работает</div>
+  <h2>Четыре шага — и дома чисто</h2>
+  <div class="steps">
+    <div class="step"><i>01</i><h3>Заявка</h3><p>Пишете в WhatsApp размеры ковров и адрес. Договариваемся о времени.</p></div>
+    <div class="step"><i>02</i><h3>Вывоз</h3><p>Приезжаем, сворачиваем и забираем ковры, дорожки, паласы.</p></div>
+    <div class="step"><i>03</i><h3>Линия</h3><p>Выбивание пыли, щётки, промывка водой и отжим на оборудовании цеха.</p></div>
+    <div class="step"><i>04</i><h3>Возврат</h3><p>Сушим и привозим обратно. В отзывах пишут — привезли уже через сутки.</p></div>
+  </div>
+</div></section>
+
+<section class="line"><div class="wrap">
+  <div class="kicker">Наш цех</div>
+  <h2>Не тазик и шланг, а производственная линия</h2>
+  <p style="max-width:40em">Ковры проходят через вращающиеся щётки, промывку и отжим. Это бережнее ручной стирки и быстрее сохнет.</p>
+  <div class="line-grid">
+    <figure><img src="photos/n10.jpg" alt="Промывка ковра"><figcaption>Промывка на линии</figcaption></figure>
+    <figure><img src="photos/n07.jpg" alt="Цех"><figcaption>Цех</figcaption></figure>
+    <figure><img src="photos/n13.jpg" alt="Валы отжима"><figcaption>Отжим</figcaption></figure>
+    <figure><img src="photos/n17.jpg" alt="Щётки"><figcaption>Щётки</figcaption></figure>
+    <figure><img src="photos/n22.jpg" alt="Чистый ковёр на выходе"><figcaption>На выходе</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="calc"><div class="wrap calc">
+  <div>
+    <div class="kicker">Стоимость</div>
+    <h2>Посчитайте за минуту</h2>
+    <p>Добавьте ковры — по размеру или по площади. Цена рассчитана по тарифу из рекламы компании в 2ГИС: 120 сом за м². Точную сумму подтвердит менеджер.</p>
+    <div class="line-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:28px">
+      <figure><img src="photos/n21.jpg" alt="Ворс крупным планом" style="height:200px"></figure>
+      <figure><img src="photos/n38.jpg" alt="Ковёр на линии" style="height:200px"></figure>
+    </div>
+  </div>
+  <div class="panel">
+    <label style="margin-top:0">Типовой размер</label>
+    <div class="sizes" id="sizes">
+      <button data-w="1" data-h="2">1×2 м</button><button data-w="1.5" data-h="2.3">1,5×2,3</button><button data-w="2" data-h="3">2×3 м</button><button data-w="2.5" data-h="3.5">2,5×3,5</button><button data-w="3" data-h="4">3×4 м</button><button data-w="0.8" data-h="5">дорожка 0,8×5</button>
+    </div>
+    <div class="row2"><div><label>Ширина, м</label><input id="w" type="number" min="0.3" step="0.1" placeholder="2"></div><div><label>Длина, м</label><input id="h" type="number" min="0.3" step="0.1" placeholder="3"></div></div>
+    <button class="btn o" id="add" style="margin-top:14px;width:100%">+ Добавить ковёр</button>
+    <div class="list" id="list"></div>
+    <div class="total"><span>Итого, <span id="m2">0</span> м²</span><b id="sum">0 с</b></div>
+    <div class="free" id="free">Добавьте ковры, чтобы увидеть сумму.</div>
+    <label>Адрес для вывоза</label><input id="adr" placeholder="Микрорайон, улица, дом">
+    <button class="btn" id="send" style="margin-top:18px;width:100%">Отправить заявку в WhatsApp</button>
+    <p class="note" style="margin-top:10px">Откроется WhatsApp с готовым текстом — останется нажать «отправить».</p>
+  </div>
+</div></section>
+
+<section id="reviews" style="background:var(--sand)"><div class="wrap">
+  <div class="kicker">Отзывы из 2ГИС</div>
+  <h2>Что пишут клиенты</h2>
+  <div class="quotes">
+    <div class="q" style="background:#fff"><p>«Ковёр как новый — цвета снова яркие».</p><span>пересказ отзыва в 2ГИС</span></div>
+    <div class="q" style="background:#fff"><p>«Забрали, а через сутки уже привезли чистым».</p><span>пересказ отзыва в 2ГИС</span></div>
+    <div class="q" style="background:#fff"><p>«Дорожки почистили за два дня, аккуратно».</p><span>пересказ отзыва в 2ГИС</span></div>
+  </div>
+</div></section>
+<div class="orn"></div>
+
+<section id="contacts"><div class="wrap contact">
+  <div>
+    <div class="kicker">Контакты</div>
+    <h2>Континент</h2>
+    <dl>
+      <dt>Адрес цеха</dt><dd>ул. Жусупа Абдрахманова, 694/1</dd>
+      <dt>Время работы</dt><dd>Ежедневно, 09:00–21:00</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/996500779000" target="_blank">+996 500 779 000</a></dd>
+      <dt>Оплата</dt><dd>Наличные, перевод с карты</dd>
+    </dl>
+    <div style="margin-top:26px"><a class="btn" href="https://wa.me/996500779000" target="_blank">Написать</a> <a class="btn o" href="https://2gis.kg/bishkek/firm/70000001065442448" target="_blank">Маршрут в 2ГИС</a></div>
+  </div>
+  <div class="cimg"><img src="photos/n06.jpg" alt="Цех Континент"></div>
+</div></section>
+<footer>Континент · чистка ковров · Бишкек · Демо-концепт, не официальный сайт</footer>
+<div class="mcta"><a class="btn" href="#calc">Рассчитать</a><a class="btn o" href="https://wa.me/996500779000" target="_blank">WhatsApp</a></div>
+<script>
+const $=s=>document.querySelector(s);const items=[];const P=120;
+document.querySelectorAll('#sizes button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#sizes button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#w').value=b.dataset.w;$('#h').value=b.dataset.h});
+function render(){const L=$('#list');L.innerHTML='';let m=0;items.forEach((it,i)=>{const a=it.w*it.h;m+=a;const d=document.createElement('div');d.innerHTML=`<span>Ковёр ${String(it.w).replace('.',',')}×${String(it.h).replace('.',',')} м — ${a.toFixed(1).replace('.',',')} м²</span><span>${Math.round(a*P).toLocaleString('ru-RU')} с<button aria-label="Убрать">×</button></span>`;d.querySelector('button').onclick=()=>{items.splice(i,1);render()};L.appendChild(d)});
+$('#m2').textContent=m.toFixed(1).replace('.',',');$('#sum').textContent=Math.round(m*P).toLocaleString('ru-RU')+' с';
+$('#free').textContent=!items.length?'Добавьте ковры, чтобы увидеть сумму.':m>=15?'От 15 м² — вывоз и доставка бесплатно.':`До бесплатного вывоза осталось ${(15-m).toFixed(1).replace('.',',')} м².`}
+$('#add').onclick=()=>{const w=parseFloat($('#w').value),h=parseFloat($('#h').value);if(!(w>0&&h>0)){$('#w').focus();return}items.push({w,h});$('#w').value='';$('#h').value='';document.querySelectorAll('#sizes button').forEach(x=>x.classList.remove('on'));render()};
+$('#send').onclick=()=>{let s='Здравствуйте! Хочу сдать ковры в чистку.';if(items.length){s+=' '+items.map(it=>`${it.w}×${it.h} м`).join(', ')+'. Всего около '+$('#m2').textContent+' м², по калькулятору '+$('#sum').textContent+'.'}const a=$('#adr').value.trim();if(a)s+=' Адрес: '+a+'.';s+=' Когда сможете забрать?';window.open('https://wa.me/996500779000?text='+encodeURIComponent(s),'_blank')};
+</script>
+</body>
+</html>
